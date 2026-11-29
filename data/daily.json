@@ -1,24 +1,22 @@
 {
-  "generatedAt": "2026-11-28T07:58:47.733964+00:00",
+  "generatedAt": "2026-11-29T07:38:51.057560+00:00",
   "recentDays": 7,
   "archiveDays": 1825,
-  "recentCutoff": "2026-11-21",
-  "archiveCutoff": "2021-11-29",
-  "addedToday": 0,
-  "historyTotal": 9350,
-  "count": 271,
-  "archiveCount": 8690,
+  "recentCutoff": "2026-11-22",
+  "archiveCutoff": "2021-11-30",
+  "addedToday": 1,
+  "historyTotal": 9351,
+  "count": 252,
+  "archiveCount": 8700,
   "sources": {
     "hf": 39,
-    "arxiv": 232
+    "arxiv": 213
   },
   "archiveSources": {
-    "hf": 387,
-    "arxiv": 8303
+    "hf": 388,
+    "arxiv": 8312
   },
-  "warnings": [
-    "zero_new_today"
-  ],
+  "warnings": [],
   "papers": [
     {
       "id": "2611.34811",
@@ -107,7 +105,7 @@
       "url": "https://huggingface.co/papers/2611.33925",
       "arxiv": "https://arxiv.org/abs/2611.33925",
       "pdf": "https://arxiv.org/pdf/2611.33925.pdf",
-      "upvotes": 13,
+      "upvotes": 14,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -137,7 +135,7 @@
       "url": "https://huggingface.co/papers/2611.33915",
       "arxiv": "https://arxiv.org/abs/2611.33915",
       "pdf": "https://arxiv.org/pdf/2611.33915.pdf",
-      "upvotes": 12,
+      "upvotes": 13,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -150,6 +148,28 @@
         "Foundation Models"
       ],
       "hfUrl": "https://huggingface.co/papers/2611.33915"
+    },
+    {
+      "id": "2611.33922",
+      "title": "iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control",
+      "abstract": "Flow-based generative policies offer expressive action modeling for embodied control, yet achieving efficient one-step generation under reward-driven policy optimization remains challenging. In particular, evolving action distributions during online reinforcement learning may introduce inconsistencies between instantaneous-velocity learning and interval-averaged action generation. To address this challenge, we propose iMFPO, a one-step generative policy optimization framework with decoupled velocity learning and drift-aware velocity alignment. A shared interval-conditioned actor supports instantaneous-velocity supervision and interval-averaged action generation. JVP-corrected velocity regression is jointly optimized with reward-driven policy objectives, with action-level guidance from a frozen PPO teacher during training. At inference, iMFPO directly generates actions through interval-averaged velocity prediction, achieving one-step control without iterative flow integration. Across Go2, G1, H1, and Spot, zero-latent evaluation yields mean returns of 35.69, 34.44, 416.23, and 29.86. On Go2, action-generation latency drops from 15.57 ms to 0.41 ms relative to 64-step RFPO. Code: https://github.com/AIGeeksGroup/iMFPO. Website: https://aigeeksgroup.github.io/iMFPO.",
+      "authors": "Lisiyu Pan, Ting Huang, Zeyu Zhang, Hao Tang",
+      "date": "2026-11-26",
+      "published": "2026-11-26",
+      "url": "https://huggingface.co/papers/2611.33922",
+      "hfUrl": "https://huggingface.co/papers/2611.33922",
+      "arxiv": "https://arxiv.org/abs/2611.33922",
+      "pdf": "https://arxiv.org/pdf/2611.33922.pdf",
+      "upvotes": 11,
+      "tags": [
+        "Locomotion",
+        "Reinforcement Learning"
+      ],
+      "topics": [
+        "Locomotion",
+        "Reinforcement Learning"
+      ],
+      "source": "hf"
     },
     {
       "id": "2611.34675",
@@ -179,28 +199,6 @@
         "Hardware"
       ],
       "hfUrl": "https://huggingface.co/papers/2611.34675"
-    },
-    {
-      "id": "2611.33922",
-      "title": "iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control",
-      "abstract": "Flow-based generative policies offer expressive action modeling for embodied control, yet achieving efficient one-step generation under reward-driven policy optimization remains challenging. In particular, evolving action distributions during online reinforcement learning may introduce inconsistencies between instantaneous-velocity learning and interval-averaged action generation. To address this challenge, we propose iMFPO, a one-step generative policy optimization framework with decoupled velocity learning and drift-aware velocity alignment. A shared interval-conditioned actor supports instantaneous-velocity supervision and interval-averaged action generation. JVP-corrected velocity regression is jointly optimized with reward-driven policy objectives, with action-level guidance from a frozen PPO teacher during training. At inference, iMFPO directly generates actions through interval-averaged velocity prediction, achieving one-step control without iterative flow integration. Across Go2, G1, H1, and Spot, zero-latent evaluation yields mean returns of 35.69, 34.44, 416.23, and 29.86. On Go2, action-generation latency drops from 15.57 ms to 0.41 ms relative to 64-step RFPO. Code: https://github.com/AIGeeksGroup/iMFPO. Website: https://aigeeksgroup.github.io/iMFPO.",
-      "authors": "Lisiyu Pan, Ting Huang, Zeyu Zhang, Hao Tang",
-      "date": "2026-11-26",
-      "published": "2026-11-26",
-      "url": "https://huggingface.co/papers/2611.33922",
-      "hfUrl": "https://huggingface.co/papers/2611.33922",
-      "arxiv": "https://arxiv.org/abs/2611.33922",
-      "pdf": "https://arxiv.org/pdf/2611.33922.pdf",
-      "upvotes": 10,
-      "tags": [
-        "Locomotion",
-        "Reinforcement Learning"
-      ],
-      "topics": [
-        "Locomotion",
-        "Reinforcement Learning"
-      ],
-      "source": "hf"
     },
     {
       "id": "2611.34671",
@@ -251,6 +249,28 @@
       "source": "hf"
     },
     {
+      "id": "2611.29969",
+      "title": "CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes",
+      "abstract": "Situated 3D reasoning requires embodied agents to interpret objects, scene geometry, and viewpoint dependent spatial relations. Existing methods learn grounded interactions from supervised traces, but largely imitate prescribed evidence acquisition patterns rather than optimizing the support that the returned evidence provides for the correct answer. Moreover, outcome rewards provide limited credit for intermediate tool choices and may leave infrequent tools underexplored. An effective agent should instead adaptively decide what to ground, which tool to invoke, and how to assess the utility of returned evidence. To this end, this paper presents CARE-3D, a reinforcement post-training framework for adaptive grounded reasoning. Supervised fine-tuning (SFT) on grounding instructions first establishes valid interactions, after which Group Relative Policy Optimization (GRPO) optimizes the agent while keeping the 3D grounding module frozen. CARE-3D combines Counterfactual Attribution of Returned Evidence for evidence sensitive credit assignment, and Group Coverage Sampling to preserve tool coverage. Experiments on MSQA and Beacon3D show consistent gains over SFT and GRPO using only answer and format rewards, especially in spatial reasoning and grounding answer coherence. Our code is available at https://github.com/xiaoqian-UQ/CARE-3D{CARE-3D}.",
+      "authors": "Xiaoqian Hu, Ruihong Qiu, Yanran Tang, Sen Wang",
+      "date": "2026-11-26",
+      "published": "2026-11-26",
+      "url": "https://huggingface.co/papers/2611.29969",
+      "hfUrl": "https://huggingface.co/papers/2611.29969",
+      "arxiv": "https://arxiv.org/abs/2611.29969",
+      "pdf": "https://arxiv.org/pdf/2611.29969.pdf",
+      "upvotes": 2,
+      "tags": [
+        "Reinforcement Learning",
+        "Embodied Vision"
+      ],
+      "topics": [
+        "Reinforcement Learning",
+        "Embodied Vision"
+      ],
+      "source": "hf"
+    },
+    {
       "id": "2611.33010",
       "title": "Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies",
       "abstract": "Can a simple mirror expose the limitations of today's robotic manipulation policies? Inspired by the mirror self-recognition test in animal cognition, we investigate whether robot policies can reliably manipulate physical objects in scenes containing their reflections. We introduce RoboDojo-Mirror, a benchmark built on RoboDojo that preserves task objectives, success criteria, and policy checkpoints while comparing a mirror-free baseline with single-mirror, dual-mirror, and mirrored-tabletop conditions. Across five policies spanning Vision-Language-Action models, World Action Models, and agentic policies, every mirror condition reduces aggregate success rates: averaged over the three conditions, the drop ranges from 10.8 to 56.7 percentage points across policies, and it reaches 62.5 points on the mirrored tabletop. Because a mirror is also a physical obstacle, we compare it against geometrically matched non-reflective panels; 50--88\\% of mirror-specific failures occur without recorded robot--panel contact, so direct collisions alone do not explain the degradation. Trajectory and contact analyses instead reveal recurring behaviors consistent with phantom targeting of reflected objects and spatial mislocalization of real ones. Targeted diagnostics further characterize grasping near reflections, policy-dependent pushing progress, and physical-target interaction under main-camera occlusion. Real-robot experiments with $π_{0.5}$ and FastWAM also show lower overall success rates under the upright-mirror and mirrored-tabletop conditions. These findings reveal a shared vulnerability to reflective environments across diverse robot policies and motivate reflection-aware evaluation of embodied intelligence. Code is available at https://github.com/iPPLab/robodojo-mirror.",
@@ -260,7 +280,7 @@
       "url": "https://huggingface.co/papers/2611.33010",
       "arxiv": "https://arxiv.org/abs/2611.33010",
       "pdf": "https://arxiv.org/pdf/2611.33010.pdf",
-      "upvotes": 33,
+      "upvotes": 34,
       "categories": [
         "cs.CV",
         "cs.AI",
@@ -316,7 +336,7 @@
       "url": "https://arxiv.org/abs/2611.33579",
       "arxiv": "https://arxiv.org/abs/2611.33579",
       "pdf": "https://arxiv.org/pdf/2611.33579.pdf",
-      "upvotes": 4,
+      "upvotes": 5,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -361,6 +381,32 @@
       "source": "hf"
     },
     {
+      "id": "2611.34750",
+      "title": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
+      "abstract": "LLM agents have made remarkable progress in robot manipulation, yet they suffer from expensive inference, dense step-by-step control, and tool bottlenecks. We introduce SOLVE, a training-free, versatile and efficient agent policy: a multimodal LLM agent writes a sparse, ordered sequence of 6-DoF end-effector keyposes per call, observes the result, and writes the next, while a motion planner interpolates between them. The agent decides the number and spacing of keyposes for both fast long-range motion and fine-grained manipulation. This granularity matches the sparsity of teleoperated manipulation: most demonstrations in DROID can be compressed into a few keyposes instead of dense actions. SOLVE grounds keyposes with sparse depth queries answered by noisy sources, such as multi-view triangulation, stereo, or monocular depth, and copes with that noise itself. It also improves from execution feedback, reflecting on its own rollouts and distilling a few rules per task. SOLVE reaches state-of-the-art performance of 74.5% on RoboDojo and 84.5% on RoboLab, with only $1.7 per episode on average, 12x less than previous dense-control agent policies. On a real robot, the same agent achieves an 88% success rate (75 of 85 episodes) over 16 challenging zero-shot tasks. Our project page is at https://serenos.github.io/solve-website.",
+      "authors": "Xiang Li, Hongyu Zhou, Ya-Li Li, Tao Li, Rui Zhang, Junjie Lai, Weihua Zhang, Shengjin Wang",
+      "date": "2026-11-25",
+      "published": "2026-11-25",
+      "url": "https://huggingface.co/papers/2611.34750",
+      "arxiv": "https://arxiv.org/abs/2611.34750",
+      "pdf": "https://arxiv.org/pdf/2611.34750.pdf",
+      "upvotes": 2,
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "source": "hf",
+      "topics": [
+        "LLM Agent",
+        "Dataset"
+      ],
+      "tags": [
+        "LLM Agent",
+        "Dataset"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2611.34750"
+    },
+    {
       "id": "2611.31766",
       "title": "RoMo Hands: A Large Scale Richly Organized Text to Hand Motion Dataset",
       "abstract": "While text-driven body motion generation has matured, pure-hand synthesis remains bottlenecked by data. Existing datasets often treat hands as rigid end-effectors, lack fine-grained captions, or are too limited in scale to support robust generalization. We introduce RoMo Hands, an in-the-wild, text-paired dataset of ~542K sequences (884 hours, 95.5M frames at 30 fps) which is an order of magnitude larger than prior work. To ensure high-quality supervision, a stringent dexterity filter discards low-articulation sequences, focusing the distribution on complex bimanual movement. Each clip is paired with five captions at increasing granularities from global semantic tags to atomic finger states, organized under a hierarchical taxonomy. To bridge the gap between body and hand architectures, we propose a novel 393-D bimanual representation that adapts redundant body-motion paradigms to the high-DoF kinematics of hands. Systematic benchmarking of diffusion, masked-token, and autoregressive generators reveals distinct trade-offs under these hand-specific adaptations, including a sharp divergence between semantic alignment and kinematic plausibility. Our dataset, representation, and benchmark establish a rigorous foundation for the next generation of dexterous motion synthesis. Project page: https://romodataset.github.io/romo-hands/.",
@@ -383,32 +429,6 @@
         "Dataset"
       ],
       "source": "hf"
-    },
-    {
-      "id": "2611.34750",
-      "title": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
-      "abstract": "LLM agents have made remarkable progress in robot manipulation, yet they suffer from expensive inference, dense step-by-step control, and tool bottlenecks. We introduce SOLVE, a training-free, versatile and efficient agent policy: a multimodal LLM agent writes a sparse, ordered sequence of 6-DoF end-effector keyposes per call, observes the result, and writes the next, while a motion planner interpolates between them. The agent decides the number and spacing of keyposes for both fast long-range motion and fine-grained manipulation. This granularity matches the sparsity of teleoperated manipulation: most demonstrations in DROID can be compressed into a few keyposes instead of dense actions. SOLVE grounds keyposes with sparse depth queries answered by noisy sources, such as multi-view triangulation, stereo, or monocular depth, and copes with that noise itself. It also improves from execution feedback, reflecting on its own rollouts and distilling a few rules per task. SOLVE reaches state-of-the-art performance of 74.5% on RoboDojo and 84.5% on RoboLab, with only $1.7 per episode on average, 12x less than previous dense-control agent policies. On a real robot, the same agent achieves an 88% success rate (75 of 85 episodes) over 16 challenging zero-shot tasks. Our project page is at https://serenos.github.io/solve-website.",
-      "authors": "Xiang Li, Hongyu Zhou, Ya-Li Li, Tao Li, Rui Zhang, Junjie Lai, Weihua Zhang, Shengjin Wang",
-      "date": "2026-11-25",
-      "published": "2026-11-25",
-      "url": "https://huggingface.co/papers/2611.34750",
-      "arxiv": "https://arxiv.org/abs/2611.34750",
-      "pdf": "https://arxiv.org/pdf/2611.34750.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "source": "hf",
-      "topics": [
-        "LLM Agent",
-        "Dataset"
-      ],
-      "tags": [
-        "LLM Agent",
-        "Dataset"
-      ],
-      "hfUrl": "https://huggingface.co/papers/2611.34750"
     },
     {
       "id": "2611.34655",
@@ -2073,7 +2093,7 @@
       "url": "https://huggingface.co/papers/2611.30898",
       "arxiv": "https://arxiv.org/abs/2611.30898",
       "pdf": "https://arxiv.org/pdf/2611.30898.pdf",
-      "upvotes": 29,
+      "upvotes": 30,
       "categories": [
         "cs.CV",
         "cs.LG",
@@ -2161,7 +2181,7 @@
       "url": "https://huggingface.co/papers/2611.30813",
       "arxiv": "https://arxiv.org/abs/2611.30813",
       "pdf": "https://arxiv.org/pdf/2611.30813.pdf",
-      "upvotes": 10,
+      "upvotes": 11,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -2185,7 +2205,7 @@
       "url": "https://arxiv.org/abs/2611.32238",
       "arxiv": "https://arxiv.org/abs/2611.32238",
       "pdf": "https://arxiv.org/pdf/2611.32238.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -4147,7 +4167,7 @@
       "url": "https://arxiv.org/abs/2611.31205",
       "arxiv": "https://arxiv.org/abs/2611.31205",
       "pdf": "https://arxiv.org/pdf/2611.31205.pdf",
-      "upvotes": 67,
+      "upvotes": 68,
       "categories": [
         "cs.RO",
         "cs.MA"
@@ -4354,7 +4374,7 @@
       "url": "https://arxiv.org/abs/2611.30025",
       "arxiv": "https://arxiv.org/abs/2611.30025",
       "pdf": "https://arxiv.org/pdf/2611.30025.pdf",
-      "upvotes": 1,
+      "upvotes": 2,
       "categories": [
         "cs.LG"
       ],
@@ -6711,7 +6731,9 @@
       "source": "arxiv",
       "topics": [],
       "tags": []
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "2611.28732",
       "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
@@ -7236,9 +7258,7 @@
       "tags": [
         "Navigation"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "2611.26444",
       "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation",
@@ -8612,6 +8632,36 @@
       "hfUrl": "https://huggingface.co/papers/2611.26745"
     },
     {
+      "id": "2611.25595",
+      "title": "LoopedWAM: Looped World Action Models for Elastic Inference",
+      "abstract": "World action models (WAMs) couple generative video modeling with robotic action prediction but typically require large video and action transformers, limiting deployment efficiency. We present LoopedWAM, a compact WAM that recurrently applies a shared six-block core in each expert, executing 30 transformer layers while storing only 12 blocks per expert. To account for their asymmetric inference costs, the video and action experts can operate at different depths: visual features are computed once per query, whereas action computation repeats at every sampling step. We further propose elastic self-distillation, which trains a single elastic checkpoint, LoopedWAM-E, across action-depth and sampling-step budgets. With only 0.58B policy parameters and no robot pretraining, LoopedWAM achieves 96.1% success on LIBERO, 91.9% on RoboTwin 2.0, and 52.2% on RoboCasaGR1, while using $7.4\\times$ less peak GPU memory than Fast-WAM under matched inference measurements. On LIBERO, LoopedWAM-E achieves 96.0% success in 27.6 ms or 95.2% in 24.7 ms on an H100, providing multiple accuracy-latency operating points from a single checkpoint; with two sampling steps and four action loops, it stays within 0.5 points of LoopedWAM on all three benchmarks. Ablations demonstrate that weight-shared depth preserves competitive performance, while aggressive action-depth reduction requires explicit budget-aware training. On a real AgileX PiPER arm, LoopedWAM succeeds in 71.3% of 80 trials across four tasks.",
+      "authors": "Anh Dao, Xinxin Liu, Hang Yu, Jeffrey A Chan Santiago, Yuzhang Shang",
+      "date": "2026-11-19",
+      "published": "2026-11-19",
+      "url": "https://arxiv.org/abs/2611.25595",
+      "arxiv": "https://arxiv.org/abs/2611.25595",
+      "pdf": "https://arxiv.org/pdf/2611.25595.pdf",
+      "upvotes": 7,
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "source": "hf",
+      "topics": [
+        "World Model",
+        "Imitation Learning",
+        "Dataset",
+        "WAM"
+      ],
+      "tags": [
+        "World Model",
+        "Imitation Learning",
+        "Dataset",
+        "WAM"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2611.25595"
+    },
+    {
       "id": "2611.26613",
       "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control",
       "abstract": "Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level numerical actions without high-level primitives. However, existing benchmarks report only episode-level success rates, which show neither how these agents succeed nor where they fail. In this paper, we present a systematic action-level analysis of frontier agents on direct robot control across 12 manipulation benchmarks. We introduce AgentRoboCritic, an intent-grounded critique framework in which the policy agent states a local intent alongside each action, and a critic evaluates the action's outcome and failure mode against this intent. Our action-level analysis demonstrates the promising capabilities of frontier agents on direct robot control, including closed-loop recovery from local execution failures, reliable semantic grounding across diverse scenes, and strong zero-shot manipulation without task-specific adaptation. It also identifies their current limitations, including task-relevant physical execution bottlenecks such as grasping and alignment, and uneven recovery across failure modes. Finally, we validate our critic on a 400-action human-annotated benchmark and release a dataset of 12,844 annotated actions alongside a fine-tuned open-source critic, Muse-Glimmer-30B, whose failure-mode accuracy rises from 32.58% to 74.24%, enabling low-cost action-level analysis.",
@@ -8639,36 +8689,6 @@
         "Open-Source"
       ],
       "hfUrl": "https://huggingface.co/papers/2611.26613"
-    },
-    {
-      "id": "2611.25595",
-      "title": "LoopedWAM: Looped World Action Models for Elastic Inference",
-      "abstract": "World action models (WAMs) couple generative video modeling with robotic action prediction but typically require large video and action transformers, limiting deployment efficiency. We present LoopedWAM, a compact WAM that recurrently applies a shared six-block core in each expert, executing 30 transformer layers while storing only 12 blocks per expert. To account for their asymmetric inference costs, the video and action experts can operate at different depths: visual features are computed once per query, whereas action computation repeats at every sampling step. We further propose elastic self-distillation, which trains a single elastic checkpoint, LoopedWAM-E, across action-depth and sampling-step budgets. With only 0.58B policy parameters and no robot pretraining, LoopedWAM achieves 96.1% success on LIBERO, 91.9% on RoboTwin 2.0, and 52.2% on RoboCasaGR1, while using $7.4\\times$ less peak GPU memory than Fast-WAM under matched inference measurements. On LIBERO, LoopedWAM-E achieves 96.0% success in 27.6 ms or 95.2% in 24.7 ms on an H100, providing multiple accuracy-latency operating points from a single checkpoint; with two sampling steps and four action loops, it stays within 0.5 points of LoopedWAM on all three benchmarks. Ablations demonstrate that weight-shared depth preserves competitive performance, while aggressive action-depth reduction requires explicit budget-aware training. On a real AgileX PiPER arm, LoopedWAM succeeds in 71.3% of 80 trials across four tasks.",
-      "authors": "Anh Dao, Xinxin Liu, Hang Yu, Jeffrey A Chan Santiago, Yuzhang Shang",
-      "date": "2026-11-19",
-      "published": "2026-11-19",
-      "url": "https://arxiv.org/abs/2611.25595",
-      "arxiv": "https://arxiv.org/abs/2611.25595",
-      "pdf": "https://arxiv.org/pdf/2611.25595.pdf",
-      "upvotes": 6,
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "source": "hf",
-      "topics": [
-        "World Model",
-        "Imitation Learning",
-        "Dataset",
-        "WAM"
-      ],
-      "tags": [
-        "World Model",
-        "Imitation Learning",
-        "Dataset",
-        "WAM"
-      ],
-      "hfUrl": "https://huggingface.co/papers/2611.25595"
     },
     {
       "id": "2611.26103",
@@ -222976,237 +222996,6 @@
       "categories": [
         "cs.CV",
         "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Navigation"
-      ],
-      "tags": [
-        "Navigation"
-      ]
-    },
-    {
-      "id": "2111.14693",
-      "title": "SAGCI-System: Towards Sample-Efficient, Generalizable, Compositional, and Incremental Robot Learning",
-      "abstract": "Building general-purpose robots to perform a diverse range of tasks in a large variety of environments in the physical world at the human level is extremely challenging. It requires the robot learning to be sample-efficient, generalizable, compositional, and incremental. In this work, we introduce a systematic learning framework called SAGCI-system towards achieving these above four requirements. Our system first takes the raw point clouds gathered by the camera mounted on the robot's wrist as the inputs and produces initial modeling of the surrounding environment represented as a file of Unified Robot Description Format (URDF). Our system adopts a learning-augmented differentiable simulation that loads the URDF. The robot then utilizes the interactive perception to interact with the environment to online verify and modify the URDF. Leveraging the differentiable simulation, we propose a model-based learning algorithm combining object-centric and robot-centric stages to efficiently produce policies to accomplish manipulation tasks. We apply our system to perform articulated object manipulation tasks, both in the simulation and the real world. Extensive experiments demonstrate the effectiveness of our proposed learning framework. Supplemental materials and videos are available on https://sites.google.com/view/egci.",
-      "authors": "Jun Lv, Qiaojun Yu, Lin Shao, Wenhai Liu, Wenqiang Xu, Cewu Lu",
-      "date": "2021-11-29",
-      "published": "2021-11-29",
-      "arxiv": "https://arxiv.org/abs/2111.14693",
-      "pdf": "https://arxiv.org/pdf/2111.14693.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Manipulation",
-        "Imitation Learning",
-        "Foundation Models",
-        "3D / Perception"
-      ],
-      "tags": [
-        "Manipulation",
-        "Imitation Learning",
-        "Foundation Models",
-        "3D / Perception"
-      ]
-    },
-    {
-      "id": "2111.15002",
-      "title": "LEGS: Learning Efficient Grasp Sets for Exploratory Grasping",
-      "abstract": "While deep learning has enabled significant progress in designing general purpose robot grasping systems, there remain objects which still pose challenges for these systems. Recent work on Exploratory Grasping has formalized the problem of systematically exploring grasps on these adversarial objects and explored a multi-armed bandit model for identifying high-quality grasps on each object stable pose. However, these systems are still limited to exploring a small number or grasps on each object. We present Learned Efficient Grasp Sets (LEGS), an algorithm that efficiently explores thousands of possible grasps by maintaining small active sets of promising grasps and determining when it can stop exploring the object with high confidence. Experiments suggest that LEGS can identify a high-quality grasp more efficiently than prior algorithms which do not use active sets. In simulation experiments, we measure the gap between the success probability of the best grasp identified by LEGS, baselines, and the most-robust grasp (verified ground truth). After 3000 exploration steps, LEGS outperforms baseline algorithms on 10/14 and 25/39 objects on the Dex-Net Adversarial and EGAD! datasets respectively. We then evaluate LEGS in physical experiments; trials on 3 challenging objects suggest that LEGS converges to high-performing grasps significantly faster than baselines. See https://sites.google.com/view/legs-exp-grasping for supplemental material and videos.",
-      "authors": "Letian Fu, Michael Danielczuk, Ashwin Balakrishna, Daniel S. Brown, Jeffrey Ichnowski, Eugen Solowjow, Ken Goldberg",
-      "date": "2021-11-29",
-      "published": "2021-11-29",
-      "arxiv": "https://arxiv.org/abs/2111.15002",
-      "pdf": "https://arxiv.org/pdf/2111.15002.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Grasping",
-        "Navigation",
-        "Dataset"
-      ],
-      "tags": [
-        "Grasping",
-        "Navigation",
-        "Dataset"
-      ]
-    },
-    {
-      "id": "2111.14666",
-      "title": "An in-depth experimental study of sensor usage and visual reasoning of robots navigating in real environments",
-      "abstract": "Visual navigation by mobile robots is classically tackled through SLAM plus optimal planning, and more recently through end-to-end training of policies implemented as deep networks. While the former are often limited to waypoint planning, but have proven their efficiency even on real physical environments, the latter solutions are most frequently employed in simulation, but have been shown to be able learn more complex visual reasoning, involving complex semantical regularities. Navigation by real robots in physical environments is still an open problem. End-to-end training approaches have been thoroughly tested in simulation only, with experiments involving real robots being restricted to rare performance evaluations in simplified laboratory conditions. In this work we present an in-depth study of the performance and reasoning capacities of real physical agents, trained in simulation and deployed to two different physical environments. Beyond benchmarking, we provide insights into the generalization capabilities of different agents training in different conditions. We visualize sensor usage and the importance of the different types of signals. We show, that for the PointGoal task, an agent pre-trained on wide variety of tasks and fine-tuned on a simulated version of the target environment can reach competitive performance without modelling any sim2real transfer, i.e. by deploying the trained agent directly from simulation to a real physical robot.",
-      "authors": "Assem Sadek, Guillaume Bono, Boris Chidlovskii, Christian Wolf",
-      "date": "2021-11-29",
-      "published": "2021-11-29",
-      "arxiv": "https://arxiv.org/abs/2111.14666",
-      "pdf": "https://arxiv.org/pdf/2111.14666.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.AI",
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Navigation",
-        "Sim2Real",
-        "Dataset"
-      ],
-      "tags": [
-        "Navigation",
-        "Sim2Real",
-        "Dataset"
-      ]
-    },
-    {
-      "id": "2111.14343",
-      "title": "Anomaly-Aware Semantic Segmentation by Leveraging Synthetic-Unknown Data",
-      "abstract": "Anomaly awareness is an essential capability for safety-critical applications such as autonomous driving. While recent progress of robotics and computer vision has enabled anomaly detection for image classification, anomaly detection on semantic segmentation is less explored. Conventional anomaly-aware systems assuming other existing classes as out-of-distribution (pseudo-unknown) classes for training a model will result in two drawbacks. (1) Unknown classes, which applications need to cope with, might not actually exist during training time. (2) Model performance would strongly rely on the class selection. Observing this, we propose a novel Synthetic-Unknown Data Generation, intending to tackle the anomaly-aware semantic segmentation task. We design a new Masked Gradient Update (MGU) module to generate auxiliary data along the boundary of in-distribution data points. In addition, we modify the traditional cross-entropy loss to emphasize the border data points. We reach the state-of-the-art performance on two anomaly segmentation datasets. Ablation studies also demonstrate the effectiveness of proposed modules.",
-      "authors": "Guan-Rong Lu, Yueh-Cheng Liu, Tung-I Chen, Hung-Ting Su, Tsung-Han Wu, Winston H. Hsu",
-      "date": "2021-11-29",
-      "published": "2021-11-29",
-      "arxiv": "https://arxiv.org/abs/2111.14343",
-      "pdf": "https://arxiv.org/pdf/2111.14343.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.CV"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Dataset",
-        "Autonomous Driving"
-      ],
-      "tags": [
-        "Dataset",
-        "Autonomous Driving"
-      ]
-    },
-    {
-      "id": "2111.14990",
-      "title": "MIXER: A Principled Framework for Multimodal, Multiway Data Association",
-      "abstract": "A fundamental problem in robotic perception is matching identical objects or data, with applications such as loop closure detection, place recognition, object tracking, and map fusion. While the problem becomes considerably more challenging when matching should be done jointly across multiple, multimodal sets of data, the robustness and accuracy of matching in the presence of noise and outliers can be greatly improved in this setting. At present, multimodal techniques do not leverage multiway information, and multiway techniques do not incorporate different modalities, leading to inferior results. In contrast, we present a principled mixed-integer quadratic framework to address this issue. We use a novel continuous relaxation in a projected gradient descent algorithm that guarantees feasible solutions of the integer program are obtained efficiently. We demonstrate experimentally that correspondences obtained from our approach are more stable to noise and errors than state-of-the-art techniques. Tested on a robotics dataset, our algorithm resulted in a 35% increase in F1 score when compared to the best alternative.",
-      "authors": "Parker C. Lusk, Ronak Roy, Kaveh Fathian, Jonathan P. How",
-      "date": "2021-11-29",
-      "published": "2021-11-29",
-      "arxiv": "https://arxiv.org/abs/2111.14990",
-      "pdf": "https://arxiv.org/pdf/2111.14990.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Dataset"
-      ],
-      "tags": [
-        "Dataset"
-      ]
-    },
-    {
-      "id": "2111.14987",
-      "title": "Ankle Torque During Mid-Stance Does Not Lower Energy Requirements of Steady Gaits",
-      "abstract": "In this paper, we investigate whether applying ankle torques during mid-stance can be a more effective way to reduce energetic cost of locomotion than actuating leg length alone. Ankles are useful in human gaits for many reasons including static balancing. In this work, we specifically avoid the heel-strike and toe-off benefits to investigate whether the progression of the center of pressure from heel-to-toe during mid-stance, or some other approach, is beneficial in and of itself. We use an \"Ankle Actuated Spring Loaded Inverted Pendulum\" model to simulate the shifting center of pressure dynamics, and trajectory optimization is applied to find limit cycles that minimize cost of transport. The results show that, for the vast majority of gaits, ankle torques do not affect cost of transport. Ankles reduce the cost of transport during a narrow band of gaits at the transition from grounded running to aerial running. This suggests that applying ankle torque during mid-stance of a steady gait is not a directly beneficial strategy, but is most likely a path between beneficial heel-strikes and toe-offs.",
-      "authors": "Mike Hector, Kevin Green, Burak Sencer, Jonathan Hurst",
-      "date": "2021-11-29",
-      "published": "2021-11-29",
-      "arxiv": "https://arxiv.org/abs/2111.14987",
-      "pdf": "https://arxiv.org/pdf/2111.14987.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Locomotion"
-      ],
-      "tags": [
-        "Locomotion"
-      ]
-    },
-    {
-      "id": "2111.14972",
-      "title": "Design and Control of a Recovery System for Legged Robots",
-      "abstract": "This paper describes the design and control of a support and recovery system for use with planar legged robots. The system operates in three modes. First, it can be operated in a fully transparent mode where no forces are applied to the robot. In this mode, the system follows the robot closely to be able to quickly catch the robot if needed. Second, it can provide a vertical supportive force to assist a robot during operation. Third, it can catch the robot and pull it away from the ground after a failure to avoid falls and the associated damages. In this mode, the system automatically resets the robot after a trial allowing for multiple consecutive trials to be run without manual intervention. The supportive forces are applied to the robot through an actuated cable and pulley system that uses series elastic actuation with a unidirectional spring to enable truly transparent operation. The nonlinear nature of this system necessitates careful design of controllers to ensure predictable, safe behaviors. In this paper we introduce the mechatronic design of the recovery system, develop suitable controllers, and evaluate the system's performance on the bipedal robot RAMone.",
-      "authors": "Kevin Green, Nils Smit-Anseeuw, Rodney Gleason, C. David Remy",
-      "date": "2021-11-29",
-      "published": "2021-11-29",
-      "arxiv": "https://arxiv.org/abs/2111.14972",
-      "pdf": "https://arxiv.org/pdf/2111.14972.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Locomotion"
-      ],
-      "tags": [
-        "Locomotion"
-      ]
-    },
-    {
-      "id": "2111.14433",
-      "title": "Testing Robot System Safety by creating Hazardous Human Worker Behavior in Simulation",
-      "abstract": "We introduce a novel simulation-based approach to identify hazards that result from unexpected worker behavior in human-robot collaboration. Simulation-based safety testing must take into account the fact that human behavior is variable and that human error can occur. When only the expected worker behavior is simulated, critical hazards can remain undiscovered. On the other hand, simulating all possible worker behaviors is computationally infeasible. This raises the problem of how to find interesting (i.e., potentially hazardous) worker behaviors given a limited number of simulation runs. We frame this as a search problem in the space of possible worker behaviors. Because this search space can get quite complex, we introduce the following measures: (1) Search space restriction based on workflow-constraints, (2) prioritization of behaviors based on how far they deviate from the nominal behavior, and (3) the use of a risk metric to guide the search towards high-risk behaviors which are more likely to expose hazards. We demonstrate the approach in a collaborative workflow scenario that involves a human worker, a robot arm, and a mobile robot.",
-      "authors": "Tom P. Huck, Christoph Ledermann, Torsten Kröger",
-      "date": "2021-11-29",
-      "published": "2021-11-29",
-      "arxiv": "https://arxiv.org/abs/2111.14433",
-      "pdf": "https://arxiv.org/pdf/2111.14433.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Robotics"
-      ],
-      "tags": [
-        "Robotics"
-      ]
-    },
-    {
-      "id": "2111.14314",
-      "title": "Braking and Body Angles Control of an Insect-Computer Hybrid Robot by Electrical Stimulation of Beetle Flight Muscle in Free Flight",
-      "abstract": "While engineers put lots of effort, resources, and time in building insect scale micro aerial vehicles (MAVs) that fly like insects, insects themselves are the real masters of flight. What if we would use living insect as platform for MAV instead? Here, we reported a flight control via electrical stimulation of a flight muscle of an insect-computer hybrid robot, which is the interface of a mountable wireless backpack controller and a living beetle. The beetle uses indirect flight muscles to drive wing flapping and three major direct flight muscles (basalar, subalar and third axilliary (3Ax) muscles) to control the kinematics of the wings for flight maneuver. While turning control was already achieved by stimulating basalar and 3Ax muscles, electrical stimulation of subalar muscles resulted in braking and elevation control in flight. We also demonstrated around 20 degrees of contralateral yaw and roll by stimulating individual subalar muscle. Stimulating both subalar muscles lead to an increase of 20 degrees in pitch and decelerate the flight by 1.5 m/s2 as well as an induce an elevation of 2 m/s2.",
-      "authors": "T. Thang Vo-Doan, V. Than Dung, Hirotaka Sato",
-      "date": "2021-11-29",
-      "published": "2021-11-29",
-      "arxiv": "https://arxiv.org/abs/2111.14314",
-      "pdf": "https://arxiv.org/pdf/2111.14314.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Robotics"
-      ],
-      "tags": [
-        "Robotics"
-      ]
-    },
-    {
-      "id": "2111.14295",
-      "title": "Frontier-led Swarming: Robust Multi-Robot Coverage of Unknown Environments",
-      "abstract": "This paper proposes a novel swarm-based control algorithm for exploration and coverage of unknown environments, while maintaining a formation that permits short-range communication. The algorithm combines two elements: swarm rules for maintaining a close-knit formation and frontier search for driving exploration and coverage. Inspired by natural systems in which large numbers of simple agents (e.g., schooling fish, flocking birds, swarming insects) perform complicated collective behaviors for efficiency and safety, the first element uses three simple rules to maintain a swarm formation. The second element provides a means to select promising regions to explore (and cover) by minimising a cost function involving robots' relative distance to frontier cells and the frontier's size. We tested the performance of our approach on heterogeneous and homogeneous groups of mobile robots in different environments. We measure both coverage performance and swarm formation statistics as indicators of the robots' ability to explore effectively while maintaining a formation conducive to short-range communication. Through a series of comparison experiments, we demonstrate that our proposed strategy has superior performance to recently presented map coverage methodologies and conventional swarming methods.",
-      "authors": "Vu Phi Tran, Matthew A. Garratt, Kathryn Kasmarik, Sreenatha G. Anavatti",
-      "date": "2021-11-29",
-      "published": "2021-11-29",
-      "arxiv": "https://arxiv.org/abs/2111.14295",
-      "pdf": "https://arxiv.org/pdf/2111.14295.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO",
-        "cs.MA"
       ],
       "source": "arxiv",
       "topics": [
