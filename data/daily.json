@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-05T07:58:31.908553+00:00",
+  "generatedAt": "2026-12-06T07:44:52.337009+00:00",
   "recentDays": 7,
   "archiveDays": 1825,
-  "recentCutoff": "2026-11-28",
-  "archiveCutoff": "2021-12-06",
-  "addedToday": 165,
-  "historyTotal": 9919,
-  "count": 453,
-  "archiveCount": 9057,
+  "recentCutoff": "2026-11-29",
+  "archiveCutoff": "2021-12-07",
+  "addedToday": 1,
+  "historyTotal": 9920,
+  "count": 427,
+  "archiveCount": 9084,
   "sources": {
     "hf": 44,
-    "arxiv": 409
+    "arxiv": 383
   },
   "archiveSources": {
-    "hf": 437,
-    "arxiv": 8620
+    "hf": 438,
+    "arxiv": 8646
   },
   "warnings": [],
   "papers": [
@@ -29,7 +29,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.00725",
       "arxiv": "https://arxiv.org/abs/2612.00725",
       "pdf": "https://arxiv.org/pdf/2612.00725.pdf",
-      "upvotes": 233,
+      "upvotes": 234,
       "tags": [
         "Navigation",
         "Imitation Learning",
@@ -57,7 +57,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.03411",
       "arxiv": "https://arxiv.org/abs/2612.03411",
       "pdf": "https://arxiv.org/pdf/2612.03411.pdf",
-      "upvotes": 40,
+      "upvotes": 45,
       "tags": [
         "Dataset"
       ],
@@ -77,7 +77,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.05163",
       "arxiv": "https://arxiv.org/abs/2612.05163",
       "pdf": "https://arxiv.org/pdf/2612.05163.pdf",
-      "upvotes": 38,
+      "upvotes": 39,
       "tags": [
         "Imitation Learning",
         "Reinforcement Learning",
@@ -104,7 +104,7 @@
       "url": "https://huggingface.co/papers/2612.03306",
       "arxiv": "https://arxiv.org/abs/2612.03306",
       "pdf": "https://arxiv.org/pdf/2612.03306.pdf",
-      "upvotes": 27,
+      "upvotes": 29,
       "categories": [
         "cs.CV",
         "cs.AI",
@@ -157,7 +157,7 @@
       "url": "https://huggingface.co/papers/2612.06090",
       "arxiv": "https://arxiv.org/abs/2612.06090",
       "pdf": "https://arxiv.org/pdf/2612.06090.pdf",
-      "upvotes": 5,
+      "upvotes": 6,
       "categories": [
         "cs.RO"
       ],
@@ -186,7 +186,7 @@
       "url": "https://huggingface.co/papers/2612.04415",
       "arxiv": "https://arxiv.org/abs/2612.04415",
       "pdf": "https://arxiv.org/pdf/2612.04415.pdf",
-      "upvotes": 3,
+      "upvotes": 4,
       "categories": [
         "cs.RO",
         "cs.CV",
@@ -204,6 +204,32 @@
       "hfUrl": "https://huggingface.co/papers/2612.04415"
     },
     {
+      "id": "2611.33145",
+      "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+      "abstract": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated. Existing benchmarks primarily assess spatial reasoning in static images or synthetic indoor environments, where semantic shortcuts often suffice, making it difficult to faithfully evaluate spatial reasoning capabilities in the wild. In light of this, we present Lost on Campus, a benchmark for evaluating ESR in large-scale real-world outdoor 3D environments reconstructed by 3D Gaussian Splatting. Our benchmark introduces a unified reasoning-action evaluation framework that seamlessly integrates diagnostic QA for isolated reasoning with closed-loop interactive navigation for active reasoning under multimodal instructions. To enable fine-grained diagnosis, we evaluate six capability aspects of ESR: action grounding, spatial foresight, metric awareness, goal-directed planning, ego-allocentric localization, and spatio-temporal consistency. Extensive experiments reveal that: (i) Compared to indoor settings, real-world outdoor environments impose substantially higher demands on spatial reasoning, where existing models exhibit poor performance; (ii) VLMs still struggle with fine-grained visual alignment, with failures in spatial foresight and ego-allocentric localization emerging as primary bottlenecks; (iii) Improving multimodal interaction capabilities and long-term spatial reasoning is crucial for advancing embodied intelligence. These findings highlight that faithful evaluation of ESR demands benchmarks tightly coupling perception, reasoning and action within realistic and continuous environments.",
+      "authors": "Zehan Zheng, Yanyuan Chen, Deming Li, Yutao Tang, Jianwen Xie, Alan Yuille, Jieneng Chen, Cheng Peng",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "url": "https://huggingface.co/papers/2611.33145",
+      "hfUrl": "https://huggingface.co/papers/2611.33145",
+      "arxiv": "https://arxiv.org/abs/2611.33145",
+      "pdf": "https://arxiv.org/pdf/2611.33145.pdf",
+      "upvotes": 3,
+      "tags": [
+        "VLA",
+        "Navigation",
+        "Dataset",
+        "3D / Perception"
+      ],
+      "topics": [
+        "VLA",
+        "Navigation",
+        "Dataset",
+        "3D / Perception"
+      ],
+      "source": "hf"
+    },
+    {
       "id": "2612.03276",
       "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
       "abstract": "As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. Experiences are inherently interdependent: revising one can alter when and how others apply, calling for experiences and their relations to evolve together. We present EmbodiEvo, a self-improvement framework that uses execution feedback to drive continual experience evolution. At its core is a Compositional Experience Graph that explicitly represents experiences and their relations. State-Grounded Experience Composition retrieves paths connecting current and target states, composing experiences from different tasks to guide execution in new tasks. Joint Experience Evolution uses execution trajectories and usage feedback to jointly plan updates to experiences and their relations while accounting for their dependencies. Extensive experiments demonstrate that EmbodiEvo continually improves held-out task success, outperforming the strongest baselines by 9.0%, 5.7%, and 10.0% on EB-Habitat, EB-ALFRED, and EmbodiedCLBench benchmarks, respectively.",
@@ -214,7 +240,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.03276",
       "arxiv": "https://arxiv.org/abs/2612.03276",
       "pdf": "https://arxiv.org/pdf/2612.03276.pdf",
-      "upvotes": 2,
+      "upvotes": 3,
       "tags": [
         "Dataset",
         "Simulator",
@@ -262,7 +288,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.02557",
       "arxiv": "https://arxiv.org/abs/2612.02557",
       "pdf": "https://arxiv.org/pdf/2612.02557.pdf",
-      "upvotes": 48,
+      "upvotes": 49,
       "tags": [
         "Navigation",
         "Reinforcement Learning",
@@ -423,8 +449,7 @@
         "Simulator",
         "Multi-task",
         "Embodied Vision",
-        "WAM",
-        "World Model"
+        "WAM"
       ],
       "tags": [
         "VLA",
@@ -2646,7 +2671,7 @@
       "hfUrl": "https://huggingface.co/papers/2611.35688",
       "arxiv": "https://arxiv.org/abs/2611.35688",
       "pdf": "https://arxiv.org/pdf/2611.35688.pdf",
-      "upvotes": 30,
+      "upvotes": 31,
       "tags": [
         "Imitation Learning",
         "Open-Source"
@@ -4693,7 +4718,7 @@
       "url": "https://arxiv.org/abs/2612.01893",
       "arxiv": "https://arxiv.org/abs/2612.01893",
       "pdf": "https://arxiv.org/pdf/2612.01893.pdf",
-      "upvotes": 3,
+      "upvotes": 4,
       "categories": [
         "cs.RO"
       ],
@@ -7381,6 +7406,36 @@
       "hfUrl": "https://huggingface.co/papers/2611.37854"
     },
     {
+      "id": "2611.41797",
+      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+      "abstract": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.",
+      "authors": "Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, Ziwei Liu",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41797",
+      "arxiv": "https://arxiv.org/abs/2611.41797",
+      "pdf": "https://arxiv.org/pdf/2611.41797.pdf",
+      "upvotes": 13,
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "source": "hf",
+      "topics": [
+        "VLA",
+        "World Model",
+        "Dataset",
+        "Simulator"
+      ],
+      "tags": [
+        "VLA",
+        "World Model",
+        "Dataset",
+        "Simulator"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2611.41797"
+    },
+    {
       "id": "2611.35690",
       "title": "Endogenous and Exogenous Memory for World Action Models",
       "abstract": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing methods typically either retain all past frames, or compress frames by their position in the episode rather than by their content, or select what to keep by content but rely on additional supervision. Moreover, even when the relevant frame is kept, an unexpected event, which cannot be predicted from the observed history, is often visible in a small region for only a few frames, so the policy may not attend to it. To address both limitations, we present EM-WAM, a world action model with two complementary memories, which use the video expert's own signals without additional supervision. Specifically, the endogenous memory is driven top-down by the task goal and records how the state changes as the task progresses. It uses a state-refresh score from the gated layers of the video expert to retain informative frames in full and compress the others into a few visual summary tokens. The exogenous memory is driven bottom-up by unexpected events. It stores these events and uses them to modulate the action expert, even after they are no longer visible. To evaluate how a policy maintains and updates its memory, we introduce RMBench-Dynamic, a benchmark of eight dual-arm manipulation tasks with unexpected events. Experiments show that EM-WAM achieves state-of-the-art performance on both RMBench (81.7%) and RMBench-Dynamic (58.8%), and succeeds in 57 of 60 real-robot trials.",
@@ -7411,36 +7466,6 @@
         "WAM"
       ],
       "hfUrl": "https://huggingface.co/papers/2611.35690"
-    },
-    {
-      "id": "2611.41797",
-      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
-      "abstract": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.",
-      "authors": "Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, Ziwei Liu",
-      "date": "2026-11-30",
-      "published": "2026-11-30",
-      "url": "https://arxiv.org/abs/2611.41797",
-      "arxiv": "https://arxiv.org/abs/2611.41797",
-      "pdf": "https://arxiv.org/pdf/2611.41797.pdf",
-      "upvotes": 11,
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "source": "hf",
-      "topics": [
-        "VLA",
-        "World Model",
-        "Dataset",
-        "Simulator"
-      ],
-      "tags": [
-        "VLA",
-        "World Model",
-        "Dataset",
-        "Simulator"
-      ],
-      "hfUrl": "https://huggingface.co/papers/2611.41797"
     },
     {
       "id": "2611.35375",
@@ -11216,7 +11241,9 @@
       "tags": [
         "VLA"
       ]
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "2611.38517",
       "title": "Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies",
@@ -11921,9 +11948,7 @@
       "tags": [
         "Navigation"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "2611.37025",
       "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
@@ -13734,7 +13759,7 @@
       "url": "https://huggingface.co/papers/2611.34675",
       "arxiv": "https://arxiv.org/abs/2611.34675",
       "pdf": "https://arxiv.org/pdf/2611.34675.pdf",
-      "upvotes": 11,
+      "upvotes": 12,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -15212,7 +15237,7 @@
       "url": "https://arxiv.org/abs/2611.34778",
       "arxiv": "https://arxiv.org/abs/2611.34778",
       "pdf": "https://arxiv.org/pdf/2611.34778.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "categories": [
         "cs.RO"
       ],
