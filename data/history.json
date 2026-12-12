@@ -242215,7 +242215,7 @@
       "hfUrl": "https://huggingface.co/papers/2611.35688",
       "arxiv": "https://arxiv.org/abs/2611.35688",
       "pdf": "https://arxiv.org/pdf/2611.35688.pdf",
-      "upvotes": 32,
+      "upvotes": 33,
       "tags": [
         "Imitation Learning",
         "Open-Source"
@@ -248254,7 +248254,7 @@
       "url": "https://arxiv.org/abs/2612.07966",
       "arxiv": "https://arxiv.org/abs/2612.07966",
       "pdf": "https://arxiv.org/pdf/2612.07966.pdf",
-      "upvotes": 14,
+      "upvotes": 15,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -251303,7 +251303,7 @@
       "url": "https://arxiv.org/abs/2612.10781",
       "arxiv": "https://arxiv.org/abs/2612.10781",
       "pdf": "https://arxiv.org/pdf/2612.10781.pdf",
-      "upvotes": 13,
+      "upvotes": 14,
       "categories": [
         "cs.RO"
       ],
@@ -252285,7 +252285,7 @@
       "hfUrl": "https://huggingface.co/papers/2611.39809",
       "arxiv": "https://arxiv.org/abs/2611.39809",
       "pdf": "https://arxiv.org/pdf/2611.39809.pdf",
-      "upvotes": 20,
+      "upvotes": 21,
       "tags": [
         "Imitation Learning",
         "Embodied Vision"
@@ -252402,7 +252402,7 @@
       "url": "https://arxiv.org/abs/2612.13611",
       "arxiv": "https://arxiv.org/abs/2612.13611",
       "pdf": "https://arxiv.org/pdf/2612.13611.pdf",
-      "upvotes": 1,
+      "upvotes": 2,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -256205,7 +256205,7 @@
       "url": "https://arxiv.org/abs/2612.14607",
       "arxiv": "https://arxiv.org/abs/2612.14607",
       "pdf": "https://arxiv.org/pdf/2612.14607.pdf",
-      "upvotes": 6,
+      "upvotes": 10,
       "categories": [
         "cs.LG",
         "cs.AI"
@@ -256349,7 +256349,7 @@
       "url": "https://arxiv.org/abs/2612.14377",
       "arxiv": "https://arxiv.org/abs/2612.14377",
       "pdf": "https://arxiv.org/pdf/2612.14377.pdf",
-      "upvotes": 27,
+      "upvotes": 30,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -256687,7 +256687,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.14234",
       "arxiv": "https://arxiv.org/abs/2612.14234",
       "pdf": "https://arxiv.org/pdf/2612.14234.pdf",
-      "upvotes": 9,
+      "upvotes": 10,
       "tags": [
         "VLA"
       ],
@@ -256804,7 +256804,7 @@
       "url": "https://huggingface.co/papers/2612.17172",
       "arxiv": "https://arxiv.org/abs/2612.17172",
       "pdf": "https://arxiv.org/pdf/2612.17172.pdf",
-      "upvotes": 46,
+      "upvotes": 51,
       "categories": [
         "cs.RO"
       ],
@@ -257595,7 +257595,7 @@
       "url": "https://huggingface.co/papers/2612.17132",
       "arxiv": "https://arxiv.org/abs/2612.17132",
       "pdf": "https://arxiv.org/pdf/2612.17132.pdf",
-      "upvotes": 16,
+      "upvotes": 20,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -257833,7 +257833,7 @@
       "url": "https://huggingface.co/papers/2612.16918",
       "arxiv": "https://arxiv.org/abs/2612.16918",
       "pdf": "https://arxiv.org/pdf/2612.16918.pdf",
-      "upvotes": 32,
+      "upvotes": 36,
       "categories": [
         "cs.CV",
         "cs.RO"
@@ -258364,7 +258364,7 @@
       "url": "https://huggingface.co/papers/2612.15683",
       "arxiv": "https://arxiv.org/abs/2612.15683",
       "pdf": "https://arxiv.org/pdf/2612.15683.pdf",
-      "upvotes": 4,
+      "upvotes": 8,
       "categories": [
         "cs.CV",
         "cs.AI",
@@ -258446,7 +258446,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.17181",
       "arxiv": "https://arxiv.org/abs/2612.17181",
       "pdf": "https://arxiv.org/pdf/2612.17181.pdf",
-      "upvotes": 92,
+      "upvotes": 127,
       "tags": [
         "World Model",
         "Reinforcement Learning",
@@ -258485,7 +258485,33 @@
         "Reinforcement Learning"
       ],
       "source": "hf"
+    },
+    "2612.09231": {
+      "id": "2612.09231",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "abstract": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to-any model, it can also convert between different 3D representations, such as NeRF weights and UDFs, and generate various 3D modalities from 2D inputs, including DINOv2 features and surface normals. Joint training across 3D modalities also leads to improved transfer performance on downstream tasks such as grasping, classification, and object pose prediction. We scale to 1T tokens across 1M objects and a 1B-parameter model. Pretrained models, training code, and the multimodal dataset are available on the project page at https://omnidimm.epfl.ch/",
+      "authors": "Jason Toskov, Oriol Barbany, Rishubh Singh, Jinya Sakurai, Efe Tarhan, Oğuzhan Fatih Kar, Roman Bachmann, Amir Zadeh, Jesse Allardice, Chuan Li, Carme Torras, Afshin Dehghan, Amir Zamir",
+      "date": "2026-12-11",
+      "published": "2026-12-11",
+      "url": "https://huggingface.co/papers/2612.09231",
+      "hfUrl": "https://huggingface.co/papers/2612.09231",
+      "arxiv": "https://arxiv.org/abs/2612.09231",
+      "pdf": "https://arxiv.org/pdf/2612.09231.pdf",
+      "upvotes": 0,
+      "tags": [
+        "Grasping",
+        "Dataset",
+        "Foundation Models",
+        "3D / Perception"
+      ],
+      "topics": [
+        "Grasping",
+        "Dataset",
+        "Foundation Models",
+        "3D / Perception"
+      ],
+      "source": "hf"
     }
   },
-  "generatedAt": "2026-12-11T15:18:55.455455+00:00"
+  "generatedAt": "2026-12-12T14:54:43.892070+00:00"
 }
