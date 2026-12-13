@@ -1,22 +1,24 @@
 {
-  "generatedAt": "2026-12-12T14:54:43.892070+00:00",
+  "generatedAt": "2026-12-13T13:34:26.709055+00:00",
   "recentDays": 7,
   "archiveDays": 1825,
-  "recentCutoff": "2026-12-05",
-  "archiveCutoff": "2021-12-13",
-  "addedToday": 1,
+  "recentCutoff": "2026-12-06",
+  "archiveCutoff": "2021-12-14",
+  "addedToday": 0,
   "historyTotal": 10356,
-  "count": 372,
-  "archiveCount": 9575,
+  "count": 332,
+  "archiveCount": 9615,
   "sources": {
-    "hf": 36,
-    "arxiv": 336
+    "hf": 35,
+    "arxiv": 297
   },
   "archiveSources": {
-    "hf": 504,
-    "arxiv": 9071
+    "hf": 505,
+    "arxiv": 9110
   },
-  "warnings": [],
+  "warnings": [
+    "zero_new_today"
+  ],
   "papers": [
     {
       "id": "2612.17181",
@@ -29,7 +31,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.17181",
       "arxiv": "https://arxiv.org/abs/2612.17181",
       "pdf": "https://arxiv.org/pdf/2612.17181.pdf",
-      "upvotes": 127,
+      "upvotes": 133,
       "tags": [
         "World Model",
         "Reinforcement Learning",
@@ -57,7 +59,7 @@
       "url": "https://huggingface.co/papers/2612.17172",
       "arxiv": "https://arxiv.org/abs/2612.17172",
       "pdf": "https://arxiv.org/pdf/2612.17172.pdf",
-      "upvotes": 51,
+      "upvotes": 91,
       "categories": [
         "cs.RO"
       ],
@@ -89,7 +91,7 @@
       "url": "https://huggingface.co/papers/2612.16918",
       "arxiv": "https://arxiv.org/abs/2612.16918",
       "pdf": "https://arxiv.org/pdf/2612.16918.pdf",
-      "upvotes": 36,
+      "upvotes": 37,
       "categories": [
         "cs.CV",
         "cs.RO"
@@ -119,7 +121,7 @@
       "url": "https://huggingface.co/papers/2612.17132",
       "arxiv": "https://arxiv.org/abs/2612.17132",
       "pdf": "https://arxiv.org/pdf/2612.17132.pdf",
-      "upvotes": 20,
+      "upvotes": 22,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -148,7 +150,7 @@
       "url": "https://huggingface.co/papers/2612.15683",
       "arxiv": "https://arxiv.org/abs/2612.15683",
       "pdf": "https://arxiv.org/pdf/2612.15683.pdf",
-      "upvotes": 8,
+      "upvotes": 9,
       "categories": [
         "cs.CV",
         "cs.AI",
@@ -1897,7 +1899,7 @@
       "url": "https://arxiv.org/abs/2612.14377",
       "arxiv": "https://arxiv.org/abs/2612.14377",
       "pdf": "https://arxiv.org/pdf/2612.14377.pdf",
-      "upvotes": 30,
+      "upvotes": 31,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -1918,26 +1920,6 @@
       "hfUrl": "https://huggingface.co/papers/2612.14377"
     },
     {
-      "id": "2612.11416",
-      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
-      "abstract": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate's representation. We train 2B and 27B models using recursive self-improvement (RSI), with recurring evaluation errors guiding successive training runs. In a controlled three-seed text study, MoR improves in-domain accuracy by 1.0 percentage point overall and by 4.1 points on questions with ten or more candidates. Over successive RSI rounds, the 2B model improves from 35.3 to 64.5 on the public Decision Index text track. We also introduce the Multimodal Agent Decision Index (MADI), a held-out benchmark of 4,400 image and video decisions spanning six grounded capabilities. VLX-Decide-27B leads all 29 baselines across all six capabilities, achieving a MADI score of 85.9. VLX-Decide-2B scores 80.4, exceeding the strongest baseline, a 27B model, by 9.2 points.",
-      "authors": "Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee",
-      "date": "2026-12-09",
-      "published": "2026-12-09",
-      "url": "https://huggingface.co/papers/2612.11416",
-      "hfUrl": "https://huggingface.co/papers/2612.11416",
-      "arxiv": "https://arxiv.org/abs/2612.11416",
-      "pdf": "https://arxiv.org/pdf/2612.11416.pdf",
-      "upvotes": 11,
-      "tags": [
-        "Dataset"
-      ],
-      "topics": [
-        "Dataset"
-      ],
-      "source": "hf"
-    },
-    {
       "id": "2612.14607",
       "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
       "abstract": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors. SpatialRT compiles static geometry and global illumination in seconds into one shared O(1) GPU scene cache, fusing it in CUDA registers by metric depth with dynamic robots, objects, and peer agents stepped by any physics backend. Compatible with Unreal Engine 5, Isaac Lab, RoboLab, and MuJoCo in two lines of Python, SpatialRT unlocks 65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators) across datacenter and desktop GPUs. SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench. Across multi-GPU clusters, SpatialRT delivers 342x-1,427x photorealistic simulation acceleration (378x on 48 GPUs; 397.7x on 1.1B OpenFlyV2 VLA rollouts), speeds up online RL and interactive imitation by 41.3x-140.9x, and enables co-resident 6B world-action model post-training on headless 80 GiB GPUs (5.6x render, 3.3x coupled speedup) with zero-shot transfer to live Unreal Engine 5.8.2.See the code and project page: https://github.com/xkqin/SpatialRT",
@@ -1947,7 +1929,7 @@
       "url": "https://arxiv.org/abs/2612.14607",
       "arxiv": "https://arxiv.org/abs/2612.14607",
       "pdf": "https://arxiv.org/pdf/2612.14607.pdf",
-      "upvotes": 10,
+      "upvotes": 11,
       "categories": [
         "cs.LG",
         "cs.AI"
@@ -1970,6 +1952,26 @@
         "Embodied Vision"
       ],
       "hfUrl": "https://huggingface.co/papers/2612.14607"
+    },
+    {
+      "id": "2612.11416",
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "abstract": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate's representation. We train 2B and 27B models using recursive self-improvement (RSI), with recurring evaluation errors guiding successive training runs. In a controlled three-seed text study, MoR improves in-domain accuracy by 1.0 percentage point overall and by 4.1 points on questions with ten or more candidates. Over successive RSI rounds, the 2B model improves from 35.3 to 64.5 on the public Decision Index text track. We also introduce the Multimodal Agent Decision Index (MADI), a held-out benchmark of 4,400 image and video decisions spanning six grounded capabilities. VLX-Decide-27B leads all 29 baselines across all six capabilities, achieving a MADI score of 85.9. VLX-Decide-2B scores 80.4, exceeding the strongest baseline, a 27B model, by 9.2 points.",
+      "authors": "Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee",
+      "date": "2026-12-09",
+      "published": "2026-12-09",
+      "url": "https://huggingface.co/papers/2612.11416",
+      "hfUrl": "https://huggingface.co/papers/2612.11416",
+      "arxiv": "https://arxiv.org/abs/2612.11416",
+      "pdf": "https://arxiv.org/pdf/2612.11416.pdf",
+      "upvotes": 11,
+      "tags": [
+        "Dataset"
+      ],
+      "topics": [
+        "Dataset"
+      ],
+      "source": "hf"
     },
     {
       "id": "2612.13303",
@@ -2001,7 +2003,7 @@
       "url": "https://arxiv.org/abs/2612.15277",
       "arxiv": "https://arxiv.org/abs/2612.15277",
       "pdf": "https://arxiv.org/pdf/2612.15277.pdf",
-      "upvotes": 0,
+      "upvotes": 1,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -3699,7 +3701,7 @@
       "url": "https://arxiv.org/abs/2612.13611",
       "arxiv": "https://arxiv.org/abs/2612.13611",
       "pdf": "https://arxiv.org/pdf/2612.13611.pdf",
-      "upvotes": 2,
+      "upvotes": 3,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -8822,7 +8824,9 @@
       "tags": [
         "LLM Agent"
       ]
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "2612.08887",
       "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
@@ -9887,9 +9891,7 @@
       "tags": [
         "VLA"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "2612.00725",
       "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
@@ -9976,7 +9978,7 @@
       "url": "https://huggingface.co/papers/2612.03306",
       "arxiv": "https://arxiv.org/abs/2612.03306",
       "pdf": "https://arxiv.org/pdf/2612.03306.pdf",
-      "upvotes": 34,
+      "upvotes": 35,
       "categories": [
         "cs.CV",
         "cs.AI",
@@ -11644,7 +11646,7 @@
       "url": "https://arxiv.org/abs/2612.05284",
       "arxiv": "https://arxiv.org/abs/2612.05284",
       "pdf": "https://arxiv.org/pdf/2612.05284.pdf",
-      "upvotes": 17,
+      "upvotes": 18,
       "categories": [
         "cs.RO"
       ],
