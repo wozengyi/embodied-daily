@@ -1,25 +1,141 @@
 {
-  "generatedAt": "2026-12-13T13:34:26.709055+00:00",
+  "generatedAt": "2026-12-14T14:27:07.208825+00:00",
   "recentDays": 7,
   "archiveDays": 1825,
-  "recentCutoff": "2026-12-06",
-  "archiveCutoff": "2021-12-14",
-  "addedToday": 0,
-  "historyTotal": 10356,
-  "count": 332,
-  "archiveCount": 9615,
+  "recentCutoff": "2026-12-07",
+  "archiveCutoff": "2021-12-15",
+  "addedToday": 5,
+  "historyTotal": 10361,
+  "count": 305,
+  "archiveCount": 9647,
   "sources": {
-    "hf": 35,
-    "arxiv": 297
+    "hf": 42,
+    "arxiv": 263
   },
   "archiveSources": {
-    "hf": 505,
-    "arxiv": 9110
+    "hf": 506,
+    "arxiv": 9141
   },
-  "warnings": [
-    "zero_new_today"
-  ],
+  "warnings": [],
   "papers": [
+    {
+      "id": "2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
+      "authors": "Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei, Zhipeng Hu, Wenbo Li, Jiakai Zhou, Ke Cheng, Xu Fu, Zhijun Chen, Chunyang Zhu, Xin Xu, Jiaji Rao, Xi Luo, Lei Ke, Wenhao Tang, Qiuyi Gu, Xu Chen, Rui Ao, Kangyu Li, Minhang Huang, Chao Chen, Yuzhuo Miao, Jialin Zhang, Baodong Wu, Quanlu Zhang, Boxun Li, Wenbo Ding, Yu Wang, Feng Gao, Chao Yu",
+      "date": "2026-12-14",
+      "published": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.18627",
+      "hfUrl": "https://huggingface.co/papers/2612.18627",
+      "arxiv": "https://arxiv.org/abs/2612.18627",
+      "pdf": "https://arxiv.org/pdf/2612.18627.pdf",
+      "upvotes": 50,
+      "tags": [
+        "VLA",
+        "Dataset"
+      ],
+      "topics": [
+        "VLA",
+        "Dataset"
+      ],
+      "source": "hf"
+    },
+    {
+      "id": "2612.17541",
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "abstract": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success rate of π_{0.5} falls from 46% to 10%. Yet the same policy recovers its full 46% success if held still until the partner is ready. The policies know what to do, but not when. They follow the timing of their demonstrations rather than their partner's. We trace this to action leakage in action chunking. While a policy waits, the chunk of actions it learns to predict already contains the departure that follows the wait, so it learns to guess when to move on instead of waiting for its partner. We propose Fermata, three simple remedies that prevent early departures: they replace the leaked departure with the held waiting pose, mask it from the loss, or hold the left arm with a learned wait detector. Each remedy more than doubles the success rate of π_{0.5} under long pauses, from 10% to between 27% and 34%. On a physical bimanual robot, replacing this departure with the held waiting pose raises success under an 8 s pause from 22% to 50%.",
+      "authors": "Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim, Yunsung Lee",
+      "date": "2026-12-14",
+      "published": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.17541",
+      "hfUrl": "https://huggingface.co/papers/2612.17541",
+      "arxiv": "https://arxiv.org/abs/2612.17541",
+      "pdf": "https://arxiv.org/pdf/2612.17541.pdf",
+      "upvotes": 38,
+      "tags": [
+        "Imitation Learning",
+        "Bimanual",
+        "Dataset"
+      ],
+      "topics": [
+        "Imitation Learning",
+        "Bimanual",
+        "Dataset"
+      ],
+      "source": "hf"
+    },
+    {
+      "id": "2612.18985",
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "abstract": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines conditioned on text and an initial frame. In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. To probe action following, we hold or reverse the commanded trajectory and generate counterfactual futures from the same initial frame. During continued world-action pretraining at a fixed update count, expanding Mixture-H from 10k to 982k distinct windows monotonically reduces held-out action loss from 0.02561 to 0.00781. In a RoboTwin fine-tuning pilot, replacing 20% of simulator head views raises clean Elo by +52 over simulator-only training, whereas larger quotas hurt clean performance despite gains under randomization. Together, these results point to a single world model as a data platform for both pretraining and task fine-tuning.",
+      "authors": "Weiyang Jin, Haoyu Wu, Songchun Zhang, Jun-hao Zhuang, Yaowei Li, Zihan Su, Yuming Li, Haoran Li, Xinyu Lian, Xiaoxiao Ma, Sihan Xu, Shuai Liu, Haoyang Huang, Zeyue Xue, Nan Duan, Xihui Liu",
+      "date": "2026-12-14",
+      "published": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.18985",
+      "hfUrl": "https://huggingface.co/papers/2612.18985",
+      "arxiv": "https://arxiv.org/abs/2612.18985",
+      "pdf": "https://arxiv.org/pdf/2612.18985.pdf",
+      "upvotes": 32,
+      "tags": [
+        "World Model",
+        "Simulator"
+      ],
+      "topics": [
+        "World Model",
+        "Simulator"
+      ],
+      "source": "hf"
+    },
+    {
+      "id": "2612.18396",
+      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+      "abstract": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when the capture gripper and wrist camera are replicated on the robot, while controller-native interfaces such as SONIC's motion tokens are tied to their source robot-controller configuration and require frequent re-adaptation as that configuration changes. This limits direct pooling of demonstrations across systems. To address this limitation, we present Σ-0, which learns from achieved geometry: head, root, and wrist poses and ten fingertip positions, computed from measured states by forward kinematics or from human motion tracking. Each source provides these labels without matching hardware or converting data into a controller's action space. To make such lossy labels sufficient, Σ-0 supervises fingertips where they act in the scene and executes predicted chunks continuously under inference and tracking delays, using one whole-body controller fixed across all tasks and sources. On three local G1 tasks, adding human demonstrations and a second teleoperation source raises mean success from 53.3% to 83.3% in distribution and from 8.3% to 61.7% on objects unseen in the initial teleoperation pool. Policies trained entirely on public demonstrations achieve 65-100% success across five evaluated tasks, including the first stage of a longer sorting sequence. These results show that dexterous whole-body demonstrations can be reused across collection systems without matching hardware or controllers.",
+      "authors": "Sheng Yin, Rui Li, Jiabao Tang, Yingzhu Wang, Hanfang Liang, Qingyao Xu, Zibo Zhou, Jiayue Du, Weixin Li, Yue Hu, Yunhong Wang, Siheng Chen",
+      "date": "2026-12-14",
+      "published": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.18396",
+      "hfUrl": "https://huggingface.co/papers/2612.18396",
+      "arxiv": "https://arxiv.org/abs/2612.18396",
+      "pdf": "https://arxiv.org/pdf/2612.18396.pdf",
+      "upvotes": 3,
+      "tags": [
+        "Humanoid",
+        "Dexterous",
+        "Teleoperation",
+        "Dataset"
+      ],
+      "topics": [
+        "Humanoid",
+        "Dexterous",
+        "Teleoperation",
+        "Dataset"
+      ],
+      "source": "hf"
+    },
+    {
+      "id": "2612.18043",
+      "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+      "abstract": "Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot's changing capabilities. We present RePract, a real-to-sim-to-real framework that couples recovery skill learning with adaptive practice generation. Starting from a frozen nominal assembly program, RePract uses laser inspection to identify geometric deviations and collect deployment failure records. These records guide the selection of simulation models whose rollouts reproduce the observed failure classes. Executing the nominal program from perturbed layouts in the selected models generates recovery states, with practice prioritizing those the current recovery program cannot solve. Independent coding agents refine candidate recovery programs, and held-out simulation states select the program for the next round. RePract then updates the practice generator: recovery gains in simulation and reductions in corresponding deployment failures jointly guide simulation model sampling, while remaining failure frequencies determine practice allocation. This practice to recover, learn to practice loop connects recovery improvement with adaptation of the experience used for subsequent learning. Across six precision assembly tasks, RePract achieves 71.7% success in sim-to-sim evaluation from Isaac Sim to MuJoCo, compared with 52.3% for the strongest baseline. On physical robots, one round of recovery practice achieves 8/10 successes on Gear Mesh Insertion and 10/10 on Dual-Shaft Cover Assembly.",
+      "authors": "Zhiling Chen, Jingzhan Ge, Guanxiang Jing, Ruimin Chen, Mohsen Imani, Farhad Imani",
+      "date": "2026-12-14",
+      "published": "2026-12-14",
+      "url": "https://huggingface.co/papers/2612.18043",
+      "hfUrl": "https://huggingface.co/papers/2612.18043",
+      "arxiv": "https://arxiv.org/abs/2612.18043",
+      "pdf": "https://arxiv.org/pdf/2612.18043.pdf",
+      "upvotes": 2,
+      "tags": [
+        "Sim2Real",
+        "Imitation Learning",
+        "Simulator"
+      ],
+      "topics": [
+        "Sim2Real",
+        "Imitation Learning",
+        "Simulator"
+      ],
+      "source": "hf"
+    },
     {
       "id": "2612.17181",
       "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
@@ -59,7 +175,7 @@
       "url": "https://huggingface.co/papers/2612.17172",
       "arxiv": "https://arxiv.org/abs/2612.17172",
       "pdf": "https://arxiv.org/pdf/2612.17172.pdf",
-      "upvotes": 91,
+      "upvotes": 98,
       "categories": [
         "cs.RO"
       ],
@@ -91,7 +207,7 @@
       "url": "https://huggingface.co/papers/2612.16918",
       "arxiv": "https://arxiv.org/abs/2612.16918",
       "pdf": "https://arxiv.org/pdf/2612.16918.pdf",
-      "upvotes": 37,
+      "upvotes": 38,
       "categories": [
         "cs.CV",
         "cs.RO"
@@ -121,7 +237,7 @@
       "url": "https://huggingface.co/papers/2612.17132",
       "arxiv": "https://arxiv.org/abs/2612.17132",
       "pdf": "https://arxiv.org/pdf/2612.17132.pdf",
-      "upvotes": 22,
+      "upvotes": 24,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -150,7 +266,7 @@
       "url": "https://huggingface.co/papers/2612.15683",
       "arxiv": "https://arxiv.org/abs/2612.15683",
       "pdf": "https://arxiv.org/pdf/2612.15683.pdf",
-      "upvotes": 9,
+      "upvotes": 12,
       "categories": [
         "cs.CV",
         "cs.AI",
@@ -171,6 +287,32 @@
       "hfUrl": "https://huggingface.co/papers/2612.15683"
     },
     {
+      "id": "2612.09231",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "abstract": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to-any model, it can also convert between different 3D representations, such as NeRF weights and UDFs, and generate various 3D modalities from 2D inputs, including DINOv2 features and surface normals. Joint training across 3D modalities also leads to improved transfer performance on downstream tasks such as grasping, classification, and object pose prediction. We scale to 1T tokens across 1M objects and a 1B-parameter model. Pretrained models, training code, and the multimodal dataset are available on the project page at https://omnidimm.epfl.ch/",
+      "authors": "Jason Toskov, Oriol Barbany, Rishubh Singh, Jinya Sakurai, Efe Tarhan, Oğuzhan Fatih Kar, Roman Bachmann, Amir Zadeh, Jesse Allardice, Chuan Li, Carme Torras, Afshin Dehghan, Amir Zamir",
+      "date": "2026-12-11",
+      "published": "2026-12-11",
+      "url": "https://huggingface.co/papers/2612.09231",
+      "hfUrl": "https://huggingface.co/papers/2612.09231",
+      "arxiv": "https://arxiv.org/abs/2612.09231",
+      "pdf": "https://arxiv.org/pdf/2612.09231.pdf",
+      "upvotes": 3,
+      "tags": [
+        "Grasping",
+        "Dataset",
+        "Foundation Models",
+        "3D / Perception"
+      ],
+      "topics": [
+        "Grasping",
+        "Dataset",
+        "Foundation Models",
+        "3D / Perception"
+      ],
+      "source": "hf"
+    },
+    {
       "id": "2612.16508",
       "title": "Flow Model Post-Training as Representation Distribution Matching",
       "abstract": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as representation distribution matching (RDM). It matches samples to their reward-weighted distribution in feature space, letting high-reward samples guide updates without reward gradients. In embodied control, it compares actions sampled at the same visited state. Across diverse tasks and base models in visual generation and embodied control, it matches or surpasses state-of-the-art methods. On SD3.5-Medium and FLUX.1-dev, it raises total reward by 59.7% and 14.1% over the respective base models, outperforming DiffusionART and DiffusionNFT on total reward and two reward models excluded from training. Post-trained on simulated videos alone, Cosmos3-Super and Cosmos3-Nano score 67.8 and 63.7 on Physics-IQ Verified. In closed-loop driving, it improves the base policy's distance per at-fault event by 45.5%. In humanoid motion tracking from scratch, it surpasses FPO++ and Gaussian PPO on all seven motions with 33% fewer environment steps.",
@@ -181,7 +323,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.16508",
       "arxiv": "https://arxiv.org/abs/2612.16508",
       "pdf": "https://arxiv.org/pdf/2612.16508.pdf",
-      "upvotes": 1,
+      "upvotes": 2,
       "tags": [
         "Humanoid",
         "Reinforcement Learning"
@@ -193,30 +335,35 @@
       "source": "hf"
     },
     {
-      "id": "2612.09231",
-      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-      "abstract": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to-any model, it can also convert between different 3D representations, such as NeRF weights and UDFs, and generate various 3D modalities from 2D inputs, including DINOv2 features and surface normals. Joint training across 3D modalities also leads to improved transfer performance on downstream tasks such as grasping, classification, and object pose prediction. We scale to 1T tokens across 1M objects and a 1B-parameter model. Pretrained models, training code, and the multimodal dataset are available on the project page at https://omnidimm.epfl.ch/",
-      "authors": "Jason Toskov, Oriol Barbany, Rishubh Singh, Jinya Sakurai, Efe Tarhan, Oğuzhan Fatih Kar, Roman Bachmann, Amir Zadeh, Jesse Allardice, Chuan Li, Carme Torras, Afshin Dehghan, Amir Zamir",
-      "date": "2026-12-11",
-      "published": "2026-12-11",
-      "url": "https://huggingface.co/papers/2612.09231",
-      "hfUrl": "https://huggingface.co/papers/2612.09231",
-      "arxiv": "https://arxiv.org/abs/2612.09231",
-      "pdf": "https://arxiv.org/pdf/2612.09231.pdf",
-      "upvotes": 0,
-      "tags": [
-        "Grasping",
-        "Dataset",
-        "Foundation Models",
-        "3D / Perception"
+      "id": "2612.17072",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+      "authors": "Peiyan Li, Tianyi Xia, Yunfan Lou, Yutao Wang, Xiyu Zhu, Tianle Jin, Chengdong Xu, Zihan Wang, Zeding Li, Junjian Chi, Qisen Ma, Wenke Xia, Zhi Wang, Wen Ye, Yixiang Chen, Jiabing Yang, Yuan Xu, Yuze Zhu, Yide Guan, Wenxuan Song, Qiwei Li, Jun Guo, Pinxin Liu, Yingdong Hu, Dong An, Keji He, Chenyang Si, Shiyu Huang, Zhibo Pang, Sizhe An, Xiao Ma, Hanwu Liu, Yan Huang, Liang Wang, Tao Kong, Baoqiu Cui, Tieniu Tan",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17072",
+      "arxiv": "https://arxiv.org/abs/2612.17072",
+      "pdf": "https://arxiv.org/pdf/2612.17072.pdf",
+      "upvotes": 60,
+      "categories": [
+        "cs.RO"
       ],
+      "source": "hf",
       "topics": [
-        "Grasping",
-        "Dataset",
-        "Foundation Models",
-        "3D / Perception"
+        "VLA",
+        "World Model",
+        "Sim2Real",
+        "Open-Source",
+        "WAM"
       ],
-      "source": "hf"
+      "tags": [
+        "VLA",
+        "World Model",
+        "Sim2Real",
+        "Open-Source",
+        "WAM"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.17072"
     },
     {
       "id": "2612.15352",
@@ -534,36 +681,6 @@
         "Reinforcement Learning",
         "Dataset",
         "Tactile"
-      ]
-    },
-    {
-      "id": "2612.17072",
-      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-      "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
-      "authors": "Peiyan Li, Tianyi Xia, Yunfan Lou, Yutao Wang, Xiyu Zhu, Tianle Jin, Chengdong Xu, Zihan Wang, Zeding Li, Junjian Chi, Qisen Ma, Wenke Xia, Zhi Wang, Wen Ye, Yixiang Chen, Jiabing Yang, Yuan Xu, Yuze Zhu, Yide Guan, Wenxuan Song, Qiwei Li, Jun Guo, Pinxin Liu, Yingdong Hu, Dong An, Keji He, Chenyang Si, Shiyu Huang, Zhibo Pang, Sizhe An, Xiao Ma, Hanwu Liu, Yan Huang, Liang Wang, Tao Kong, Baoqiu Cui, Tieniu Tan",
-      "date": "2026-12-10",
-      "published": "2026-12-10",
-      "url": "https://arxiv.org/abs/2612.17072",
-      "arxiv": "https://arxiv.org/abs/2612.17072",
-      "pdf": "https://arxiv.org/pdf/2612.17072.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "VLA",
-        "World Model",
-        "Sim2Real",
-        "Open-Source",
-        "WAM"
-      ],
-      "tags": [
-        "VLA",
-        "World Model",
-        "Sim2Real",
-        "Open-Source",
-        "WAM"
       ]
     },
     {
@@ -1899,7 +2016,7 @@
       "url": "https://arxiv.org/abs/2612.14377",
       "arxiv": "https://arxiv.org/abs/2612.14377",
       "pdf": "https://arxiv.org/pdf/2612.14377.pdf",
-      "upvotes": 31,
+      "upvotes": 34,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -1929,7 +2046,7 @@
       "url": "https://arxiv.org/abs/2612.14607",
       "arxiv": "https://arxiv.org/abs/2612.14607",
       "pdf": "https://arxiv.org/pdf/2612.14607.pdf",
-      "upvotes": 11,
+      "upvotes": 12,
       "categories": [
         "cs.LG",
         "cs.AI"
@@ -1984,7 +2101,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.13303",
       "arxiv": "https://arxiv.org/abs/2612.13303",
       "pdf": "https://arxiv.org/pdf/2612.13303.pdf",
-      "upvotes": 2,
+      "upvotes": 3,
       "tags": [
         "Grasping"
       ],
@@ -2003,7 +2120,7 @@
       "url": "https://arxiv.org/abs/2612.15277",
       "arxiv": "https://arxiv.org/abs/2612.15277",
       "pdf": "https://arxiv.org/pdf/2612.15277.pdf",
-      "upvotes": 1,
+      "upvotes": 2,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -3566,7 +3683,7 @@
       "url": "https://huggingface.co/papers/2612.10935",
       "arxiv": "https://arxiv.org/abs/2612.10935",
       "pdf": "https://arxiv.org/pdf/2612.10935.pdf",
-      "upvotes": 49,
+      "upvotes": 50,
       "categories": [
         "cs.CV"
       ],
@@ -3661,6 +3778,59 @@
       "hfUrl": "https://huggingface.co/papers/2612.12528"
     },
     {
+      "id": "2612.13193",
+      "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+      "abstract": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. Consolidation packages tool compositions, checks, and recovery into skills exposed as native tools, producing Robota-Harness. Post-training adapts the strategy of a separate copy to each target task, retaining the inherited skills. On 34 RoboDojo configurations, Robota-Harness raises Opus 5.5 success from 9.1% to 49.4%. On jointly successful layouts, it runs 1.49 times faster and reduces model cost by 45.5% relative to the pretrained harness. The Opus-pretrained and consolidated harnesses transfer unchanged to PEAR and GPT-6.2 Astra. Direct reuse of Robota-Harness yields 24.4% and 65.3% success, respectively. With a platform adapter, the same strategy and tools also transfer to LIBERO-Long, raising Opus 5.5 success from 56% to 80% on unseen initial states. On ten RoboWild tasks, post-training from Robota-Harness reaches mean final task progress of 0.488 versus 0.293 from scratch after 30 updates per task. Post-training in a real-to-sim reconstruction of a dual-arm YAM cell transfers to the real robot for Mahjong Kong and Logo Assembly.",
+      "authors": "Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, Wenkun He, Zhuoyang Zhang, Dantong Niu, Yunong Liu, Boyi Li, Zhen Dong, Yuke Zhu, Linxi \"Jim\" Fan, Song Han, Han Cai",
+      "date": "2026-12-08",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13193",
+      "arxiv": "https://arxiv.org/abs/2612.13193",
+      "pdf": "https://arxiv.org/pdf/2612.13193.pdf",
+      "upvotes": 9,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "hf",
+      "topics": [
+        "Bimanual"
+      ],
+      "tags": [
+        "Bimanual"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.13193"
+    },
+    {
+      "id": "2612.13611",
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
+      "authors": "Zijing Hu, Fengda Zhang, Kesen Zhao, Jiachun Pan, Mingze Zhou, Weijia Wu, Kun Kuang",
+      "date": "2026-12-08",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13611",
+      "arxiv": "https://arxiv.org/abs/2612.13611",
+      "pdf": "https://arxiv.org/pdf/2612.13611.pdf",
+      "upvotes": 5,
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "source": "hf",
+      "topics": [
+        "VLA",
+        "World Model",
+        "Dataset",
+        "Foundation Models"
+      ],
+      "tags": [
+        "VLA",
+        "World Model",
+        "Dataset",
+        "Foundation Models"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.13611"
+    },
+    {
       "id": "2612.10944",
       "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
       "abstract": "World action models (WAMs) provide temporal supervision for robot control by predicting how observations evolve in demonstrations. Existing approaches, however, commonly predict targets in a fixed visual representation space, or rely on costly sampling-based planning over visual goals rather than direct language-guided control. We introduce JAM, a Joint-Embedding Predictive Action Model for multi-view, language-guided robot control that encodes each observation into a single state token for causal modeling over the observation history. Trained end-to-end with transition and action losses, JAM learns a single representation for both dynamics and control. Within this embedding space, the shared causal predictor serves as both a world model and a control policy. Given an action segment, it forecasts the next state transition; given a language instruction, it jointly generates an action chunk and predicts the resulting state change. At deployment, our 0.09B policy generates action chunks in closed loop from RGB observations and language instructions, without proprioceptive input. With a single forward pass per chunk, it runs 10.1x and 20.1x faster than pi0.5 and Fast-WAM, respectively, while achieving 98.4% average success on LIBERO. On RoboTwin 2.0, a 0.37B variant reaches 84.64% average success.",
@@ -3690,36 +3860,6 @@
         "WAM"
       ],
       "hfUrl": "https://huggingface.co/papers/2612.10944"
-    },
-    {
-      "id": "2612.13611",
-      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
-      "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
-      "authors": "Zijing Hu, Fengda Zhang, Kesen Zhao, Jiachun Pan, Mingze Zhou, Weijia Wu, Kun Kuang",
-      "date": "2026-12-08",
-      "published": "2026-12-08",
-      "url": "https://arxiv.org/abs/2612.13611",
-      "arxiv": "https://arxiv.org/abs/2612.13611",
-      "pdf": "https://arxiv.org/pdf/2612.13611.pdf",
-      "upvotes": 3,
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "source": "hf",
-      "topics": [
-        "VLA",
-        "World Model",
-        "Dataset",
-        "Foundation Models"
-      ],
-      "tags": [
-        "VLA",
-        "World Model",
-        "Dataset",
-        "Foundation Models"
-      ],
-      "hfUrl": "https://huggingface.co/papers/2612.13611"
     },
     {
       "id": "2612.13810",
@@ -5378,28 +5518,6 @@
       ]
     },
     {
-      "id": "2612.13193",
-      "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
-      "abstract": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. Consolidation packages tool compositions, checks, and recovery into skills exposed as native tools, producing Robota-Harness. Post-training adapts the strategy of a separate copy to each target task, retaining the inherited skills. On 34 RoboDojo configurations, Robota-Harness raises Opus 5.5 success from 9.1% to 49.4%. On jointly successful layouts, it runs 1.49 times faster and reduces model cost by 45.5% relative to the pretrained harness. The Opus-pretrained and consolidated harnesses transfer unchanged to PEAR and GPT-6.2 Astra. Direct reuse of Robota-Harness yields 24.4% and 65.3% success, respectively. With a platform adapter, the same strategy and tools also transfer to LIBERO-Long, raising Opus 5.5 success from 56% to 80% on unseen initial states. On ten RoboWild tasks, post-training from Robota-Harness reaches mean final task progress of 0.488 versus 0.293 from scratch after 30 updates per task. Post-training in a real-to-sim reconstruction of a dual-arm YAM cell transfers to the real robot for Mahjong Kong and Logo Assembly.",
-      "authors": "Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, Wenkun He, Zhuoyang Zhang, Dantong Niu, Yunong Liu, Boyi Li, Zhen Dong, Yuke Zhu, Linxi \"Jim\" Fan, Song Han, Han Cai",
-      "date": "2026-12-08",
-      "published": "2026-12-08",
-      "url": "https://arxiv.org/abs/2612.13193",
-      "arxiv": "https://arxiv.org/abs/2612.13193",
-      "pdf": "https://arxiv.org/pdf/2612.13193.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Bimanual"
-      ],
-      "tags": [
-        "Bimanual"
-      ]
-    },
-    {
       "id": "2612.12780",
       "title": "Nonlinear Model Order Reduction for Soft Robots: A Kernel-based Approach",
       "abstract": "The finite element method can accurately simulate soft robot deformation, but its computational cost limits real-time applications. Model order reduction (MOR) lowers this cost by projecting the dynamics onto a low-dimensional space, usually via a linear basis from proper orthogonal decomposition (POD). This basis cannot adapt as the robot deforms, which costs accuracy under large nonlinear deformation. We propose a nonlinear MOR framework that learns a compact representation of deformation from simulation snapshots using kernel principal component analysis. The learned map provides a reduced basis that adapts to the robot's state while retaining the mechanical equations, actuation constraints, and sparse force evaluation. We investigate kernel formulations and computational approximations to balance accuracy and runtime. Evaluation across diverse simulated soft robots explores accuracy, computational efficiency, and data requirements, with applications to forward simulation and inverse control. Comparisons with linear and nonlinear reduced models show the potential of kernel-based representations to improve accuracy while remaining effective with limited training data. These results support learned deformation maps as a practical foundation for efficient simulation and model-based control of soft robots undergoing nonlinear deformation.",
@@ -5626,6 +5744,33 @@
       ]
     },
     {
+      "id": "2612.10413",
+      "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+      "abstract": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions and recover motion. To this end, we present SuperArt, a framework that jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds. It alternates attention within and across states to predict shared geometry and groups superquadrics that move together. Each group is assigned a shared screw axis and state-specific joint parameters. On PartNet-Mobility, it achieves competitive L1 Chamfer errors with less variation across states than per-state decomposition methods. Beyond reconstruction, our superquadric representation yields more accurate articulation estimates than the baselines without primitive representations. We further demonstrate its applicability to robotic manipulation and rearticulable object generation.",
+      "authors": "Daeun Lee, Minkyun Seo, Tiago Novello, Elisabetta Fedele, Jaesik Park, Francis Engelmann",
+      "date": "2026-12-07",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10413",
+      "arxiv": "https://arxiv.org/abs/2612.10413",
+      "pdf": "https://arxiv.org/pdf/2612.10413.pdf",
+      "upvotes": 23,
+      "categories": [
+        "cs.CV"
+      ],
+      "source": "hf",
+      "topics": [
+        "Manipulation",
+        "Imitation Learning",
+        "3D / Perception"
+      ],
+      "tags": [
+        "Manipulation",
+        "Imitation Learning",
+        "3D / Perception"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.10413"
+    },
+    {
       "id": "2612.07941",
       "title": "Denoising Predictive Coding: End-to-End Generative World Models",
       "abstract": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. On real-world driving and navigation, DPC improves over a frozen representation and deterministic prediction. DPC-WAM, our World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters.",
@@ -5750,6 +5895,34 @@
       "source": "hf"
     },
     {
+      "id": "2612.07087",
+      "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+      "abstract": "World-action models (WAMs) seek to improve robot policies by generating future observations, but visual generative modeling is computationally costly and targets flow velocities along denoising trajectories rather than environmental changes relevant to robot actions. We therefore argue for directly learning visual latent dynamics (VLD), defined as feature differences across video frames in visual latent space. In this work, we propose VLD-WAM, featuring a feedforward visual stream that predicts VLD without denoising and guides robot action learning. A frozen visual teacher supplies the visual stream with current-frame features as inputs and cross-frame feature differences as prediction targets. VLD-WAM achieves strong performance across four manipulation benchmarks, including 82.2% success on RoboCasa-GR1 and 85.7% on LIBERO-Plus. Our analyses show that VLD outperforms current or future features as a prediction target, while feedforward prediction outperforms visual denoising as a modeling strategy. We also find that non-generative visual teachers rival generative VAEs and that, using the same VAE latents, our policy outperforms a large pretrained generative backbone. These results highlight VLD as a promising alternative to visual generative modeling for robot action learning.",
+      "authors": "Jiangyong Huang, Yubin Hu, Mengya Liu, Song-Chun Zhu, Baoxiong Jia, Siyuan Huang, Nan Xue",
+      "date": "2026-12-07",
+      "published": "2026-12-04",
+      "url": "https://huggingface.co/papers/2612.07087",
+      "arxiv": "https://arxiv.org/abs/2612.07087",
+      "pdf": "https://arxiv.org/pdf/2612.07087.pdf",
+      "upvotes": 4,
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "source": "hf",
+      "topics": [
+        "World Model",
+        "Dataset",
+        "WAM"
+      ],
+      "tags": [
+        "World Model",
+        "Dataset",
+        "WAM"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.07087"
+    },
+    {
       "id": "2612.06252",
       "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
       "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and π_{0.5}, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
@@ -5772,34 +5945,6 @@
         "Dataset"
       ],
       "source": "hf"
-    },
-    {
-      "id": "2612.07087",
-      "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
-      "abstract": "World-action models (WAMs) seek to improve robot policies by generating future observations, but visual generative modeling is computationally costly and targets flow velocities along denoising trajectories rather than environmental changes relevant to robot actions. We therefore argue for directly learning visual latent dynamics (VLD), defined as feature differences across video frames in visual latent space. In this work, we propose VLD-WAM, featuring a feedforward visual stream that predicts VLD without denoising and guides robot action learning. A frozen visual teacher supplies the visual stream with current-frame features as inputs and cross-frame feature differences as prediction targets. VLD-WAM achieves strong performance across four manipulation benchmarks, including 82.2% success on RoboCasa-GR1 and 85.7% on LIBERO-Plus. Our analyses show that VLD outperforms current or future features as a prediction target, while feedforward prediction outperforms visual denoising as a modeling strategy. We also find that non-generative visual teachers rival generative VAEs and that, using the same VAE latents, our policy outperforms a large pretrained generative backbone. These results highlight VLD as a promising alternative to visual generative modeling for robot action learning.",
-      "authors": "Jiangyong Huang, Yubin Hu, Mengya Liu, Song-Chun Zhu, Baoxiong Jia, Siyuan Huang, Nan Xue",
-      "date": "2026-12-07",
-      "published": "2026-12-04",
-      "url": "https://huggingface.co/papers/2612.07087",
-      "arxiv": "https://arxiv.org/abs/2612.07087",
-      "pdf": "https://arxiv.org/pdf/2612.07087.pdf",
-      "upvotes": 3,
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "source": "hf",
-      "topics": [
-        "World Model",
-        "Dataset",
-        "WAM"
-      ],
-      "tags": [
-        "World Model",
-        "Dataset",
-        "WAM"
-      ],
-      "hfUrl": "https://huggingface.co/papers/2612.07087"
     },
     {
       "id": "2612.07837",
@@ -7086,32 +7231,6 @@
       ]
     },
     {
-      "id": "2612.10413",
-      "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
-      "abstract": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions and recover motion. To this end, we present SuperArt, a framework that jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds. It alternates attention within and across states to predict shared geometry and groups superquadrics that move together. Each group is assigned a shared screw axis and state-specific joint parameters. On PartNet-Mobility, it achieves competitive L1 Chamfer errors with less variation across states than per-state decomposition methods. Beyond reconstruction, our superquadric representation yields more accurate articulation estimates than the baselines without primitive representations. We further demonstrate its applicability to robotic manipulation and rearticulable object generation.",
-      "authors": "Daeun Lee, Minkyun Seo, Tiago Novello, Elisabetta Fedele, Jaesik Park, Francis Engelmann",
-      "date": "2026-12-07",
-      "published": "2026-12-07",
-      "url": "https://arxiv.org/abs/2612.10413",
-      "arxiv": "https://arxiv.org/abs/2612.10413",
-      "pdf": "https://arxiv.org/pdf/2612.10413.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.CV"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Manipulation",
-        "Imitation Learning",
-        "3D / Perception"
-      ],
-      "tags": [
-        "Manipulation",
-        "Imitation Learning",
-        "3D / Perception"
-      ]
-    },
-    {
       "id": "2612.12146",
       "title": "Scalable Simulation of Humanoid Walking on Sand with Learned Contact",
       "abstract": "Training humanoid walking policies on sand requires predicting how yielding terrain changes foot contact forces. The material point method (MPM) resolves this interaction accurately, but simulating particles makes policy training expensive. We test whether explicit particles can be replaced during training by the deforming local sand surface, the geometry of the intruding body, and its recent motion. We introduce Neural Sand Contact (NeSC), a learned contact surrogate coupled to a rigid-body simulator. Trained only on scripted MPM contacts, NeSC updates a terrain elevation map, predicts for each surface element of the foot the maximum force the sand can resist in a given direction of motion, and applies the contact force and torque within these limits that most reduce the foot's kinetic energy (maximum dissipation). On held-out MPM contacts with prescribed body motions, NeSC nearly halves force prediction error relative to resistive force theory (RFT), a widely used reduced-order model of granular resistive forces, fitted to MPM contacts (32.1 % versus 60.7 % normalized RMSE). Humanoid policies trained with NeSC on planar sand transfer zero-shot to a full MPM sand bed across flat, sloped, and unseen uneven terrains without falling, matching policies trained in local moving-patch MPM in speed tracking (89-96 % versus 85-90 % of commanded speed). In three hardware trials, a NeSC-trained policy walks on real sand tilted up to 20 degrees. These results suggest that a learned contact model can replace particle simulation for humanoid walking on sand, and its higher throughput accelerates policy training 60-fold (120 to 2 GPU-hours).",
@@ -7996,7 +8115,9 @@
       "tags": [
         "Robotics"
       ]
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "2612.09718",
       "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
@@ -8824,9 +8945,7 @@
       "tags": [
         "LLM Agent"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "2612.08887",
       "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
@@ -9931,7 +10050,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.03411",
       "arxiv": "https://arxiv.org/abs/2612.03411",
       "pdf": "https://arxiv.org/pdf/2612.03411.pdf",
-      "upvotes": 48,
+      "upvotes": 49,
       "tags": [
         "Dataset"
       ],
@@ -10009,7 +10128,7 @@
       "url": "https://arxiv.org/abs/2612.07966",
       "arxiv": "https://arxiv.org/abs/2612.07966",
       "pdf": "https://arxiv.org/pdf/2612.07966.pdf",
-      "upvotes": 15,
+      "upvotes": 16,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -10081,6 +10200,37 @@
       "source": "hf"
     },
     {
+      "id": "2612.07985",
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
+      "authors": "Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu",
+      "date": "2026-12-04",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07985",
+      "arxiv": "https://arxiv.org/abs/2612.07985",
+      "pdf": "https://arxiv.org/pdf/2612.07985.pdf",
+      "upvotes": 7,
+      "categories": [
+        "cs.CV"
+      ],
+      "source": "hf",
+      "topics": [
+        "Manipulation",
+        "Grasping",
+        "Sim2Real",
+        "Imitation Learning",
+        "Dataset"
+      ],
+      "tags": [
+        "Manipulation",
+        "Grasping",
+        "Sim2Real",
+        "Imitation Learning",
+        "Dataset"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.07985"
+    },
+    {
       "id": "2612.06090",
       "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
       "abstract": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete actions in a shared token space, paired with a lightweight flow-matching decoder for low-latency continuous control. Conditioned on historical frames, the backbone generates structured text reasoning over completed steps, scene state, and immediate subtasks, while modeling future images and actions in both forward and inverse orders to internalize physical dynamics and goal-directed planning. Trained on roughly 18,000 hours of robot demonstrations and three million multimodal question-answer pairs, a single checkpoint executes completely new manipulation tasks zero-shot on its pre-training robots, ARX-ACONE and ARX-LIFT2, across mostly unseen objects and randomized placements without task-specific post-training, and uses visual history to recover from failed grasps. It also adapts via fine-tuning to dexterous embodiments and video demonstrations, and performs well on X2Real, RoboDojo, and WET-OP Bench. We open-source the pretrained model and code.",
@@ -10108,37 +10258,6 @@
         "Foundation Models"
       ],
       "hfUrl": "https://huggingface.co/papers/2612.06090"
-    },
-    {
-      "id": "2612.07985",
-      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-      "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
-      "authors": "Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu",
-      "date": "2026-12-04",
-      "published": "2026-12-04",
-      "url": "https://arxiv.org/abs/2612.07985",
-      "arxiv": "https://arxiv.org/abs/2612.07985",
-      "pdf": "https://arxiv.org/pdf/2612.07985.pdf",
-      "upvotes": 6,
-      "categories": [
-        "cs.CV"
-      ],
-      "source": "hf",
-      "topics": [
-        "Manipulation",
-        "Grasping",
-        "Sim2Real",
-        "Imitation Learning",
-        "Dataset"
-      ],
-      "tags": [
-        "Manipulation",
-        "Grasping",
-        "Sim2Real",
-        "Imitation Learning",
-        "Dataset"
-      ],
-      "hfUrl": "https://huggingface.co/papers/2612.07985"
     },
     {
       "id": "2612.07980",
@@ -10180,7 +10299,7 @@
       "url": "https://huggingface.co/papers/2612.04415",
       "arxiv": "https://arxiv.org/abs/2612.04415",
       "pdf": "https://arxiv.org/pdf/2612.04415.pdf",
-      "upvotes": 4,
+      "upvotes": 6,
       "categories": [
         "cs.RO",
         "cs.CV",
@@ -16257,7 +16376,7 @@
       "url": "https://arxiv.org/abs/2612.01887",
       "arxiv": "https://arxiv.org/abs/2612.01887",
       "pdf": "https://arxiv.org/pdf/2612.01887.pdf",
-      "upvotes": 15,
+      "upvotes": 16,
       "categories": [
         "cs.CV",
         "cs.RO"
@@ -16412,7 +16531,7 @@
       "url": "https://arxiv.org/abs/2612.01730",
       "arxiv": "https://arxiv.org/abs/2612.01730",
       "pdf": "https://arxiv.org/pdf/2612.01730.pdf",
-      "upvotes": 5,
+      "upvotes": 6,
       "categories": [
         "cs.RO"
       ],
@@ -26797,7 +26916,7 @@
       "url": "https://arxiv.org/abs/2611.34778",
       "arxiv": "https://arxiv.org/abs/2611.34778",
       "pdf": "https://arxiv.org/pdf/2611.34778.pdf",
-      "upvotes": 11,
+      "upvotes": 12,
       "categories": [
         "cs.RO"
       ],
