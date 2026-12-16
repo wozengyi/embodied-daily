@@ -1,23 +1,104 @@
 {
-  "generatedAt": "2026-12-15T19:38:34.497751+00:00",
+  "generatedAt": "2026-12-16T11:48:31.186220+00:00",
   "recentDays": 7,
   "archiveDays": 1825,
-  "recentCutoff": "2026-12-08",
-  "archiveCutoff": "2021-12-16",
-  "addedToday": 198,
-  "historyTotal": 10559,
-  "count": 413,
-  "archiveCount": 9737,
+  "recentCutoff": "2026-12-09",
+  "archiveCutoff": "2021-12-17",
+  "addedToday": 3,
+  "historyTotal": 10562,
+  "count": 339,
+  "archiveCount": 9814,
   "sources": {
-    "hf": 44,
-    "arxiv": 369
+    "hf": 42,
+    "arxiv": 297
   },
   "archiveSources": {
-    "hf": 517,
-    "arxiv": 9220
+    "hf": 525,
+    "arxiv": 9289
   },
   "warnings": [],
   "papers": [
+    {
+      "id": "2612.24999",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "abstract": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
+      "authors": "Yunsong Zhou, Kailin Li, Xiaosong Jia, Xuekun Jiang, Hangxu Liu, Chaojian Shi, Kaipeng Fang, Jinchuan Shi, Kaifeng Zhang, Yunzhe Pan, Guanqi He, Xinyu Chen, Letian Wang, Jianyu Chen, Lixin Xu, Hongyang Li, Dong Wang, Lue Fan, Lixin Yang, Hongzi Zhu, Minyi Guo, Cewu Lu, Junchi Yan, Yugang Jiang, Zhaoxiang Zhang, Bin Zhao, Weinan Zhang",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.24999",
+      "hfUrl": "https://huggingface.co/papers/2612.24999",
+      "arxiv": "https://arxiv.org/abs/2612.24999",
+      "pdf": "https://arxiv.org/pdf/2612.24999.pdf",
+      "upvotes": 12,
+      "tags": [
+        "VLA",
+        "Humanoid",
+        "World Model",
+        "Dexterous",
+        "Imitation Learning"
+      ],
+      "topics": [
+        "VLA",
+        "Humanoid",
+        "World Model",
+        "Dexterous",
+        "Imitation Learning",
+        "Reinforcement Learning",
+        "Foundation Models",
+        "WAM"
+      ],
+      "source": "hf"
+    },
+    {
+      "id": "2612.24835",
+      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "abstract": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.",
+      "authors": "Pingxin Ku, Runze Lv, Siyuan Chen, Jiahong Zhang, Irvine Lu, Xinlei Yi",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.24835",
+      "hfUrl": "https://huggingface.co/papers/2612.24835",
+      "arxiv": "https://arxiv.org/abs/2612.24835",
+      "pdf": "https://arxiv.org/pdf/2612.24835.pdf",
+      "upvotes": 8,
+      "tags": [
+        "Navigation",
+        "World Model",
+        "Dexterous",
+        "Bimanual"
+      ],
+      "topics": [
+        "Navigation",
+        "World Model",
+        "Dexterous",
+        "Bimanual"
+      ],
+      "source": "hf"
+    },
+    {
+      "id": "2612.24271",
+      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+      "abstract": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static representation, such as semantic or geometric features, offers an alternative source of supervision, but these representations may still retain irrelevant background information. We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment. DRAWAM uses learnable action queries to predict latent action targets provided by a pretrained Unified Latent Action Model (UniLAM). UniLAM integrates semantic and geometric transitions into a single latent action space for alignment, providing the policy with comprehensive and robust dynamic guidance. Experiments show that DRAWAM achieves strong in-distribution performance on the standard LIBERO benchmark and robust zero-shot OOD generalization on LIBERO-Plus and real-world robot deployments. In particular, DRAWAM attains an 83.7% average success rate on LIBERO-Plus, improving over the Fast-WAM-Joint baseline by 9.7%. Code will be released.",
+      "authors": "Zhihao Xie, Yuanhao Wang, Jingxin Wang, Yuxin Cheng, Ziyang Ye, Haobo Li, Yanzhe Wu, Boyao Han, Evelyn Zhang, Junchao Huang, Junfeng Wu, Xinting Hu, Li Jiang",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.24271",
+      "hfUrl": "https://huggingface.co/papers/2612.24271",
+      "arxiv": "https://arxiv.org/abs/2612.24271",
+      "pdf": "https://arxiv.org/pdf/2612.24271.pdf",
+      "upvotes": 5,
+      "tags": [
+        "Dataset",
+        "WAM",
+        "World Model"
+      ],
+      "topics": [
+        "Dataset",
+        "WAM",
+        "World Model"
+      ],
+      "source": "hf"
+    },
     {
       "id": "2612.19038",
       "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
@@ -29,7 +110,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.19038",
       "arxiv": "https://arxiv.org/abs/2612.19038",
       "pdf": "https://arxiv.org/pdf/2612.19038.pdf",
-      "upvotes": 68,
+      "upvotes": 72,
       "tags": [
         "VLA",
         "Imitation Learning",
@@ -54,7 +135,7 @@
       "url": "https://huggingface.co/papers/2612.21728",
       "arxiv": "https://arxiv.org/abs/2612.21728",
       "pdf": "https://arxiv.org/pdf/2612.21728.pdf",
-      "upvotes": 43,
+      "upvotes": 46,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -84,7 +165,7 @@
       "url": "https://huggingface.co/papers/2612.22942",
       "arxiv": "https://arxiv.org/abs/2612.22942",
       "pdf": "https://arxiv.org/pdf/2612.22942.pdf",
-      "upvotes": 25,
+      "upvotes": 33,
       "categories": [
         "cs.CV"
       ],
@@ -108,7 +189,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.18693",
       "arxiv": "https://arxiv.org/abs/2612.18693",
       "pdf": "https://arxiv.org/pdf/2612.18693.pdf",
-      "upvotes": 17,
+      "upvotes": 19,
       "tags": [
         "Robotics"
       ],
@@ -147,7 +228,7 @@
       "url": "https://huggingface.co/papers/2612.22658",
       "arxiv": "https://arxiv.org/abs/2612.22658",
       "pdf": "https://arxiv.org/pdf/2612.22658.pdf",
-      "upvotes": 6,
+      "upvotes": 7,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -183,7 +264,7 @@
       "url": "https://huggingface.co/papers/2612.20074",
       "arxiv": "https://arxiv.org/abs/2612.20074",
       "pdf": "https://arxiv.org/pdf/2612.20074.pdf",
-      "upvotes": 5,
+      "upvotes": 6,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -209,7 +290,7 @@
       "url": "https://huggingface.co/papers/2612.19892",
       "arxiv": "https://arxiv.org/abs/2612.19892",
       "pdf": "https://arxiv.org/pdf/2612.19892.pdf",
-      "upvotes": 2,
+      "upvotes": 3,
       "categories": [
         "cs.RO"
       ],
@@ -266,7 +347,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.18627",
       "arxiv": "https://arxiv.org/abs/2612.18627",
       "pdf": "https://arxiv.org/pdf/2612.18627.pdf",
-      "upvotes": 55,
+      "upvotes": 57,
       "tags": [
         "VLA",
         "Dataset"
@@ -2147,6 +2228,35 @@
       ]
     },
     {
+      "id": "2612.21000",
+      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+      "abstract": "In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models condition directly on raw human videos and infer the demonstrated interactions only indirectly through future-frame and action losses, which forces them to rely on large robot pretraining corpora and extensive human-robot paired datasets. We introduce I-WAM, a world action model that supervises these interactions explicitly. Given a human demonstration, I-WAM extracts structured tokens covering the interaction region (hand and object locations and appearances), interaction state (binary hand opening), and interaction relation (pairwise relative positions and their temporal changes). Each token group is trained with a dedicated auxiliary head using labels generated automatically from paired recordings, requiring no manual annotation. Conditioned on these global tokens together with progress-aligned local demonstration frames, the world model predicts robot dynamics and decodes closed-loop actions. To encourage reliance on cross-embodiment prompts, we use a progressive training schedule that transitions from robot to human prompts, masks the demonstrator's hand, up-weights contact regions, and swaps demonstrations across target locations, so deployment requires only a single human RGB video. Main training uses approximately 4.4K paired human-robot videos with no extra robot trajectories. After shared platform-specific post-training, I-WAM achieves 51.7% success on unseen RoboTwin 2.0 tasks prompted by recorded human videos; removing interaction supervision lowers success by 18.4 points, with larger drops as paired data shrinks. On a physical robot, I-WAM reaches 57.4% average success across 10 unseen manipulation tasks.",
+      "authors": "Wenzhen Li, Haojian Huang, Chenxu Zhang, Xiaofang Wu, Pingrui Zhang, Yanrui Liu, Li Zhang, Dongfu Yin",
+      "date": "2026-12-13",
+      "published": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.21000",
+      "arxiv": "https://arxiv.org/abs/2612.21000",
+      "pdf": "https://arxiv.org/pdf/2612.21000.pdf",
+      "upvotes": 3,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "hf",
+      "topics": [
+        "Manipulation",
+        "World Model",
+        "Dataset",
+        "WAM"
+      ],
+      "tags": [
+        "Manipulation",
+        "World Model",
+        "Dataset",
+        "WAM"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.21000"
+    },
+    {
       "id": "2612.20769",
       "title": "Learning Contact-Guided Blind Navigation for Humanoid Robots",
       "abstract": "Humanoid navigation typically relies on cameras, depth sensors or LiDARs to avoid obstacles before physical interaction. These sensing modalities, however, may become unreliable in darkness, smoke, or environments containing transparent and reflective objects. This work studies contact-guided blind navigation, where a humanoid robot must reach a local target without remote obstacle sensing and receives only two binary hand-contact signals as obstacle-specific observations. To this end, we propose a hierarchical teacher-student framework to train a navigation policy built upon a locomotion controller. During training, a contact-gated teacher observes obstacle geometry only after the corresponding obstacle has been touched, while a privileged critic accesses the complete obstacle map. The teacher policy is distilled into a recurrent contact-only student through action supervision and latent representation alignment, followed by student-only reinforcement learning. Simulation experiments demonstrate an average navigation success rate of 92.5\\% across three obstacle scenarios, with favorable overall performance in interaction safety and completion efficiency compared to baselines. Real-world experiments on a Unitree G1 humanoid robot further demonstrate contact-triggered obstacle avoidance and target recovery without exteroceptive obstacle measurements.",
@@ -2379,34 +2489,6 @@
         "Navigation",
         "Foundation Models",
         "Embodied Vision"
-      ]
-    },
-    {
-      "id": "2612.21000",
-      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
-      "abstract": "In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models condition directly on raw human videos and infer the demonstrated interactions only indirectly through future-frame and action losses, which forces them to rely on large robot pretraining corpora and extensive human-robot paired datasets. We introduce I-WAM, a world action model that supervises these interactions explicitly. Given a human demonstration, I-WAM extracts structured tokens covering the interaction region (hand and object locations and appearances), interaction state (binary hand opening), and interaction relation (pairwise relative positions and their temporal changes). Each token group is trained with a dedicated auxiliary head using labels generated automatically from paired recordings, requiring no manual annotation. Conditioned on these global tokens together with progress-aligned local demonstration frames, the world model predicts robot dynamics and decodes closed-loop actions. To encourage reliance on cross-embodiment prompts, we use a progressive training schedule that transitions from robot to human prompts, masks the demonstrator's hand, up-weights contact regions, and swaps demonstrations across target locations, so deployment requires only a single human RGB video. Main training uses approximately 4.4K paired human-robot videos with no extra robot trajectories. After shared platform-specific post-training, I-WAM achieves 51.7% success on unseen RoboTwin 2.0 tasks prompted by recorded human videos; removing interaction supervision lowers success by 18.4 points, with larger drops as paired data shrinks. On a physical robot, I-WAM reaches 57.4% average success across 10 unseen manipulation tasks.",
-      "authors": "Wenzhen Li, Haojian Huang, Chenxu Zhang, Xiaofang Wu, Pingrui Zhang, Yanrui Liu, Li Zhang, Dongfu Yin",
-      "date": "2026-12-13",
-      "published": "2026-12-13",
-      "url": "https://arxiv.org/abs/2612.21000",
-      "arxiv": "https://arxiv.org/abs/2612.21000",
-      "pdf": "https://arxiv.org/pdf/2612.21000.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Manipulation",
-        "World Model",
-        "Dataset",
-        "WAM"
-      ],
-      "tags": [
-        "Manipulation",
-        "World Model",
-        "Dataset",
-        "WAM"
       ]
     },
     {
@@ -3626,7 +3708,7 @@
       "url": "https://huggingface.co/papers/2612.17172",
       "arxiv": "https://arxiv.org/abs/2612.17172",
       "pdf": "https://arxiv.org/pdf/2612.17172.pdf",
-      "upvotes": 98,
+      "upvotes": 99,
       "categories": [
         "cs.RO"
       ],
@@ -5103,7 +5185,7 @@
       "url": "https://arxiv.org/abs/2612.17072",
       "arxiv": "https://arxiv.org/abs/2612.17072",
       "pdf": "https://arxiv.org/pdf/2612.17072.pdf",
-      "upvotes": 74,
+      "upvotes": 77,
       "categories": [
         "cs.RO"
       ],
@@ -5177,6 +5259,36 @@
         "Dataset"
       ],
       "hfUrl": "https://huggingface.co/papers/2612.14355"
+    },
+    {
+      "id": "2612.15996",
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "abstract": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose \\textbf{Edge-Expert VLA (EE-VLA)}, an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+      "authors": "Sohyun An, Jieyu Lin, Anxhelo Diko, Ziyun Li, Vikas Natesh, Gianmarco Ottavi, Ennio Salemi, Cho-Jui Hsieh, Yuchen Cui, Chiao Liu, Barbara De Salvo, Stefano Ambrogio",
+      "date": "2026-12-10",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.15996",
+      "arxiv": "https://arxiv.org/abs/2612.15996",
+      "pdf": "https://arxiv.org/pdf/2612.15996.pdf",
+      "upvotes": 12,
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "source": "hf",
+      "topics": [
+        "VLA",
+        "Manipulation",
+        "Imitation Learning",
+        "Dataset"
+      ],
+      "tags": [
+        "VLA",
+        "Manipulation",
+        "Imitation Learning",
+        "Dataset"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.15996"
     },
     {
       "id": "2612.14234",
@@ -5744,35 +5856,6 @@
         "VLA",
         "Humanoid",
         "World Model",
-        "Dataset"
-      ]
-    },
-    {
-      "id": "2612.15996",
-      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
-      "abstract": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose \\textbf{Edge-Expert VLA (EE-VLA)}, an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
-      "authors": "Sohyun An, Jieyu Lin, Anxhelo Diko, Ziyun Li, Vikas Natesh, Gianmarco Ottavi, Ennio Salemi, Cho-Jui Hsieh, Yuchen Cui, Chiao Liu, Barbara De Salvo, Stefano Ambrogio",
-      "date": "2026-12-10",
-      "published": "2026-12-10",
-      "url": "https://arxiv.org/abs/2612.15996",
-      "arxiv": "https://arxiv.org/abs/2612.15996",
-      "pdf": "https://arxiv.org/pdf/2612.15996.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "VLA",
-        "Manipulation",
-        "Imitation Learning",
-        "Dataset"
-      ],
-      "tags": [
-        "VLA",
-        "Manipulation",
-        "Imitation Learning",
         "Dataset"
       ]
     },
@@ -7144,7 +7227,7 @@
       "url": "https://arxiv.org/abs/2612.14377",
       "arxiv": "https://arxiv.org/abs/2612.14377",
       "pdf": "https://arxiv.org/pdf/2612.14377.pdf",
-      "upvotes": 36,
+      "upvotes": 38,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -7217,6 +7300,39 @@
         "Dataset"
       ],
       "source": "hf"
+    },
+    {
+      "id": "2612.15111",
+      "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+      "abstract": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, however, demands expertise in both computational physics and robotics. AGX Cave is a framework that connects physics-based simulation with configurable robot-learning environments. Built on AGX Dynamics and OpenPLX, it separates reusable physical models and robot assets from scene composition, task definitions, and learning workflows. The framework supports articulated machines interacting with objects and deformable terrain, as illustrated through RL and imitation learning in applications ranging from robotic manipulation and locomotion to forestry, space robotics, and excavation. In simulation, excavation experiments show how soil properties affect learned bucket-filling behaviour and rock-capturing success. For repeated truck loading, a high-level policy selects among independently trained RL policies to solve a long-horizon task in which each scoop reshapes the pile for the next. For humanoid locomotion, training on yielding ground produces a gait better adapted to changes in support as the foot deforms the ground. AGX Cave thus provides a common framework for investigating robot learning in settings where physical interactions are central to the task. AGX Cave is open source on GitHub: https://github.com/Algoryx/agxcave",
+      "authors": "Karam Daaboul, Viktor Wiberg, Erik Wallin, Daniel Lindmark, Anna Johansson, Nikolaos Iakovidis, Gerhard Neumann, Martin Servin",
+      "date": "2026-12-09",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15111",
+      "arxiv": "https://arxiv.org/abs/2612.15111",
+      "pdf": "https://arxiv.org/pdf/2612.15111.pdf",
+      "upvotes": 5,
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "source": "hf",
+      "topics": [
+        "Manipulation",
+        "Humanoid",
+        "Locomotion",
+        "Imitation Learning",
+        "Reinforcement Learning",
+        "Open-Source"
+      ],
+      "tags": [
+        "Manipulation",
+        "Humanoid",
+        "Locomotion",
+        "Imitation Learning",
+        "Reinforcement Learning"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.15111"
     },
     {
       "id": "2612.13303",
@@ -7418,38 +7534,6 @@
         "VLA",
         "Dexterous",
         "Foundation Models"
-      ]
-    },
-    {
-      "id": "2612.15111",
-      "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
-      "abstract": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, however, demands expertise in both computational physics and robotics. AGX Cave is a framework that connects physics-based simulation with configurable robot-learning environments. Built on AGX Dynamics and OpenPLX, it separates reusable physical models and robot assets from scene composition, task definitions, and learning workflows. The framework supports articulated machines interacting with objects and deformable terrain, as illustrated through RL and imitation learning in applications ranging from robotic manipulation and locomotion to forestry, space robotics, and excavation. In simulation, excavation experiments show how soil properties affect learned bucket-filling behaviour and rock-capturing success. For repeated truck loading, a high-level policy selects among independently trained RL policies to solve a long-horizon task in which each scoop reshapes the pile for the next. For humanoid locomotion, training on yielding ground produces a gait better adapted to changes in support as the foot deforms the ground. AGX Cave thus provides a common framework for investigating robot learning in settings where physical interactions are central to the task. AGX Cave is open source on GitHub: https://github.com/Algoryx/agxcave",
-      "authors": "Karam Daaboul, Viktor Wiberg, Erik Wallin, Daniel Lindmark, Anna Johansson, Nikolaos Iakovidis, Gerhard Neumann, Martin Servin",
-      "date": "2026-12-09",
-      "published": "2026-12-09",
-      "url": "https://arxiv.org/abs/2612.15111",
-      "arxiv": "https://arxiv.org/abs/2612.15111",
-      "pdf": "https://arxiv.org/pdf/2612.15111.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Manipulation",
-        "Humanoid",
-        "Locomotion",
-        "Imitation Learning",
-        "Reinforcement Learning",
-        "Open-Source"
-      ],
-      "tags": [
-        "Manipulation",
-        "Humanoid",
-        "Locomotion",
-        "Imitation Learning",
-        "Reinforcement Learning"
       ]
     },
     {
@@ -8802,7 +8886,9 @@
       "source": "arxiv",
       "topics": [],
       "tags": []
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "2612.10935",
       "title": "ManyUp: Multi-View Any Feature Upsampling",
@@ -10872,9 +10958,7 @@
       "tags": [
         "Open-Source"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "2612.10413",
       "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",

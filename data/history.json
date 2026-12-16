@@ -254933,12 +254933,12 @@
       "url": "https://arxiv.org/abs/2612.15111",
       "arxiv": "https://arxiv.org/abs/2612.15111",
       "pdf": "https://arxiv.org/pdf/2612.15111.pdf",
-      "upvotes": 0,
+      "upvotes": 5,
       "categories": [
         "cs.RO",
         "cs.LG"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Manipulation",
         "Humanoid",
@@ -254953,7 +254953,8 @@
         "Locomotion",
         "Imitation Learning",
         "Reinforcement Learning"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.15111"
     },
     "2612.15093": {
       "id": "2612.15093",
@@ -256353,7 +256354,7 @@
       "url": "https://arxiv.org/abs/2612.14377",
       "arxiv": "https://arxiv.org/abs/2612.14377",
       "pdf": "https://arxiv.org/pdf/2612.14377.pdf",
-      "upvotes": 36,
+      "upvotes": 38,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -256810,7 +256811,7 @@
       "url": "https://huggingface.co/papers/2612.17172",
       "arxiv": "https://arxiv.org/abs/2612.17172",
       "pdf": "https://arxiv.org/pdf/2612.17172.pdf",
-      "upvotes": 98,
+      "upvotes": 99,
       "categories": [
         "cs.RO"
       ],
@@ -256927,7 +256928,7 @@
       "url": "https://arxiv.org/abs/2612.17072",
       "arxiv": "https://arxiv.org/abs/2612.17072",
       "pdf": "https://arxiv.org/pdf/2612.17072.pdf",
-      "upvotes": 74,
+      "upvotes": 77,
       "categories": [
         "cs.RO"
       ],
@@ -257759,12 +257760,12 @@
       "url": "https://arxiv.org/abs/2612.15996",
       "arxiv": "https://arxiv.org/abs/2612.15996",
       "pdf": "https://arxiv.org/pdf/2612.15996.pdf",
-      "upvotes": 0,
+      "upvotes": 12,
       "categories": [
         "cs.CV",
         "cs.AI"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "VLA",
         "Manipulation",
@@ -257776,7 +257777,8 @@
         "Manipulation",
         "Imitation Learning",
         "Dataset"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.15996"
     },
     "2612.17331": {
       "id": "2612.17331",
@@ -258530,7 +258532,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.18627",
       "arxiv": "https://arxiv.org/abs/2612.18627",
       "pdf": "https://arxiv.org/pdf/2612.18627.pdf",
-      "upvotes": 55,
+      "upvotes": 57,
       "tags": [
         "VLA",
         "Dataset"
@@ -258845,7 +258847,7 @@
       "url": "https://huggingface.co/papers/2612.22658",
       "arxiv": "https://arxiv.org/abs/2612.22658",
       "pdf": "https://arxiv.org/pdf/2612.22658.pdf",
-      "upvotes": 6,
+      "upvotes": 7,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -259832,7 +259834,7 @@
       "url": "https://huggingface.co/papers/2612.20074",
       "arxiv": "https://arxiv.org/abs/2612.20074",
       "pdf": "https://arxiv.org/pdf/2612.20074.pdf",
-      "upvotes": 5,
+      "upvotes": 6,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -259858,7 +259860,7 @@
       "url": "https://huggingface.co/papers/2612.19892",
       "arxiv": "https://arxiv.org/abs/2612.19892",
       "pdf": "https://arxiv.org/pdf/2612.19892.pdf",
-      "upvotes": 2,
+      "upvotes": 3,
       "categories": [
         "cs.RO"
       ],
@@ -261811,7 +261813,7 @@
       "url": "https://huggingface.co/papers/2612.22942",
       "arxiv": "https://arxiv.org/abs/2612.22942",
       "pdf": "https://arxiv.org/pdf/2612.22942.pdf",
-      "upvotes": 25,
+      "upvotes": 33,
       "categories": [
         "cs.CV"
       ],
@@ -262114,7 +262116,7 @@
       "url": "https://huggingface.co/papers/2612.21728",
       "arxiv": "https://arxiv.org/abs/2612.21728",
       "pdf": "https://arxiv.org/pdf/2612.21728.pdf",
-      "upvotes": 43,
+      "upvotes": 46,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -262410,11 +262412,11 @@
       "url": "https://arxiv.org/abs/2612.21000",
       "arxiv": "https://arxiv.org/abs/2612.21000",
       "pdf": "https://arxiv.org/pdf/2612.21000.pdf",
-      "upvotes": 0,
+      "upvotes": 3,
       "categories": [
         "cs.RO"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Manipulation",
         "World Model",
@@ -262426,7 +262428,8 @@
         "World Model",
         "Dataset",
         "WAM"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.21000"
     },
     "2612.20948": {
       "id": "2612.20948",
@@ -263668,7 +263671,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.19038",
       "arxiv": "https://arxiv.org/abs/2612.19038",
       "pdf": "https://arxiv.org/pdf/2612.19038.pdf",
-      "upvotes": 68,
+      "upvotes": 72,
       "tags": [
         "VLA",
         "Imitation Learning",
@@ -263694,7 +263697,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.18693",
       "arxiv": "https://arxiv.org/abs/2612.18693",
       "pdf": "https://arxiv.org/pdf/2612.18693.pdf",
-      "upvotes": 17,
+      "upvotes": 19,
       "tags": [
         "Robotics"
       ],
@@ -263764,7 +263767,88 @@
         "LLM Agent"
       ],
       "source": "hf"
+    },
+    "2612.24999": {
+      "id": "2612.24999",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "abstract": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
+      "authors": "Yunsong Zhou, Kailin Li, Xiaosong Jia, Xuekun Jiang, Hangxu Liu, Chaojian Shi, Kaipeng Fang, Jinchuan Shi, Kaifeng Zhang, Yunzhe Pan, Guanqi He, Xinyu Chen, Letian Wang, Jianyu Chen, Lixin Xu, Hongyang Li, Dong Wang, Lue Fan, Lixin Yang, Hongzi Zhu, Minyi Guo, Cewu Lu, Junchi Yan, Yugang Jiang, Zhaoxiang Zhang, Bin Zhao, Weinan Zhang",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.24999",
+      "hfUrl": "https://huggingface.co/papers/2612.24999",
+      "arxiv": "https://arxiv.org/abs/2612.24999",
+      "pdf": "https://arxiv.org/pdf/2612.24999.pdf",
+      "upvotes": 12,
+      "tags": [
+        "VLA",
+        "Humanoid",
+        "World Model",
+        "Dexterous",
+        "Imitation Learning"
+      ],
+      "topics": [
+        "VLA",
+        "Humanoid",
+        "World Model",
+        "Dexterous",
+        "Imitation Learning",
+        "Reinforcement Learning",
+        "Foundation Models",
+        "WAM"
+      ],
+      "source": "hf"
+    },
+    "2612.24835": {
+      "id": "2612.24835",
+      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "abstract": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.",
+      "authors": "Pingxin Ku, Runze Lv, Siyuan Chen, Jiahong Zhang, Irvine Lu, Xinlei Yi",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.24835",
+      "hfUrl": "https://huggingface.co/papers/2612.24835",
+      "arxiv": "https://arxiv.org/abs/2612.24835",
+      "pdf": "https://arxiv.org/pdf/2612.24835.pdf",
+      "upvotes": 8,
+      "tags": [
+        "Navigation",
+        "World Model",
+        "Dexterous",
+        "Bimanual"
+      ],
+      "topics": [
+        "Navigation",
+        "World Model",
+        "Dexterous",
+        "Bimanual"
+      ],
+      "source": "hf"
+    },
+    "2612.24271": {
+      "id": "2612.24271",
+      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+      "abstract": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static representation, such as semantic or geometric features, offers an alternative source of supervision, but these representations may still retain irrelevant background information. We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment. DRAWAM uses learnable action queries to predict latent action targets provided by a pretrained Unified Latent Action Model (UniLAM). UniLAM integrates semantic and geometric transitions into a single latent action space for alignment, providing the policy with comprehensive and robust dynamic guidance. Experiments show that DRAWAM achieves strong in-distribution performance on the standard LIBERO benchmark and robust zero-shot OOD generalization on LIBERO-Plus and real-world robot deployments. In particular, DRAWAM attains an 83.7% average success rate on LIBERO-Plus, improving over the Fast-WAM-Joint baseline by 9.7%. Code will be released.",
+      "authors": "Zhihao Xie, Yuanhao Wang, Jingxin Wang, Yuxin Cheng, Ziyang Ye, Haobo Li, Yanzhe Wu, Boyao Han, Evelyn Zhang, Junchao Huang, Junfeng Wu, Xinting Hu, Li Jiang",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.24271",
+      "hfUrl": "https://huggingface.co/papers/2612.24271",
+      "arxiv": "https://arxiv.org/abs/2612.24271",
+      "pdf": "https://arxiv.org/pdf/2612.24271.pdf",
+      "upvotes": 5,
+      "tags": [
+        "Dataset",
+        "WAM",
+        "World Model"
+      ],
+      "topics": [
+        "Dataset",
+        "WAM",
+        "World Model"
+      ],
+      "source": "hf"
     }
   },
-  "generatedAt": "2026-12-15T19:38:34.497751+00:00"
+  "generatedAt": "2026-12-16T11:48:31.186220+00:00"
 }
