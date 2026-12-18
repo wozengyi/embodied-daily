@@ -241677,7 +241677,7 @@
       "url": "https://arxiv.org/abs/2612.00919",
       "arxiv": "https://arxiv.org/abs/2612.00919",
       "pdf": "https://arxiv.org/pdf/2612.00919.pdf",
-      "upvotes": 1,
+      "upvotes": 2,
       "categories": [
         "cs.CV",
         "cs.RO"
@@ -248098,11 +248098,11 @@
       "url": "https://arxiv.org/abs/2612.06836",
       "arxiv": "https://arxiv.org/abs/2612.06836",
       "pdf": "https://arxiv.org/pdf/2612.06836.pdf",
-      "upvotes": 0,
+      "upvotes": 3,
       "categories": [
         "cs.RO"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "VLA",
         "Manipulation",
@@ -248116,7 +248116,8 @@
         "World Model",
         "Imitation Learning",
         "WAM"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.06836"
     },
     "2612.06785": {
       "id": "2612.06785",
@@ -251523,7 +251524,7 @@
       "url": "https://arxiv.org/abs/2612.10413",
       "arxiv": "https://arxiv.org/abs/2612.10413",
       "pdf": "https://arxiv.org/pdf/2612.10413.pdf",
-      "upvotes": 30,
+      "upvotes": 31,
       "categories": [
         "cs.CV"
       ],
@@ -256212,7 +256213,7 @@
       "url": "https://arxiv.org/abs/2612.14607",
       "arxiv": "https://arxiv.org/abs/2612.14607",
       "pdf": "https://arxiv.org/pdf/2612.14607.pdf",
-      "upvotes": 12,
+      "upvotes": 13,
       "categories": [
         "cs.LG",
         "cs.AI"
@@ -256327,7 +256328,7 @@
         "cs.AI",
         "cs.LG"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "VLA",
         "Manipulation",
@@ -256344,7 +256345,8 @@
         "Dexterous",
         "Imitation Learning",
         "LLM Agent"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.14378"
     },
     "2612.14377": {
       "id": "2612.14377",
@@ -256356,7 +256358,7 @@
       "url": "https://arxiv.org/abs/2612.14377",
       "arxiv": "https://arxiv.org/abs/2612.14377",
       "pdf": "https://arxiv.org/pdf/2612.14377.pdf",
-      "upvotes": 38,
+      "upvotes": 39,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -256813,7 +256815,7 @@
       "url": "https://huggingface.co/papers/2612.17172",
       "arxiv": "https://arxiv.org/abs/2612.17172",
       "pdf": "https://arxiv.org/pdf/2612.17172.pdf",
-      "upvotes": 100,
+      "upvotes": 101,
       "categories": [
         "cs.RO"
       ],
@@ -256930,7 +256932,7 @@
       "url": "https://arxiv.org/abs/2612.17072",
       "arxiv": "https://arxiv.org/abs/2612.17072",
       "pdf": "https://arxiv.org/pdf/2612.17072.pdf",
-      "upvotes": 77,
+      "upvotes": 79,
       "categories": [
         "cs.RO"
       ],
@@ -258602,7 +258604,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.18396",
       "arxiv": "https://arxiv.org/abs/2612.18396",
       "pdf": "https://arxiv.org/pdf/2612.18396.pdf",
-      "upvotes": 5,
+      "upvotes": 6,
       "tags": [
         "Humanoid",
         "Dexterous",
@@ -258849,7 +258851,7 @@
       "url": "https://huggingface.co/papers/2612.22658",
       "arxiv": "https://arxiv.org/abs/2612.22658",
       "pdf": "https://arxiv.org/pdf/2612.22658.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -259834,7 +259836,7 @@
       "url": "https://huggingface.co/papers/2612.20074",
       "arxiv": "https://arxiv.org/abs/2612.20074",
       "pdf": "https://arxiv.org/pdf/2612.20074.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -260265,13 +260267,13 @@
       "url": "https://arxiv.org/abs/2612.19034",
       "arxiv": "https://arxiv.org/abs/2612.19034",
       "pdf": "https://arxiv.org/pdf/2612.19034.pdf",
-      "upvotes": 0,
+      "upvotes": 5,
       "categories": [
         "cs.RO",
         "cs.AI",
         "cs.CV"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "VLA",
         "Imitation Learning",
@@ -260281,7 +260283,8 @@
         "VLA",
         "Imitation Learning",
         "Hardware"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.19034"
     },
     "2612.19032": {
       "id": "2612.19032",
@@ -263699,7 +263702,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.18693",
       "arxiv": "https://arxiv.org/abs/2612.18693",
       "pdf": "https://arxiv.org/pdf/2612.18693.pdf",
-      "upvotes": 20,
+      "upvotes": 21,
       "tags": [
         "Robotics"
       ],
@@ -263838,7 +263841,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.24271",
       "arxiv": "https://arxiv.org/abs/2612.24271",
       "pdf": "https://arxiv.org/pdf/2612.24271.pdf",
-      "upvotes": 8,
+      "upvotes": 9,
       "tags": [
         "Dataset",
         "WAM",
@@ -263861,12 +263864,12 @@
       "url": "https://arxiv.org/abs/2612.27229",
       "arxiv": "https://arxiv.org/abs/2612.27229",
       "pdf": "https://arxiv.org/pdf/2612.27229.pdf",
-      "upvotes": 0,
+      "upvotes": 2,
       "categories": [
         "cs.RO",
         "cs.CV"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "World Model",
         "Imitation Learning",
@@ -263876,7 +263879,8 @@
         "World Model",
         "Imitation Learning",
         "WAM"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.27229"
     },
     "2612.27226": {
       "id": "2612.27226",
@@ -264508,17 +264512,18 @@
       "url": "https://arxiv.org/abs/2612.25719",
       "arxiv": "https://arxiv.org/abs/2612.25719",
       "pdf": "https://arxiv.org/pdf/2612.25719.pdf",
-      "upvotes": 0,
+      "upvotes": 11,
       "categories": [
         "cs.RO"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Humanoid"
       ],
       "tags": [
         "Humanoid"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.25719"
     },
     "2612.25718": {
       "id": "2612.25718",
@@ -264980,12 +264985,12 @@
       "url": "https://arxiv.org/abs/2612.24235",
       "arxiv": "https://arxiv.org/abs/2612.24235",
       "pdf": "https://arxiv.org/pdf/2612.24235.pdf",
-      "upvotes": 0,
+      "upvotes": 11,
       "categories": [
         "cs.RO",
         "cs.AI"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "VLA",
         "Hardware"
@@ -264993,7 +264998,8 @@
       "tags": [
         "VLA",
         "Hardware"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.24235"
     },
     "2612.24042": {
       "id": "2612.24042",
@@ -266222,7 +266228,7 @@
       "url": "https://huggingface.co/papers/2612.26079",
       "arxiv": "https://arxiv.org/abs/2612.26079",
       "pdf": "https://arxiv.org/pdf/2612.26079.pdf",
-      "upvotes": 11,
+      "upvotes": 17,
       "categories": [
         "cs.AI",
         "cs.CL"
@@ -267200,7 +267206,7 @@
       "url": "https://huggingface.co/papers/2612.23913",
       "arxiv": "https://arxiv.org/abs/2612.23913",
       "pdf": "https://arxiv.org/pdf/2612.23913.pdf",
-      "upvotes": 8,
+      "upvotes": 36,
       "categories": [
         "cs.RO"
       ],
@@ -267230,7 +267236,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.21936",
       "arxiv": "https://arxiv.org/abs/2612.21936",
       "pdf": "https://arxiv.org/pdf/2612.21936.pdf",
-      "upvotes": 24,
+      "upvotes": 193,
       "tags": [
         "Dataset",
         "Embodied Vision"
@@ -267252,7 +267258,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.26190",
       "arxiv": "https://arxiv.org/abs/2612.26190",
       "pdf": "https://arxiv.org/pdf/2612.26190.pdf",
-      "upvotes": 17,
+      "upvotes": 19,
       "tags": [
         "LLM Agent",
         "Dataset"
@@ -267274,7 +267280,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.23105",
       "arxiv": "https://arxiv.org/abs/2612.23105",
       "pdf": "https://arxiv.org/pdf/2612.23105.pdf",
-      "upvotes": 0,
+      "upvotes": 19,
       "tags": [
         "VLA",
         "Dataset"
@@ -267296,7 +267302,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.14252",
       "arxiv": "https://arxiv.org/abs/2612.14252",
       "pdf": "https://arxiv.org/pdf/2612.14252.pdf",
-      "upvotes": 5,
+      "upvotes": 16,
       "tags": [
         "Navigation",
         "Dataset",
@@ -267308,7 +267314,1606 @@
         "Embodied Vision"
       ],
       "source": "hf"
+    },
+    "2612.29441": {
+      "id": "2612.29441",
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "abstract": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive. In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple camera views using a computationally efficient predictor architecture. MEO-WM achieves approximately 6x lower predictor FLOPs than a naive three-view extension of V-JEPA-AC baseline, while requiring 2x less predictor computation than the original single-view V-JEPA-AC. Extensive experiments on both simulated and real-world robotic environments demonstrate that MEO-WM maintains strong planning accuracy and task success rates while reducing inference latency. Furthermore, we introduce Dynamic View Weighting (DVW), which adaptively adjusts the relative contributions of individual views to the planning objective to enable non-greedy, U-shaped manipulation trajectories without explicitly specified intermediate subgoals or hierarchical planning. Together, our results demonstrate that MEO-WM can simultaneously improve planning accuracy, computational efficiency, and task-solving capabilities for zero-shot robotic manipulation.",
+      "authors": "Yiwei Lyu, Stefano Ambrogio, Ziyun Li, Anxhelo Diko, Honglak Lee, Todd C. Hollon, Chiao Liu, Barbara De Salvo, Jieyu Lin",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29441",
+      "arxiv": "https://arxiv.org/abs/2612.29441",
+      "pdf": "https://arxiv.org/pdf/2612.29441.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "World Model"
+      ],
+      "tags": [
+        "Manipulation",
+        "World Model"
+      ]
+    },
+    "2612.29411": {
+      "id": "2612.29411",
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "abstract": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations.",
+      "authors": "Tian Gao, Zhengxu Yan, Anubha Mahajan, Rohan Tan Bhowmik, Joey Hejna, Dorsa Sadigh, Chelsea Finn",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29411",
+      "arxiv": "https://arxiv.org/abs/2612.29411",
+      "pdf": "https://arxiv.org/pdf/2612.29411.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "Imitation Learning",
+        "Dataset"
+      ],
+      "tags": [
+        "Manipulation",
+        "Imitation Learning",
+        "Dataset"
+      ]
+    },
+    "2612.29392": {
+      "id": "2612.29392",
+      "title": "Integral Directional Forgetting Control of a Robot Manipulator with Time-Varying Parameters",
+      "abstract": "Adaptive control estimates unknown parameters in uncertain nonlinear systems to improve tracking performance. Memory regressor extension (MRE) methods accumulate and strategically exploit input-output data to relax restrictive excitation requirements. Within MRE methods, forgetting-based MRE selectively discounts stored data to accommodate changing dynamics. However, traditional exponential forgetting uniformly decays stored information, causing estimator windup and degradation of parameter estimates under poor excitation. Directional forgetting (DF) selectively discards data to reduce estimator windup. However, existing DF methods are generally limited to first-order dynamics, require exact model knowledge, or neglect closed-loop tracking. This paper presents a nonlinear adaptive controller with oblique DF for uncertain Euler-Lagrange systems with time-varying parameters modeled as piecewise-constant. The developed method uses integral data-driven regressors to eliminate the need for second-order derivatives while achieving simultaneous kinematic tracking and parameter estimation. A Lyapunov-based analysis proves global exponential tracking and convergence of parameter estimates under finite excitation over an initial interval and persistent excitation only within the excited subspace thereafter. In experiments on a two-link planar robot manipulator, the developed method shortens parameter-estimation convergence time by 44-50% versus integral concurrent learning and 29-34% versus exponential forgetting (p<0.05), with faster tracking convergence, up to 25% lower steady-state tracking errors at comparable control effort, and reliable parameter recovery under load changes.",
+      "authors": "Miguel Manchola, Nicholas Rubino, Trivikram Satharasi, Rushikesh Kamalapurkar, Victor H. Duenas",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29392",
+      "arxiv": "https://arxiv.org/abs/2612.29392",
+      "pdf": "https://arxiv.org/pdf/2612.29392.pdf",
+      "upvotes": 0,
+      "categories": [
+        "eess.SY"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Imitation Learning"
+      ],
+      "tags": [
+        "Imitation Learning"
+      ]
+    },
+    "2612.29351": {
+      "id": "2612.29351",
+      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "abstract": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills. To begin with, we devise an automated data processing pipeline, which transforms raw recordings into a comprehensive training corpus spanning multiple dimensions of supervision: visual sequences capturing environmental dynamics, diverse visual question answering (VQA) pairs supporting semantic understanding and embodied grounding, and reliable action trajectories representing manipulation behaviors. Building on this pipeline, we introduce EgoCraft, a vision-language-action (VLA) model pre-trained on over 100,000 hours of egocentric human videos. A unified architecture is designed to enable joint, end-to-end learning of visual dynamics, language grounding, and manipulation from these heterogeneous data sources. Then, we perform extensive simulation and real-world evaluations, covering zero-shot transfer, few-shot adaptation, long-horizon execution, and dexterous manipulation. EgoCraft achieves 58.56% average success rate on RoboCasa365 and 87.08% on RoboCasa GR1 Tabletop, demonstrating the effectiveness of our approach. Moreover, detailed ablation studies are conducted to further evaluate the contributions of visual prediction and embodied grounding, as well as the effects of action supervision quality and representation granularity. These findings provide empirical guidance, from supervision design to training strategy, for effective use of egocentric data.",
+      "authors": "Yan Huang, Linqing Zhong, Yang Zhao, Yingqiao Wang, Xinyue Zhang, Yuan Xu, Ziyu Xiong, Jing Wu, Renxue Wan, Bingcheng Peng, Aogelijiang Niyazi, Daizhen Lv, Lianjin Ye, Zhiwen Hou, Bowen Jiang, Kunyu Yu, Guanghui Ren, Xuan Hu, Zhikai Cai, Geng Xi, Wenbo Ding, Maoqing Yao",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29351",
+      "arxiv": "https://arxiv.org/abs/2612.29351",
+      "pdf": "https://arxiv.org/pdf/2612.29351.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Dexterous",
+        "Teleoperation"
+      ],
+      "tags": [
+        "VLA",
+        "Dexterous",
+        "Teleoperation"
+      ]
+    },
+    "2612.29337": {
+      "id": "2612.29337",
+      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+      "abstract": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality. The robot can preview policies and select camera views to recover the pose of an occluded part. Under simulated occlusion, active viewing reduced median translation error from 21.9 to 1.08 mm. From one snapshot of an AgileX Piper cell with NIST Task Board 1, we ran 4,096 parallel rollouts of a gear-lifting policy. In a half-speed open-loop replay, the arm reproduced a regrasp predicted in an earlier preview. A prototype bridge connects the Piper simulation to RoboSimStudio. By replacing PyTorch PPO with custom CUDA PPO, we capture the CUDA physics engine, CUDA environment and PPO updates in a single CUDA graph. On one RTX 5090, training throughput increased by at least an order of magnitude on three tasks. The speedup over MuJoCo Warp + PyTorch PPO was 15.0x for Unitree Go2 locomotion. Against Isaac Lab + PyTorch PPO, speedups were 20.3x for NVIDIA Dex lifting with matched network widths and 10.2x for Wuji Hand 2 cube reorientation. In MMP, simulations can morph along a continuum of cost and fidelity during training and inference. A physics curriculum can vary the level of detail, tune solver iteration counts, switch solvers or combine analytical and neural models. In single-seed trials, our curricula cut training-loop time by 35.4% on MicroDuck and 11.1% on Wuji Hand 2 compared with using the final physics throughout. We also compare direct state prediction with iterative learned optimization using NeDO.",
+      "authors": "Erwin Coumans, Eric Heiden, Stan Birchfield",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29337",
+      "arxiv": "https://arxiv.org/abs/2612.29337",
+      "pdf": "https://arxiv.org/pdf/2612.29337.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Locomotion",
+        "Sim2Real",
+        "Reinforcement Learning",
+        "Simulator",
+        "Hardware"
+      ],
+      "tags": [
+        "Locomotion",
+        "Sim2Real",
+        "Reinforcement Learning",
+        "Simulator",
+        "Hardware"
+      ]
+    },
+    "2612.29272": {
+      "id": "2612.29272",
+      "title": "DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training",
+      "abstract": "Obtaining high-performance, deployable robot policies from real-world interaction remains costly in time, computation, and human effort. We present DexLoop, an asynchronous edge-cloud infrastructure for efficient real-robot policy post-training. DexLoop decouples robot execution from cloud-side learning, enabling asynchronous real-world interaction and policy improvement. In single-task evaluations on Dexmal Mirror robots, policies post-trained with DexLoop achieve 95.0% average autonomous success on 10 tasks from RoboChallenge Table30 V2 and 93.1% across 16 challenging manipulation tasks spanning long-horizon, deformable-object, contact-rich, and open-set scenarios. Moreover, the online HIL workflow reduces end-to-end post-training turnaround by 3.9-8.3x and operator collection time by 2x compared with iterative offline SFT + HG-DAgger. System evaluations further demonstrate concurrent operation across 1-16 physical robots and continued cloud training during injected client failures.",
+      "authors": "Long Yang, Xiaohang Shi, Xianchi Deng, Chao Wang, Siyu Zhang, Biao Wang, Zhiyu Duan, Ze Yu, Botao Liu, Kangjun Guo, Jie Zhao, Kai Liu, Bin Xie, Tiancai Wang",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29272",
+      "arxiv": "https://arxiv.org/abs/2612.29272",
+      "pdf": "https://arxiv.org/pdf/2612.29272.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation"
+      ],
+      "tags": [
+        "Manipulation"
+      ]
+    },
+    "2612.29261": {
+      "id": "2612.29261",
+      "title": "Imitative Autonomous Play for Robotic World Model Data Collection",
+      "abstract": "World models enable robots to predict the dynamics of their environment, opening up new avenues for policy improvement and evaluation. One of the most important drivers for the accuracy of a world model is its training data -- a robust dynamics model requires training data that covers a diverse spectrum of physical interactions. A viable method for acquiring such training data is collecting exploratory \"play\" data through teleoperation. However, this is a costly approach due to the human labor required. In this work, we investigate the possibility of learning an autonomous play policy from a small amount of human-teleoperated play, using modern behavior cloning techniques. We measure the training utility of the data collected by such imitative auto-play (IAP) policies and compare it to teleoperated play data. The results show that IAP provides a promising pathway towards more efficient data collection with reduced human involvement.",
+      "authors": "Albert J. Zhai, Huang Huang, Yide Shentu, Philipp Wu",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29261",
+      "arxiv": "https://arxiv.org/abs/2612.29261",
+      "pdf": "https://arxiv.org/pdf/2612.29261.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "World Model",
+        "Imitation Learning",
+        "Teleoperation"
+      ],
+      "tags": [
+        "World Model",
+        "Imitation Learning",
+        "Teleoperation"
+      ]
+    },
+    "2612.29101": {
+      "id": "2612.29101",
+      "title": "Multi-Robot Pushing with Differential Drive Dynamics in Cluttered Scenes",
+      "abstract": "Non-prehensile mobile manipulation is challenging, especially with non-holonomic robots. We plan motions for a team of differential drive robots to push an object in environments cluttered with obstacles. A central insight is that for fixed robot positions, the system kinematically behaves like a swerve-steering car, where each robot acts as a wheel and the robots' headings determine the center of rotation. Unlike a car, however, the robots can reposition themselves around the object. While this costs time, it enables sharper turns. A planner therefore has to decide when to push using an existing configuration and when to reconfigure. We propose an optimization-based planner that plans a sequence of arcs and reconfigurations. We propose constraints that avoid fixed time discretization and use a closed-form collision formulation, which enables long-horizon planning and pushing through narrow gaps. We show probabilistic completeness and that, empirically, our planner significantly outperforms the current state-of-the-art for holonomic robots and can compute effective solutions efficiently for the non-holonomic case. Additionally, we demonstrate that our model assumptions transfer successfully to the real world.",
+      "authors": "Tilman Burghoff, Christoph Scherer, Marc Toussaint, Wolfgang Hönig",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29101",
+      "arxiv": "https://arxiv.org/abs/2612.29101",
+      "pdf": "https://arxiv.org/pdf/2612.29101.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Mobile Manipulation"
+      ],
+      "tags": [
+        "Mobile Manipulation"
+      ]
+    },
+    "2612.29099": {
+      "id": "2612.29099",
+      "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
+      "abstract": "Agentic robots place a frozen vision-language model in the control loop, promising generality where a new task requires only a new instruction. However, leading agents rely on per-task programs, skill pages, and practice memories, memorizing scene-tuned execution details that fail to transfer across tasks or novel objects. Our analysis of released agents places the bottleneck in execution rather than reasoning, as these per-task priors prove critical not over long horizons but in fine-grained contact and part mating, where most agents fail. This failure stems from encoding policies as code while leaving the physical environment unmodeled. Without tracking scene and grasped objects to validate motions before execution, agents detect unexpected contacts or missed grasps only in subsequent observations, precluding recovery. We therefore propose WorldRUA, a two-level agentic robot whose shared capability level models the robot embodiment, scene geometry, and grasped objects as an explicit state in code. Within each episode, an inner loop writes this state from calibrated RGB views, validates candidate trajectories via zero-step dry runs before execution, and corrects the state online through wrist-camera finger aperture sensing and contact reflexes. At the task level, specification reduces to the success criterion and at most five optional textual hints free of numerical values. Without practice, per-task programs, or depth input, WorldRUA achieves 71.74% success without hints and 74.44% with hints on RoboDojo, surpassing the 68.87% official leader, and transfers zero-shot to 126 unseen RoboVoLo tasks at 89.7%. Code will be released publicly.",
+      "authors": "Baorui Ma, Qihao Sun, Jiahui Yang, Zhiqiang Wang, Zheyuan Jiang, Chen Yu",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29099",
+      "arxiv": "https://arxiv.org/abs/2612.29099",
+      "pdf": "https://arxiv.org/pdf/2612.29099.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Imitation Learning"
+      ],
+      "tags": [
+        "VLA",
+        "Imitation Learning"
+      ]
+    },
+    "2612.29072": {
+      "id": "2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+      "authors": "Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang",
+      "date": "2026-12-18",
+      "published": "2026-12-17",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "arxiv": "https://arxiv.org/abs/2612.29072",
+      "pdf": "https://arxiv.org/pdf/2612.29072.pdf",
+      "upvotes": 20,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "hf",
+      "topics": [
+        "Reinforcement Learning",
+        "Dataset"
+      ],
+      "tags": [
+        "Reinforcement Learning",
+        "Dataset"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.29072"
+    },
+    "2612.29047": {
+      "id": "2612.29047",
+      "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
+      "abstract": "The Sterile Processing Department (SPD) is one of the most critical yet persistently under-automated components of hospital operations, responsible for reprocessing reusable surgical instruments. While robotics and automation have become deeply integrated into operating rooms, their adoption within the SPD remains limited, despite the growing demands for efficiency, workload reduction, and safety. This gap is reinforced by the historical undervaluation of the SPD labor, which has limited visibility, investment, and technological adoption. This paper presents a narrative review of robotics and automation relevant to sterile processing, covering systems designed for the SPD as well as adjacent domains, including surgical robotics, that are adaptable to the SPD environments. We analyze the sterile processing workflow and review technologies across key stages: decontamination, inspection, tray assembly, sterilization, storage, and transportation, with emphasis on perception and manipulation challenges arising from clutter, instrument variability, and contamination. Relevant datasets are also examined from the context of sterile processing. The review identifies prevailing limitations in current research, including task-isolation, end-to-end integration, validation under real sterile processing conditions, and human-robot interaction. Rather than advocating full automation, this work argues for selective and hierarchical task augmentation, complementing human expertise, and supports clinically viable deployment.",
+      "authors": "Raghavasimhan Sankaranarayanan, Mohammad Hadi Masoudi, Justin Fordeck, Paul Stuart, Nicholas Ahn, Jiyoung Noh, Jan Heibeyn, Seokhwan Jeong, Arno Sungarian, Yash Chitalia",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29047",
+      "arxiv": "https://arxiv.org/abs/2612.29047",
+      "pdf": "https://arxiv.org/pdf/2612.29047.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Dataset"
+      ],
+      "tags": [
+        "Dataset"
+      ]
+    },
+    "2612.28982": {
+      "id": "2612.28982",
+      "title": "Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation",
+      "abstract": "Reflected mass is widely used to assess collision severity in physical human-robot interaction. Mean reflected mass (MRM) summarizes this quantity by averaging over the full three-dimensional translational space. In rank-deficient or constrained settings, however, unreachable or task-irrelevant directions can dominate this average, and unbounded reflected mass causes MRM to diverge. We propose generalized mean reflected mass (GMRM), a dimension-adaptive metric that averages reflected mass over the reachable or task-specified subspace; it recovers MRM in full-rank three-dimensional task spaces and admits closed-form expressions for one- and two-dimensional subspaces. At the all-zero configuration of a SCARA manipulator, where the translational Jacobian has rank 2, GMRM was finite at 1.04 kg, whereas MRM diverged; on a Franka Panda, GMRM optimization reduced reflected mass within the selected subspace while increasing it outside. Hardware experiments further showed that GMRM can support reflected-mass-based motion optimization and control. The results illustrate the importance of aligning the evaluation subspace with expected contact directions.",
+      "authors": "Chaoyue Fei, Hafsa Nouhi, Gaoyuan Liu, Tom Lefebvre, Bram Vanderborght, Frederik Ostyn, Guillaume Crevecoeur, Greet Van de Perre",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28982",
+      "arxiv": "https://arxiv.org/abs/2612.28982",
+      "pdf": "https://arxiv.org/pdf/2612.28982.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Hardware"
+      ],
+      "tags": [
+        "Hardware"
+      ]
+    },
+    "2612.28887": {
+      "id": "2612.28887",
+      "title": "Teaching Artificial Intelligence through Physical Robot Path Planning without Prior ROS Knowledge",
+      "abstract": "Teaching search algorithms through physical robots can help students connect AI concepts to real-world applications, but introducing robotics middleware such as ROS 2 often shifts the learning focus from AI to software integration. This paper presents and evaluates a path-planning activity for undergraduate Artificial Intelligence courses that enables students to experience realistic robotic navigation while avoiding the complexity of robotics middleware. Students implement an $A^{*}$ based path planner through a single Python interface integrated with an instructor-maintained ROS 2 infrastructure, allowing them to address authentic path-planning challenges, including partial observability, obstacle clearance, replanning, and trajectory smoothing, without interacting directly with ROS 2. We describe the design of the activity and report student perceptions of learning, workload, and the educational value of abstracting the robotics infrastructure, based on a questionnaire completed by 26 of 40 students (65\\%) in a single course offering at one institution. Respondents generally perceived the approach as allowing them to focus on AI concepts while still engaging with important constraints of physical robotic systems.",
+      "authors": "Fabricio Jailson Barth, Diego Pavan Soler, Rafael Corsi Ferrão",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28887",
+      "arxiv": "https://arxiv.org/abs/2612.28887",
+      "pdf": "https://arxiv.org/pdf/2612.28887.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Navigation"
+      ],
+      "tags": [
+        "Navigation"
+      ]
+    },
+    "2612.28879": {
+      "id": "2612.28879",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "abstract": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT. Native-RUA-9B achieves 51.3\\% success on RoboDojo, 55.6\\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus. Physical dual-arm demonstrations show the runtime operating on calibrated hardware. Keywords: Robot-use-agent, Agentic embodied intelligence.",
+      "authors": "Zidong Wang, Bolun Wang, Zile Wang, Runjia Qian, Guanjie Chen, Fan Xie, Xiaoyang Tang, Yaokun Li, Yuhan Zhou, Xingyu Lai, Zeyu Lu, Xiangyuan Xue, Fan Wu, Yunyi Li, Zexiang Liu, Fei Kang, Mengyin An, Yaohui Wang, Wanli Ouyang, Yang Liu, Yangguang Li",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28879",
+      "arxiv": "https://arxiv.org/abs/2612.28879",
+      "pdf": "https://arxiv.org/pdf/2612.28879.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Grasping",
+        "Reinforcement Learning",
+        "Bimanual",
+        "WAM",
+        "World Model"
+      ],
+      "tags": [
+        "VLA",
+        "Grasping",
+        "Reinforcement Learning",
+        "Bimanual",
+        "WAM"
+      ]
+    },
+    "2612.28861": {
+      "id": "2612.28861",
+      "title": "Pose Error in Robotics: A Geometric Tutorial with Complex Numbers, Quaternions and Dual Quaternions",
+      "abstract": "Regulating the pose of a robot, i.e. its position and orientation, is one of the most common tasks in robotics. However, the error between two orientations is a frequent source of confusion and of implementation errors, since rotations do not form a vector space. Moreover, several orientation errors, based on Euler angles, rotation matrices or quaternions, are often used interchangeably, and position and orientation errors are typically stacked into a single vector, while dual quaternions lead to a coupled error. This work presents a tutorial for roboticists that derives the pose error from a single geometric principle: the error coincides in value with the velocity that, held constant for a unit of time, brings the robot from the current configuration to the desired one. This principle is applied to planar rotations with unit complex numbers, to spatial rotations with unit quaternions, and to rigid-body poses with unit dual quaternions, where the resulting motion is the screw motion of the Mozzi-Chasles theorem. In all cases the error follows from the logarithm of the relative configuration, and the kinematic proportional law makes it decay exponentially along this motion. These results are known in geometric control, and the aim of this work is to make them accessible to roboticists, together with the numerical details that a correct implementation requires and reference implementations in Python and C++. Three simulations in MuJoCo, on a differential-drive robot and on a UR5e manipulator, compare the logarithmic error with the classical alternatives, and the coupled with the decoupled pose error. The logarithmic error turns the mobile robot by 36 instead of 324 degrees, and on 200 random reorientations of a rigid body it reaches 1 degree within 5.2 seconds, while the Euler-angle error moves the orientation away from the target in 39 cases.",
+      "authors": "Andrea Pupa, Dario Onfiani, Cristian Secchi",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28861",
+      "arxiv": "https://arxiv.org/abs/2612.28861",
+      "pdf": "https://arxiv.org/pdf/2612.28861.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Simulator",
+        "Hardware"
+      ],
+      "tags": [
+        "Simulator",
+        "Hardware"
+      ]
+    },
+    "2612.28852": {
+      "id": "2612.28852",
+      "title": "Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning",
+      "abstract": "Robots often need to complete tasks as quickly as possible while respecting physical constraints. Several variants of model predictive path integral (MPPI) control encourage faster task completion indirectly by rewarding progress over a fixed time horizon. To optimise the time horizon explicitly, we propose Time-Optimal MPPI (TO-MPPI), a flexible extension to existing MPPI methods that introduces only one additional continuous decision variable. By jointly sampling the control sequence and the prediction timestep, TO-MPPI allows rollouts within the same update to span different time horizons while keeping the number of prediction steps fixed. A variational inference formulation yields shared importance weights for updating both variables. When the optimised timestep is shorter than the system's control period, an execution alignment step adapts the resulting plan for execution. Across three case studies involving autonomous racing, rocket landing and mobile robot navigation, timestep sampling reduces mean task completion time by 19-52% for standard MPPI and 19-44% for MPPI with progress costs, with modest computational overhead.",
+      "authors": "Zhenyu Gao, Yuanchang Liu, Cunjia Liu, Yunda Yan",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28852",
+      "arxiv": "https://arxiv.org/abs/2612.28852",
+      "pdf": "https://arxiv.org/pdf/2612.28852.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Navigation"
+      ],
+      "tags": [
+        "Navigation"
+      ]
+    },
+    "2612.28726": {
+      "id": "2612.28726",
+      "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+      "abstract": "Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. We introduce RAC-Nav (Reach, Avoid, Comply), combining a closed-loop benchmark (RAC-NavBench) with a real-time safety harness (RAC-Harness). RAC-NavBench spans 32 indoor, outdoor, and transitional scenes (1,701,012 m$^2$), 269 routes (15.8 km), and 1,614 PointGoal and vision-and-language navigation (VLN) episodes across three nested crowd loads. Evaluating 25 specialized policies, two open-source vision-language models, four frontier large language models (LLMs), and human teleoperation yields three findings on the paired subset. (I) Crowds collapse safe arrivals despite high compliance: with a local planner, frontier LLMs average 78.1% PointGoal and 61.7% VLN arrival in moderate crowds, yet only 21.1% and 12.5% arrive without robot-initiated contact (SafeSR), trailing human VLN (28.1%). (II) Delegation cuts API costs by up to 62% compared with discrete control yet lowers PointGoal SafeSR across all four models, whereas a 10 Hz predictive guard raises SafeSR without LLM calls. (III) Under blocking execution, pooled GPT-6.2 Astra SafeSR falls from 17.2% with simulation paused during inference to 6.3% in real time. Accordingly, RAC-Harness pairs asynchronous buffering with this guard without retraining, raising pooled SafeSR $5.2\\times$ to 32.8% in real time (28.1% VLN, matching observed human SafeSR), $2.7\\times$ to 46.9% paused, and real-time RAC-SR@80 from 4.7% to 25.0%. On quadruped and humanoid robots, it deploys directly, avoids pedestrians, and keeps moving during cloud calls. Safe social navigation thus requires evaluating arrival, avoidance, and compliance in real time while supervising local motion between decisions.",
+      "authors": "Mengyang Li, Shengmin Song, Youquan Liu, Wenhui Wei, Alan Liang, Yu Yang, Runnan Chen, Yuexin Ma",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28726",
+      "arxiv": "https://arxiv.org/abs/2612.28726",
+      "pdf": "https://arxiv.org/pdf/2612.28726.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Humanoid",
+        "Locomotion",
+        "Navigation",
+        "Imitation Learning",
+        "LLM Agent",
+        "Teleoperation",
+        "Dataset",
+        "Open-Source"
+      ],
+      "tags": [
+        "VLA",
+        "Humanoid",
+        "Locomotion",
+        "Navigation",
+        "Imitation Learning"
+      ]
+    },
+    "2612.28708": {
+      "id": "2612.28708",
+      "title": "Real-Time Residual-Stabilized Cartesian Backbone Dynamics for Planar Tendon-Driven Continuum Robots",
+      "abstract": "Task-space feedback and state estimation for tendon-driven continuum robots motivate dynamic models that directly predict Cartesian backbone geometry. We formulate the dynamics of a planar tendon-driven continuum robot using only the two Cartesian components of backbone position as configuration fields. This formulation reduces the conventional position-rotation model's two planar force balances and out-of-plane moment balance exactly to two coupled partial differential equations, making the full Cartesian backbone shape a direct output. The model supports force and displacement actuation without explicitly solving for distributed tendon-backbone interaction forces. It accounts for axial compression, bending, rotary inertia, distributed external loads, and spatial variations in mechanical properties, geometry, and tendon routing. After spatial reduction, we prescribe residual decay dynamics and differentiate the residuals analytically in time, yielding an explicit, residual-stabilized scheme with a closed-form jerk expression evaluated by a single linear solve per update. The predicted backbone shapes agree with the geometric variable strain (GVS) reference. At a time step of 50 $μ$s, the scheme keeps the dynamics residual bounded in all four simulations, while explicit Euler shows sharp residual growth in three. Updates average 0.0984 ms, about one-twelfth the GVS update time. Across four hardware trials, the normalized mean backbone-position error peaks at 4.9% during the rapid step response and stays below 2.4% in the other three trials. These results support direct Cartesian shape prediction for task-space estimation and control.",
+      "authors": "Ke Wu, Fangju Yang, Xiaohui Zhang, Junda He, Guanjun Bao, Jingang Yi, Jian S. Dai",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28708",
+      "arxiv": "https://arxiv.org/abs/2612.28708",
+      "pdf": "https://arxiv.org/pdf/2612.28708.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Robotics"
+      ],
+      "tags": [
+        "Robotics"
+      ]
+    },
+    "2612.28667": {
+      "id": "2612.28667",
+      "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+      "abstract": "Control and manipulation with soft robots remain challenging because their complex deformations are difficult to model, and mechanically transparent proprioceptive sensors are difficult to integrate. To address these challenges, we intro- duce SOFT-VLA, a compact multimodal policy that predicts sequences of pneumatic pressure changes from visual obser- vations, task-specific goals, and previous pressure commands. The framework requires no proprioceptive feedback, physical markers, embedded sensors, or explicit robot model. We train and evaluate SOFT-VLA in MuJoCo using a two-module AM I- Support soft robotic arm with a gripper on two tasks: (i) visual trajectory tracking conditioned on future goal images, and (ii) continual pick-and-place conditioned on natural-language instructions. SOFT-VLA tracks six held-out shapes with a mean error of 1.60 mm and achieves 83.3% accuracy across the three-object pick-and-place task, retaining previously learned skills through demonstration replay. Across both tasks, SOFT- VLA outperforms Diffusion Policy and Robotics Diffusion Transformer, achieving lower tracking error and higher pick- and-place success with substantially less training time.",
+      "authors": "Nilay Kushawaha, Carlo Alessi, Satvik Sharma, Lorenzo Natale, Egidio Falotico, Fares Abu Dakka",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28667",
+      "arxiv": "https://arxiv.org/abs/2612.28667",
+      "pdf": "https://arxiv.org/pdf/2612.28667.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Manipulation",
+        "Imitation Learning",
+        "Simulator"
+      ],
+      "tags": [
+        "VLA",
+        "Manipulation",
+        "Imitation Learning",
+        "Simulator"
+      ]
+    },
+    "2612.28625": {
+      "id": "2612.28625",
+      "title": "Radio-Haptic Bimodal Protocol for Integrated Robotic Communication Networks",
+      "abstract": "Communication in human-robot communities needs to support both close physical cooperation and coordination across a wireless network. Touch offers a local path for exchanging intent, but connecting it to radio raises the challenge that messages arrive after the physical conditions that justified them have changed. This article presents a radio-haptic bimodal protocol that gives contact cues explicit roles in requesting, confirming, and interrupting joint action. A gateway connects these exchanges to remote teammates and carries their validity limits into radio queueing, retransmission, and execution. A simulated cooperative lift shows that local contact reduces radio transmission time by about 70% while meeting the same task requirements. Further simulations show shorter remote delivery delays and fewer unwanted starts when withdrawn commands are canceled or interruption messages receive priority. These findings motivate radio protocols that account for whether a command still authorizes action, alongside its delivery deadline. Human interpretation of the cues and implementation in a radio stack remain key steps toward deployment.",
+      "authors": "Peini Yi, Wenchi Cheng",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28625",
+      "arxiv": "https://arxiv.org/abs/2612.28625",
+      "pdf": "https://arxiv.org/pdf/2612.28625.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.NI"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Robotics"
+      ],
+      "tags": [
+        "Robotics"
+      ]
+    },
+    "2612.28459": {
+      "id": "2612.28459",
+      "title": "One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",
+      "abstract": "Vision-language-action (VLA) policies are vulnerable to adversarial patches, pixel perturbations, malicious instructions, and backdoor triggers. Attacks arising mid-execution are particularly dangerous, as they can induce irreversible physical damage. Existing defences face a trade-off: out-of-distribution (OOD) detectors can identify unseen threats, while supervised detectors recognise known attacks but require labelled data, maintenance, and deployment delays. We propose a unified detection framework operating in the policy's internal activation space, enabling immediate adaptation to newly observed attacks without training separate classifiers. Our few-shot approach builds on a mechanistic observation: within an OOD-sensitive subspace, activations exhibit largely random directions during clean execution, whereas attack onset induces directions that are consistent across episodes and tasks. The main result is a highly efficient OOD $\\rightarrow$ few-shot supervision detector. For practical use we propose to exploit this by dynamically identifying and storing attack-induced directions in a reusable bank, constructed from verified alerts without hand-labelled training data. Evaluations across VLA policies and attack types show that this bank substantially improves detection over the initial OOD baseline, achieving detection rates of 82--97\\%, while maintaining zero execution lag.",
+      "authors": "Jonathan Brokman, Sindhu Padakandla, Roman Vainshtein",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28459",
+      "arxiv": "https://arxiv.org/abs/2612.28459",
+      "pdf": "https://arxiv.org/pdf/2612.28459.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA"
+      ],
+      "tags": [
+        "VLA"
+      ]
+    },
+    "2612.28344": {
+      "id": "2612.28344",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+      "abstract": "Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-improvement (RSI). Yet it remains unclear how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating multiple fingers for stable manipulation requires physical knowledge of each dexterous hand, which varies across embodiments, and inference of contact states that vision alone cannot reliably reveal. To bridge this gap, we present GrimoDex, a physically grounded RUA framework for cross-embodiment dexterous manipulation that follows the code-as-policy (CaP) paradigm. Our key idea is to guide exploration across embodiments with physical knowledge while leveraging tactile feedback to refine policies. GrimoDex combines this knowledge with object-agnostic gestures and robot-agnostic primitives to discover object-centric grasps and accumulate reusable skills across tasks. At test time, the resulting policies run as standalone programs without demonstrations or language model calls. Across all 26 contact-rich bimanual tasks and 12 arm--hand configurations in Bench2Dex, GrimoDex achieves the state-of-the-art success rate of 80.3%, outperforming all the existing vision-language-action models, world action models, and RUA on the leaderboard. Our primary aim, however, is to understand what determines this performance. By tracing policy revisions across trials and conducting targeted ablations, we derive four insights into what enables and limits RUA in dexterous manipulation. At this early stage of RUA research, we hope our findings guide efforts to scale dexterous manipulation for agentic robots with fewer human demonstrations and that our programs can in turn generate demonstrations for cross-embodiment policy learning.",
+      "authors": "Wenhui Huang, Tianyu Li, Yuman Gao, Daoyuan Zhu, Jianfei Yang",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28344",
+      "arxiv": "https://arxiv.org/abs/2612.28344",
+      "pdf": "https://arxiv.org/pdf/2612.28344.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Manipulation",
+        "Navigation",
+        "World Model",
+        "Dexterous",
+        "Imitation Learning",
+        "Bimanual",
+        "3D / Perception",
+        "Tactile",
+        "WAM"
+      ],
+      "tags": [
+        "VLA",
+        "Manipulation",
+        "Navigation",
+        "World Model",
+        "Dexterous"
+      ]
+    },
+    "2612.28315": {
+      "id": "2612.28315",
+      "title": "Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation",
+      "abstract": "Robots can perform increasingly diverse manipulation tasks, yet bridging short action chunks and whole processes for long-horizon execution remains challenging. In this work, we propose a variational framework for the unsupervised discovery of action abstractions from unsegmented demonstrations. Our central insight is that an effective action abstraction should capture a manipulation segment that is both learnable by the action policy and consistent in its local kinematic process. To realize this, we jointly infer variable-length skill segments and assignments by coupling action reconstruction with shared motion templates. These discovered abstractions in turn supervise specialized action experts and a causal router, enabling adaptive, coherent skill execution across long horizons. On RoboTwin, our method discovers four reusable skills, each parameterized by a 65M-parameter MLP expert, achieving a 90.7% average success rate. Real-robot evaluations across four tasks further yield a 79.5% mean success rate, outperforming $π_{0.5}$ by 14.5 percentage points while enabling multi-stage towel manipulation and few-shot cross-task adaptation.",
+      "authors": "Weiyuan Liu, Zhexi Wen, Zhi Hou, Bing Han, Zelin Nie, Zhibin Zhao, Xuefeng Chen",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28315",
+      "arxiv": "https://arxiv.org/abs/2612.28315",
+      "pdf": "https://arxiv.org/pdf/2612.28315.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "Imitation Learning"
+      ],
+      "tags": [
+        "Manipulation",
+        "Imitation Learning"
+      ]
+    },
+    "2612.28301": {
+      "id": "2612.28301",
+      "title": "An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network",
+      "abstract": "Robot-assisted additive manufacturing (AM) has been widely adopted in industrial applications, particularly for fabricating large-scale parts. This requires long-duration robotic operation and irregular motor motion, making energy consumption (EC) modeling particularly challenging. Existing robotic dynamics analysis and pure data-driven approaches fail to capture the nonlinear EC patterns under complex constraints, restricting further application in energy-efficient AM planning. This paper presents a novel hybrid robot EC modeling framework that combines robot physics model with long short-term memory(LSTM) networks. It enables accurate EC prediction for unseen deposition patterns in robot-assisted AM. The framework firstly computes joint-level motor currents from the robot physics model and then applies joint-specific current LSTM (C-LSTM) networks to compensate for residual errors. A separate EC LSTM model further maps the compensated currents to instantaneous power and total EC. Experimental validation on six representative deposition patterns showed that the proposed method reduces EC prediction error from 9.78% to 1.01% on fully unseen trajectories. More importantly, the framework supports pre-execution EC estimation for arbitrary deposition paths, enabling energy-efficient motion planning prior to actual printing. To the best of authors' knowledge, this is the first trajectory-dependent EC modeling framework for robot-assisted AM, offering a physically interpretable yet generalizable solution for next-generation intelligent and sustainable manufacturing systems.",
+      "authors": "Chenglin Li, Yecheng Jiao, Kai Ren, Ning Liu, Yunfeng Zhang",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28301",
+      "arxiv": "https://arxiv.org/abs/2612.28301",
+      "pdf": "https://arxiv.org/pdf/2612.28301.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Robotics"
+      ],
+      "tags": [
+        "Robotics"
+      ]
+    },
+    "2612.28275": {
+      "id": "2612.28275",
+      "title": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
+      "abstract": "A foundation model such as Skydive (System 2) can plan robot actions from visual feedback without a separately trained visuomotor policy (System 1). What the model sees next depends on how accurately the low-level controller (System 0) executes its plan. Here we introduce SuperServo, which combines smooth trajectory planning with precise control to execute the decisions of a foundation model. The model plans a sequence of three-dimensional waypoints and can revise them as the scene changes. Between decisions, the controller tracks the trajectory and compensates for disturbances at 500 Hz. In simulation, SuperServo enables fast transfers, precision insertion, long-horizon manipulation, and disturbance rejection, as well as conveyor picking and dynamic obstacle avoidance. In socket placement, Skydive completes the task with one plan and takes 75% less time than with directional control. Under a 10 N lateral push, SuperServo reduces RMS tracking error on the same trajectory by 94% relative to computed torque control. These results suggest that precise execution can help foundation models carry out longer sequences of actions between decisions.",
+      "authors": "Jindou Jia, Tuo An, Kuangji Zuo, Zhuoyuan Yu, Jingliang Li, Bofan Lyu, Jiaqi Bai, Jiahua Dong, Jianfei Yang",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28275",
+      "arxiv": "https://arxiv.org/abs/2612.28275",
+      "pdf": "https://arxiv.org/pdf/2612.28275.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models"
+      ]
+    },
+    "2612.28251": {
+      "id": "2612.28251",
+      "title": "Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra",
+      "abstract": "Converting monocular human videos into robot demonstrations remains fragile: direct hand-retargeting breaks under camera shake, contact occlusion, and human-to-robot morphology mismatch, while full-scene 3D reconstruction fails at millimeter contact tolerances in cluttered environments. Building on the multimodal spatial reasoning and program-synthesis capabilities of GPT 6.3 Astra, we present Ego2Robot, an object-centric real-to-sim replay framework that recovers task outcomes, support surfaces, and contact constraints rather than copying human joint kinematics. Ego2Robot pairs GPT 6.3 Astra object programs with selective MuJoCo simulation strictly for active interacting bodies, while keeping static clutter in a camera-registered photographic layer (retaining 64.77% of observed pixels across 53 tabletop runs). Planned motions generalize across fixed arms, dual manipulators, and a 16-DoF Allegro hand under automated 960 Hz physics verification and source-frame synchronization. Across 64 manipulation trajectories from public human videos, replay cuts median object center error from 11.11% to 4.98% of the image diagonal across 3,005 visible pairs. On two arms fitted with an Allegro hand, opposition-frame fitting lifts motion passes from 13 to 45 of 128 and preload control achieves 10/10 strict free-object grasps. Recentering from initial displacement recovers strict passes from 71 to 130 of 145 paired perturbations (+40.69 pp), at a median 31.13 s local runtime and USD 13.97 total API cost.",
+      "authors": "Jianli Sun, Yonglin Tian",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28251",
+      "arxiv": "https://arxiv.org/abs/2612.28251",
+      "pdf": "https://arxiv.org/pdf/2612.28251.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Dexterous",
+        "Simulator",
+        "3D / Perception",
+        "Hardware"
+      ],
+      "tags": [
+        "Dexterous",
+        "Simulator",
+        "3D / Perception",
+        "Hardware"
+      ]
+    },
+    "2612.28200": {
+      "id": "2612.28200",
+      "title": "ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation",
+      "abstract": "Adapting robotic manipulation policies to new tasks often requires additional data collection and training. In-context learning allows robots to adapt to new tasks from a single demonstration without task-specific training. However, extracting task-relevant information requires understanding both the temporal structure and spatial content of the demonstration. To address this challenge, we propose ST-ICL, a spatiotemporal in-context learning approach that trains policies to exploit demonstration context during execution. Specifically, Temporal Alignment aligns the current execution stage with relevant demonstration segments, and Motion-Guided Perception highlights motion-relevant regions via optical flow. To evaluate in-context generalization, we introduce RoboCasa-ICL, a benchmark covering novel compositions of seen task components and unseen objects or placement targets. ST-ICL achieves the best performance on both seen and unseen tasks, reaching 28.9% average success on unseen tasks, 7.3 percentage points above the strongest baseline. In real-world Franka Research 3 experiments, it achieves 65.0% success on unseen tasks, outperforming $π_{0.5}$ (42.5%).",
+      "authors": "Yiding Tian, Yixiang Chen, Shixiong Xu, Changyuan Wen, Hongyuan Yu, Yan Huang",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28200",
+      "arxiv": "https://arxiv.org/abs/2612.28200",
+      "pdf": "https://arxiv.org/pdf/2612.28200.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "Imitation Learning",
+        "Dataset",
+        "Hardware"
+      ],
+      "tags": [
+        "Manipulation",
+        "Imitation Learning",
+        "Dataset",
+        "Hardware"
+      ]
+    },
+    "2612.28126": {
+      "id": "2612.28126",
+      "title": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
+      "abstract": "Almost all manipulation tasks involve occluded contact dynamics: it is inherently difficult to visually observe detailed surface contacts as they are created and changed. Consider grasping, assembly, or pushing -- even a planar task like \"Push T\" hides the contact between object and surface. In some cases, occluded contact generates perceptible vibroacoustic sound through friction and provides useful contact information. In this paper, we explore how a low-cost \"acoustic camera\" can perceive occluded contact dynamics to enhance robot manipulation. We use microphone array beamforming to localize sound over time onto the 2D image plane of an RGB camera, producing a spatially aligned representation we call Acoustic Video. We present two approaches, AV-Attention and AV-History, for training manipulation policies with Acoustic Video using an encoder-only Action Chunking Transformer. Across five contact-rich manipulation tasks, experiments suggest that acoustic video can improve task success rate by 21.0% and progress by 16.1% on average compared to a vision-only baseline and a conventional mono-channel audio approach. Video figures are available at https://daehwakim.com/av-robot.",
+      "authors": "Daehwa Kim, Yolanda X. Zhu, Shuangyu Xie, Uksang Yoo, Justin Kerr, Kaiyuan Chen, Ken Goldberg",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28126",
+      "arxiv": "https://arxiv.org/abs/2612.28126",
+      "pdf": "https://arxiv.org/pdf/2612.28126.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "Grasping",
+        "Imitation Learning"
+      ],
+      "tags": [
+        "Manipulation",
+        "Grasping",
+        "Imitation Learning"
+      ]
+    },
+    "2612.28005": {
+      "id": "2612.28005",
+      "title": "Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL",
+      "abstract": "Pretrained robot policies typically acquire their competence from demonstrations, so adapting such policies to specific tasks by supervised fine-tuning remains bounded in performance by demonstration data, which is expensive to collect. Reinforcement learning (RL) from task rewards removes such dependence on demonstrations, but training robot policies with RL is computationally expensive and unstable, particularly for those based on generative models. Recent approaches circumvent this difficulty by keeping a given policy frozen and training a separate module with RL. However, the current methods are restricted to the distribution the base policy has learned, yielding limited performance improvement. In this paper, we propose Steer, Refine, and Select (SRS), a new online RL framework for robot policies, which leaves the base policy intact and improves it with supporting modules. SRS adopts not only steering, as in previous methods, but also refinement and selection to further enhance performance, where refinement generates an action beyond those that the base policy can produce, and selection chooses the more suitable action from two candidate actions: the action the base policy proposes and a refined action built from it. We demonstrate that SRS consistently outperforms prior RL methods for improving a pretrained policy across standard simulation benchmarks and real-world manipulation tasks.",
+      "authors": "Yongjae Shin, Seongmin Kim, Jongseong Chae, Jongeui Park, Jeongwoo Park, Youngchul Sung",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28005",
+      "arxiv": "https://arxiv.org/abs/2612.28005",
+      "pdf": "https://arxiv.org/pdf/2612.28005.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "Imitation Learning",
+        "Reinforcement Learning",
+        "Dataset"
+      ],
+      "tags": [
+        "Manipulation",
+        "Imitation Learning",
+        "Reinforcement Learning",
+        "Dataset"
+      ]
+    },
+    "2612.27980": {
+      "id": "2612.27980",
+      "title": "A Lightweight Model with Structured Actuation Memory for Full-Centerline Prediction of a Tendon-Driven Continuum Robot",
+      "abstract": "Reliable whole-body models are needed for collision-aware planning and shape-aware control of continuum robots. In tendon-driven systems, however, friction, slack, and transmission hysteresis cause the same tendon command to produce different shapes depending on the preceding loading path. This paper presents a compact, command-only model for history-dependent full-centerline prediction. The model factorizes temporal and spatial structure. A ten-dimensional causal state combines current actuation, filtered rate, and multiscale vector-stop memory, while eight learned bend modes and fixed-length kinematics represent the robot centerline. A linear readout augmented with Gaussian radial-basis features maps the history state to the bend-mode amplitudes, yielding a finite-dimensional and analytically differentiable state-space model. We evaluate the method on 14 held-out physical trajectories of a tendon-driven continuum robot. The model achieves a mean pointwise centerline error of $16.05\\pm0.26$ mm, or $3.62\\pm0.06$% of backbone length. In 195 pairs of states reached at nearly identical commands after different loading paths, structured history reduces prediction error by 29.2% relative to a current-command model. The proposed model also outperforms the evaluated GRU, LSTM, and causal-TCN baselines. Compared with the closest baseline, a 69,591-parameter GRU, it reduces error by 9.1% using a 216-coefficient readout and 608 stored values in total. Sequential prediction with an analytic Cartesian Jacobian requires $50.43$ $μ$s median computation time. These results show that structured actuation memory can resolve substantial command-to-shape ambiguity while providing an efficient full-backbone model suitable for future optimization-based planning and control.",
+      "authors": "Merium Fazal Abbasi, Saood Ahmad, Abdalla Swikir, Ke Wu",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27980",
+      "arxiv": "https://arxiv.org/abs/2612.27980",
+      "pdf": "https://arxiv.org/pdf/2612.27980.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Imitation Learning"
+      ],
+      "tags": [
+        "Imitation Learning"
+      ]
+    },
+    "2612.27969": {
+      "id": "2612.27969",
+      "title": "Omnidirectional Terrain Classification for Single-Camera Mobile Robots Using Panoramas From a LiDAR-Conditioned Diffusion Model",
+      "abstract": "Terrain-aware mobile robots need the ground class on all sides, yet many carry only one front camera and a 360$^\\circ$ light detection and ranging (LiDAR) sensor, so ground color and texture are observed only ahead. We infer the missing appearance and use it only where the LiDAR sensor measures the ground. A diffusion model conditioned on the current front image and LiDAR scan generates a 360$^\\circ$ panorama that keeps the measured front pixels. A frozen segmentation model segments the panorama, and its class probabilities are sampled only at LiDAR ground points and pooled into 1-m cells, so the generated image adds no spatial measurements. A gradient-boosting classifier fuses these features with LiDAR geometry, bird's-eye-view features, and front-view semantics. We evaluated the method on one ShanghaiTech Mapping Robot traversal, in which 64.5% of the labeled ground cells lie outside the front-camera view. Over a matched baseline without generated features, out-of-view F1 against automatic labels on a test subset rose from 57.8 to 67.7 for sidewalk and from 51.4 to 63.6 for road, and macro-F1 rose from 44.2 to 49.6. A population-weighted human-judgment estimate of out-of-view accuracy rose from 67.3% to 76.2%.",
+      "authors": "HyunSeo Jang, MinHyoung Jeoung, YoungEun Song",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27969",
+      "arxiv": "https://arxiv.org/abs/2612.27969",
+      "pdf": "https://arxiv.org/pdf/2612.27969.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Robotics"
+      ],
+      "tags": [
+        "Robotics"
+      ]
+    },
+    "2612.27860": {
+      "id": "2612.27860",
+      "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents",
+      "abstract": "Adapting robotic policies to unfamiliar tasks through fine tuning requires additional training and task-specific robot data collection. Agentic robot policies can avoid task-specific training by using frozen foundation models to generate ac tions or executable control programs at inference time. How ever, adaptation through self-exploration can still require re peated robot-environment interactions. These challenges mo tivate learning mechanisms that reuse past experience to as sist decisions on new tasks. In this work, we introduce an experience-driven learning framework that develops gen eralizable strategies and accumulates reusable knowledge through task-directed self-exploration and self-reflection. Us ing a frozen vision-language model, our framework enables the agent to reflect on past observations, actions, and out comes, extract high-level insights from successes and fail ures and consolidate them to guide future decision-making, action selection and recovery. We further investigate in context learning from video demonstrations to reduce the robot-environment interactions required for adaptation to new tasks. On RoboDojo, our framework improves weighted av erage task score by 5.8 points over PyRUA-Lean. Task per formance improves as experience accumulates through itera tive interaction, with video demonstrations providing an addi tional gain of 10.15 points after five in-context learning iter ations compared with learning from interaction alone, while model parameters remain fixed.",
+      "authors": "Yuen Fui Lau, Nga Teng Chan, Yichen Luo, Mohamed Sobhy Morsi, Zile Kang, Qifeng Chen",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27860",
+      "arxiv": "https://arxiv.org/abs/2612.27860",
+      "pdf": "https://arxiv.org/pdf/2612.27860.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Navigation",
+        "Imitation Learning",
+        "Foundation Models"
+      ],
+      "tags": [
+        "VLA",
+        "Navigation",
+        "Imitation Learning",
+        "Foundation Models"
+      ]
+    },
+    "2612.27559": {
+      "id": "2612.27559",
+      "title": "Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators",
+      "abstract": "The base reaction of free-floating space robots (FFSRs) complicates Cartesian path tracking of their end-effector. On-orbit data are scarce, making simulation-based control policy training through interaction and task-specific rewards attractive. This work benchmarks six deep reinforcement learning algorithms (TRPO, TD3, SAC, PPO, PG, and DDPG) for planar Cartesian path tracking of an FFSR in a physics-based Simulink/Simscape environment with runtime safety monitoring. Each configuration is trained with ten seeds. Success rate and performance of successful runs are evaluated separately with unified metrics. With default hyperparameters, only TRPO completes all ten runs without a safety abort caused by a monitored collision or joint-limit violation, whereas other agents terminate 40% to 80% of their evaluation episodes. Even in their successful runs, SAC, DDPG, and TD3 track the path with a significantly larger error than TRPO. A tuned PPO configuration also completes all runs and reaches the lowest mean squared tracking error (0.0041 compared with 0.0145 for TRPO) in less training time, but this difference is not statistically significant. On a piecewise-linear path, its tracking error is again lower than that of TRPO, but not significantly after a multiple-comparison correction. Both agents complete all runs under observation noise, reduced torque limits, an external joint torque, and masses, inertias, and joint damping uniformly increased by 50%. All results are simulation-based under controlled assumptions and do not establish operational readiness. The safety component comprises runtime monitors for selected properties and a formal check of torque saturation, but is not a formal proof of closed-loop safety.",
+      "authors": "Patrick S. Ermisch, Eric Guiffo Kaigom",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27559",
+      "arxiv": "https://arxiv.org/abs/2612.27559",
+      "pdf": "https://arxiv.org/pdf/2612.27559.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Reinforcement Learning",
+        "Dataset"
+      ],
+      "tags": [
+        "Reinforcement Learning",
+        "Dataset"
+      ]
+    },
+    "2612.27471": {
+      "id": "2612.27471",
+      "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
+      "abstract": "Robot-use agents (RUAs) control robots by building and refining programmatic tools and distilling skills from experience, offering a path to continual self-improvement without retraining. In the real world, however, self-evolution faces four bottlenecks: manual scene resets, a single agent overloaded with planning and execution, inference latency that stalls the robot, and synchronous reflection that pauses execution while relying on the acting agent's limited memory. We present COHERE, where an Executor and a Resetter, each with a dedicated planner as System 2, issue anonymized subgoals to a shared System 1 agent on a pipelined, low-latency runtime. Operating through the same System 1, the Resetter arranges scenes, removing human resets while turning restoration into practice. Additionally, COHERE separates reflection from manipulation through an asynchronous Writer-Reviewer loop in the background. By analyzing full episode traces beyond what any acting agent retains in memory, these dedicated agents systematically identify recurring failure modes and inefficiencies to produce targeted, validated skills and composite tools. By separating manipulation strategies from embodiment-specific control, COHERE allows robots with different arm designs to share and build on one another's experience. COHERE operated five robots for over 200 robot-hours and 311 episodes with zero human intervention. Agents on other embodiments consulted 44 of the 51 evolved skills and executed 29 of the 33 evolved tools. With the evolved library, fresh agents completed demanding tasks approaching the hardware limits of bimanual parallel-jaw grippers. Demonstrations are availale at https://hydrofoooil.github.io/COHERE/",
+      "authors": "Ting Mao, Bin Qiu, Kai Cheng, Hao Shi, Yiming Meng, Yanming Shao, Yao Mu, Ping Luo",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27471",
+      "arxiv": "https://arxiv.org/abs/2612.27471",
+      "pdf": "https://arxiv.org/pdf/2612.27471.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Bimanual"
+      ],
+      "tags": [
+        "Bimanual"
+      ]
+    },
+    "2612.27404": {
+      "id": "2612.27404",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.",
+      "authors": "Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee, Tongmin Kim, Junsu Kim, MinSeo Kim, Jiwon Kang, Junhyeok Choi, Suhwan Choi, Jaeyoon Jung, Woojin Cheong, Jaeeun Lee, Kyochul Jang, Jisang Han, Hyeongmin Lee, Yuke Zhu, Danfei Xu, Jiajun Wu, Marc Pollefeys, Sunghwan Hong, Youngjae Yu, Seungryong Kim, Yunsung Lee",
+      "date": "2026-12-18",
+      "published": "2026-12-16",
+      "url": "https://huggingface.co/papers/2612.27404",
+      "arxiv": "https://arxiv.org/abs/2612.27404",
+      "pdf": "https://arxiv.org/pdf/2612.27404.pdf",
+      "upvotes": 28,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "hf",
+      "topics": [
+        "VLA",
+        "Dataset",
+        "Embodied Vision"
+      ],
+      "tags": [
+        "VLA",
+        "Dataset",
+        "Embodied Vision"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.27404"
+    },
+    "2612.27334": {
+      "id": "2612.27334",
+      "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+      "abstract": "Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task structure independently, and the training data of most large robot models is not available for auditing. Simulation benchmarks are reproducible, but they rarely provide large-scale training data or control over how that data is generated. This paper presents ToyBlocks, a simulation framework for contact-rich and non-prehensile manipulation of semantically annotated blocks, in which one symbolic task specification drives data generation, policy training, and evaluation. ToyBlocks generates verified long-horizon demonstrations without teleoperation by sequencing motion-planned and reinforcement-learned skills with a task and skill planner across hundreds of parallel environments, trains hierarchical and end-to-end policies on the resulting data, and evaluates them with predicate-based measures of success and partial progress. Because the same specification is available at evaluation time, ToyBlocks can withhold parts of the task space by construction and replace either level of a hierarchical policy with an oracle. We use ToyBlocks for five studies. They show that fine-tuned vision-language-action models generalize poorly to withheld workspace regions and stack heights, and that simple changes to the training data recover much of the lost success; that the failures of a hierarchical VLA can be attributed to its planner or to its controller; that a frontier model acting through ToyBlocks skills plans reliably but makes perceptual errors; that video world models predict block interactions better than latent ones; and that policies trained only on ToyBlocks data transfer to a physical robot zero-shot. We release all code, data, models, and training recipes.",
+      "authors": "Naman Shah, Yejin Kim, Rohun Tripathi, Sumeet Batra, Xinyu Zhang, Tobias Jülg, Jason Lee, Jordi Salvador, Stone Tao, Yichen Wei, Alvaro Herrasti, Harikrishnan Seetharaman, Rose Hendrix, Benned Hedegaard, Dongwon Son, Wilbert Pumacay, Yiqing Xu, Winson Han, Haibo Zhao, Eli VanderBilt, Arth Shukla, Cornelius Braun, Yi Ru Wang, Ge Yan, Jesse Zhang, Max Argus, Florian Shkurti, Dieter Fox",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27334",
+      "arxiv": "https://arxiv.org/abs/2612.27334",
+      "pdf": "https://arxiv.org/pdf/2612.27334.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Manipulation",
+        "World Model",
+        "Imitation Learning",
+        "Teleoperation",
+        "Dataset",
+        "Foundation Models"
+      ],
+      "tags": [
+        "VLA",
+        "Manipulation",
+        "World Model",
+        "Imitation Learning",
+        "Teleoperation"
+      ]
+    },
+    "2612.29055": {
+      "id": "2612.29055",
+      "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+      "abstract": "Humanoid motion trackers trained in simulation can lose accuracy on real hardware due to dynamics mismatches. We present URA (Universal Real-World Adaptation), which improves existing trackers from minutes of real experience without repeated simulator tuning. Our key idea is to retain dynamics knowledge acquired across humanoid embodiments as a reusable adaptation prior. URA builds on a privilege-free World-Action-Value (WAV) transformer pretrained across 61 humanoids to infer dynamics from proprioceptive history and robot physical descriptors. Limited real rollouts calibrate its world model, and differentiable imagined rollouts improve both its own actor and independently trained trackers, including GEAR-SONIC and ScaleBFM. On a healthy and an aged Unitree-G1, 5-10 minutes of rollouts reduce global tracking error on held-out motions by 5-21% across all 12 settings. Even calibration on a single walk improves other motions, demonstrating that physical experience can benefit a broader motion repertoire. A challenging dance specialist also benefits: four minutes of rollouts reduce global tracking error by 69%, addressing a remaining deployment gap without returning to a physics simulator. In simulation, URA recovers failing aerial skills, adapts to unseen humanoids, and outperforms a single-robot world model. Together, these results demonstrate data-efficient real-world improvement of both generalist and specialist humanoid trackers.",
+      "authors": "Haozhe Jia, Yufan Zhou, Chunlin Peng, Youcheng Fan, Yuan Zhang, Boyu Yue, Haofei Lu, Chenghuai Lin, Yuxuan Ma, Xudong Xu, Jilong Wang, Li Yi, He Wang",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29055",
+      "arxiv": "https://arxiv.org/abs/2612.29055",
+      "pdf": "https://arxiv.org/pdf/2612.29055.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Humanoid",
+        "World Model",
+        "Simulator",
+        "Hardware"
+      ],
+      "tags": [
+        "Humanoid",
+        "World Model",
+        "Simulator",
+        "Hardware"
+      ]
+    },
+    "2612.28589": {
+      "id": "2612.28589",
+      "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
+      "abstract": "Humanoid soccer skills are usually learned on top of a motion prior built from human motion capture, or one skill per run and then combined, and widening them to the full range of initial conditions stays manual and costly -- published systems report 158-192 GPU hours for one such skill -- because each redesign needs a mechanism built for the knowledge it reuses. We propose a human-in-the-loop recursive improvement loop built on parallel offline-to-online Q-learning that needs no motion-capture dataset and can converge in a few GPU hours. Each version starts from fresh weights and an offline dataset of rollouts from a locomotion policy, scripted experts and all earlier versions, so every prior enters as data. An LLM coding agent designs each version from the previous score, feedback on its rollouts, and an experience library of what earlier versions taught; on the three K1 chains a human gave feedback on some of the versions. On the Booster K1 the chains reach their full range without a motion dataset, in 5.1, 16.2 and 10.1 GPU hours along their main paths: kicking a ball at +-80 degrees and 0.5-1.5m succeeds in 98.1% of episodes, omnidirectional dribbling in 98.0% (77.3% with a direction change), and stopping a rolling ball in 84.8%. Trained online without the inherited data, the same final designs fail to kick or stop the ball. Given the same prior on a Unitree G1 kick, the solver reaches 90% success with 44-57% fewer GPU hours than PPO. Without any human feedback, agents that read the library need fewer GPU hours on a new robot and on a new skill. On the real K1, our kick takes less than half the time of the manufacturer's default kick; in simulation the two succeed equally often. Project page: https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/",
+      "authors": "Xiefeng Wu, Shu Zhang, Gengyou Liu, Yilan Lv, Qixiang Han, Zhiyang Han, Xinchen Ma, Yisong Ding, Zhenhao Ma, Mingyu Hu",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28589",
+      "arxiv": "https://arxiv.org/abs/2612.28589",
+      "pdf": "https://arxiv.org/pdf/2612.28589.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.AI"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Humanoid",
+        "Locomotion",
+        "Reinforcement Learning",
+        "LLM Agent",
+        "Dataset",
+        "Hardware"
+      ],
+      "tags": [
+        "Humanoid",
+        "Locomotion",
+        "Reinforcement Learning",
+        "LLM Agent",
+        "Dataset"
+      ]
+    },
+    "2612.28606": {
+      "id": "2612.28606",
+      "title": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+      "abstract": "Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation. However, existing representations face a fundamental trade-off: semantic subtasks provide concise task descriptions but lack explicit object-state and spatial constraints at the subgoal stage, whereas subgoal images capture complete target object configurations but introduce task-irrelevant background information. To address these limitations, we propose Graph2Act-VLA, a VLA model that learns object-centric stage goals to guide coarse-to-fine action generation. Specifically, we represent each stage goal as a Subgoal Object-State Graph, where nodes encode target object positions and edges capture pairwise spatial relations, providing a compact representation of desired object configurations without reconstructing entire target scenes. An Object-Slot Goal Prediction (OSGP) module encodes these structured goals into intermediate tokens for VLA policy conditioning. To translate object-level goals into actionable motion guidance, a Coarse Motion Guidance (CMG) module in the action expert predicts coarse 3D waypoints towards the stage goal, which guide fine-grained action chunk generation. Extensive experiments across seven simulation tasks and four long-horizon real-world tasks demonstrate that Graph2Act-VLA achieves mean manipulation success rates of 62.4% and 73.5%, respectively, outperforming the strongest baselines by 9.7 and 22.5 percentage points. Ablation studies further validate the benefits of structured subgoal representations and coarse-to-fine action generation.",
+      "authors": "Shuai Shao, Yao Li, Chenxi Li, Yuxuan Xiao, WeiKai Shi, Wuyang Zhang",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28606",
+      "arxiv": "https://arxiv.org/abs/2612.28606",
+      "pdf": "https://arxiv.org/pdf/2612.28606.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Imitation Learning",
+        "3D / Perception"
+      ],
+      "tags": [
+        "VLA",
+        "Imitation Learning",
+        "3D / Perception"
+      ]
+    },
+    "2612.28239": {
+      "id": "2612.28239",
+      "title": "Beyond Stage Isolation: Cross-Stage Encoder Reuse and I/O--Compute Orchestration for Open-Loop VLA RL Post-Training",
+      "abstract": "Reinforcement learning (RL)-based post-training has become an important approach for improving multimodal models but incurs substantial overhead due to its iterative, multi-stage workflow. Existing systems primarily organize model execution around algorithmic stages. This stage-bounded execution model limits both computation reuse and I/O-compute overlap. In vision-intensive open-loop vision-language-action (VLA) post-training, different stages repeatedly encode the same visual inputs, resulting in substantial computational redundancy. Meanwhile, I/O operations, including input preparation, inter-stage data transfer, and output post-processing, incur substantial overhead. Stage-local pipelining overlaps these operations with computation within each RL stage, but cannot fully hide their latency. We present a system for efficient VLA RL post-training that organizes model computation and I/O across stage boundaries according to reuse relationships and task dependencies. Our design introduces two complementary mechanisms. First, version-aware encoder reuse shares visual representations across stages while preserving parameter-version consistency and gradient propagation. Second, a graph-based I/O-compute orchestrator integrates an offline planner and an event-driven runtime. Its planner uses profiled costs to choose task granularity and execution order, while its runtime uses the resulting plan to overlap I/O and model computation across stages. Across dense and MoE models, visual input lengths, and cluster sizes, our system achieves end-to-end speedups of up to 2.80x over VERL with TransferQueue and 2.17x over RLinf.",
+      "authors": "Ming Li, Ziqi Shi, Jiaxin Lai, Juntao Huang, Qiang Wang, Shaohuai Shi",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28239",
+      "arxiv": "https://arxiv.org/abs/2612.28239",
+      "pdf": "https://arxiv.org/pdf/2612.28239.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.DC"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Reinforcement Learning"
+      ],
+      "tags": [
+        "VLA",
+        "Reinforcement Learning"
+      ]
+    },
+    "2612.28003": {
+      "id": "2612.28003",
+      "title": "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms",
+      "abstract": "A vision-language-action driving model on another vehicle observes the road through a different camera rig. This study investigated how much the released Alpamayo 2 Edge degrades in closed loop when only the camera rig changes, and whether it can be adapted without target-vehicle recordings. At the reported inference latency, its scene score on validation scenes decreased from 0.953 (passenger-vehicle rig) to 0.775 (truck rig) and 0.698 (bus rig). Neither image reprojection nor supervised fine-tuning improved closed-loop driving. KART, a key-value adapter for rig transfer, adds a low-rank correction to the cached keys and values read by the frozen action expert. Its 4.1M parameters learn from the model's own best samples in simulation. With another truck's recordings added, KART raised the scene score on test scenes with the truck rig from 0.670 to 0.732 and lowered the at-fault collision rate from 0.144 to 0.096. With an unseen bus rig, the scene score increased from 0.657 to 0.710. KART reduced the displacement error by 37% on held-out scenes of that truck and, trained in simulation alone with randomized rigs, by 14% on a real passenger vehicle with a different camera configuration. The released model can thus be adapted without retraining.",
+      "authors": "HyunSeo Jang, Seung-Hyun Kong",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28003",
+      "arxiv": "https://arxiv.org/abs/2612.28003",
+      "pdf": "https://arxiv.org/pdf/2612.28003.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA"
+      ],
+      "tags": [
+        "VLA"
+      ]
+    },
+    "2612.27871": {
+      "id": "2612.27871",
+      "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
+      "abstract": "Flow-matching vision-language-action (VLA) policies generate actions through a solver trajectory, repeatedly evaluating a conditional velocity field at its intermediate states. This raises a fundamental question for policy distillation: should a student imitate a sampled teacher action, or the field that generates it? Distilling the teacher's final action chunk yields conditional flow-matching targets, but a single action chunk does not uniquely specify the teacher's local field or its intermediate computation. We study this choice with Path-wise Velocity Distillation (PVD), which regresses the frozen teacher's velocity at detached states along the student's own solver trajectory. Under matched teacher-student checkpoints and training exposure, PVD outperforms DAgger with action-chunk labels by 9.9 and 10.1 percentage points on ManiSkill at four- and eight-step deployment, 12.0 points on Meta-World, and 0.180 subtasks per chain on CALVIN. A one-seed ManiSkill ablation attributes more of the gain to direct teacher-velocity targets than to placing them on the student's solver trajectory. The method fails when trained and deployed at two solver steps. Under this matched setup, velocity labels on the student's own solver states yield better students than action-chunk labels.",
+      "authors": "Zesen Wang, Ruixiao Zhu, Wei Chen, Ruihao Xiao, Xinhai Sun",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27871",
+      "arxiv": "https://arxiv.org/abs/2612.27871",
+      "pdf": "https://arxiv.org/pdf/2612.27871.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Imitation Learning"
+      ],
+      "tags": [
+        "VLA",
+        "Imitation Learning"
+      ]
+    },
+    "2612.29393": {
+      "id": "2612.29393",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+      "authors": "Boyang Deng, Carl Vondrick, Raja Giryes, Santhosh Kumar Ramakrishnan, Kevin Chen, Gordon Wetzstein, Philipp Krähenbühl, Vladlen Koltun",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29393",
+      "arxiv": "https://arxiv.org/abs/2612.29393",
+      "pdf": "https://arxiv.org/pdf/2612.29393.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Dataset"
+      ],
+      "tags": [
+        "Dataset"
+      ]
+    },
+    "2612.29342": {
+      "id": "2612.29342",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "abstract": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including $π_{0.5}$ fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.",
+      "authors": "Hao Chen, Guodong Lv, Kewei Zhang, Wenbo Huang, Yintianrun Zhang, Daquan Zhou",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29342",
+      "arxiv": "https://arxiv.org/abs/2612.29342",
+      "pdf": "https://arxiv.org/pdf/2612.29342.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Manipulation",
+        "Imitation Learning",
+        "WAM",
+        "World Model"
+      ],
+      "tags": [
+        "VLA",
+        "Manipulation",
+        "Imitation Learning",
+        "WAM",
+        "World Model"
+      ]
+    },
+    "2612.29333": {
+      "id": "2612.29333",
+      "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+      "abstract": "Can a vision-language model (VLM) use its knowledge of a task to control a dexterous hand without being queried at every control step? We introduce WISP (Weight-space Iterative Synthesis of Policies), in which a VLM designs a small neural network and writes its weights from scratch. During each rollout, the network controls the hand using joint and tactile feedback. Between rollouts, the VLM reviews camera images and sensor traces to revise the policy without gradients, demonstrations, rewards, or success labels. In simulation, WISP used at most 32 rollouts per task and achieved success rates within 2.5 percentage points of those of proximal policy optimization on all three tasks, which required tens of thousands of rollouts. On real hardware, WISP developed policies for six tasks in 2--13 rollouts (3.3--20 minutes) per task, with three policies succeeding in all 30 evaluation runs.",
+      "authors": "Ziqian Wang, Haoyang Wu, Fan Yang, Dmitry Berenson",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29333",
+      "arxiv": "https://arxiv.org/abs/2612.29333",
+      "pdf": "https://arxiv.org/pdf/2612.29333.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Dexterous",
+        "Tactile"
+      ],
+      "tags": [
+        "VLA",
+        "Dexterous",
+        "Tactile"
+      ]
+    },
+    "2612.29330": {
+      "id": "2612.29330",
+      "title": "Flow Policy Optimization with Steerable Editing",
+      "abstract": "Flow policies model multimodal actions and scale to generalist robot control, but optimizing them with online reinforcement learning remains costly in both interaction data and multi-step generation. Prior methods tilt the flow toward high-value actions or edit its samples, yet an action with low current value is still worth generating if an edit moves it into a high-value region. We introduce Steerable Flow Editing (SFEdit), which accounts for this by deriving both the tilt and the edit from a single proximal policy-improvement objective. A Wasserstein-smoothed KL regularizer yields an exact tilt-transport factorization: the flow favors actions by the value attainable after correction, net of the movement cost, and a proximal map performs the correction. The scaled proximal displacement provides the actor learning signal, and the same map determines the actions used for interaction and critic backups. We realize the resulting tilt through adjoint matching and introduce iQAM, an integrating-factor discretization that reduces the degradation of few-step learning without additional vector-Jacobian products. On 50 OGBench tasks across ten domains, SFEdit sets the state of the art with the highest final aggregate success online and in offline-to-online training on seven domains. On two fine-grained real-robot manipulation tasks, it nearly triples the success of a frozen $π_{0.5}$ policy within 45 minutes of online training. Project page: https://wkguo.github.io/SFEdit",
+      "authors": "Wenkai Guo, Ziwei Wang",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29330",
+      "arxiv": "https://arxiv.org/abs/2612.29330",
+      "pdf": "https://arxiv.org/pdf/2612.29330.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "Imitation Learning",
+        "Reinforcement Learning"
+      ],
+      "tags": [
+        "Manipulation",
+        "Imitation Learning",
+        "Reinforcement Learning"
+      ]
+    },
+    "2612.28983": {
+      "id": "2612.28983",
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "abstract": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world models offer a complementary route to scalable interaction, but extending them from localized manipulation to open-world settings requires composable control, learning from heterogeneous supervision, and persistent scene context. We introduce Pelican-Sim 2.0, a unified world model simulator that predicts the visual consequences of specified actions or instructions across navigation, autonomous driving, robotic manipulation, and mobile manipulation. We represent global movement and local manipulation as composable visual action videos and model their coupled consequences with a three-stream diffusion transformer. A three-stage training strategy progressively adapts visual dynamics to general and embodied videos, learns factorized controls through cross-domain multi-task supervision, and models their coupled effects using jointly annotated mobile-manipulation trajectories. Our Agentic Keyframe Memory (AKM) module retrieves earlier views of relevant scenes and objects to guide generation beyond the recent observation window. Benefiting from these designs, Pelican-Sim 2.0 ranks first among the compared models on WorldOracle (SV Score on Core, Policy, and Long), WorldSimProbe (RMFA on RoboTwin T2 and T3), and HTEWorld (EWMScore), and leads the official TriWorldBench rankings for tri-view consistency (87.68) and task alignment (87.65). Its SV Score exceeds that of the best listed baseline by 5.53 to 10.53 points across the five WorldOracle settings. Its EWMScore of 64.50 surpasses WEM (Wan2.2) by 3.02 points. We will release our training code and model weights.",
+      "authors": "Shilong Zou, Qinghua Xing, Guoze Sun, Shilin Zhang, Zeyuan Ding, Yi Zhang, Yuhang Huang, Lingfeng Tan, Junwei Liao, Zebin Huang, Wei Li, Ke Cheng, Han Dong, Yijie Tang, Yong Dai, Jian Tang, Xiaozhu Ju",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28983",
+      "arxiv": "https://arxiv.org/abs/2612.28983",
+      "pdf": "https://arxiv.org/pdf/2612.28983.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "Navigation",
+        "World Model",
+        "Mobile Manipulation",
+        "Simulator",
+        "Multi-task",
+        "Autonomous Driving"
+      ],
+      "tags": [
+        "Manipulation",
+        "Navigation",
+        "World Model",
+        "Mobile Manipulation",
+        "Simulator"
+      ]
+    },
+    "2612.28978": {
+      "id": "2612.28978",
+      "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+      "abstract": "Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies hinder comparing policy force integration. We introduce ForceLab, an eight-task simulation benchmark spanning stable holding, contact sensing and regulation, constrained assembly, and sustained sliding contact. It unifies visual, force/torque, and action interfaces with matched demonstrations, training budgets, and evaluation. We compare force encoding and fusion architectures and study the role of force history. On four representative tasks, force-aware mixture-of-experts fusion yields the highest mean success and best contact-process metrics. With a fixed architecture, multi-step force inputs boost eight-task mean success by 11.50 percentage points (pp) over a single step. For Diffusion Policy, a vision-action policy, and GR00T N1.7, a vision-language-action model, this setup raises eight-task mean success by 24.38 and 23.50 pp over force-free baselines, respectively. Our findings guide force-aware policy design, and ForceLab offers a reusable testbed to explore and evaluate force integration under diverse contact conditions. The benchmark and code are publicly available at https://github.com/Linqi-Han/ForceLab.",
+      "authors": "Linqi Han, Yifu Yuan, Yaoting Huang, Shuoheng Zhang, Xianze Yao, Jiarui He, Chengwen Li, Pengyi Li, Hongyao Tang, Yan Zheng, Jianye Hao",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28978",
+      "arxiv": "https://arxiv.org/abs/2612.28978",
+      "pdf": "https://arxiv.org/pdf/2612.28978.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Manipulation",
+        "Imitation Learning",
+        "Dataset"
+      ],
+      "tags": [
+        "VLA",
+        "Manipulation",
+        "Imitation Learning",
+        "Dataset"
+      ]
+    },
+    "2612.28870": {
+      "id": "2612.28870",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "abstract": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode future 3D point tracks, velocities, and collisions with a 4D perception model. A good latent must both perceive and forecast well. We test five pretrained encoders, frozen and finetuned, on synthetic and real robot data. We find that good perception does not imply good forecasting, and that 4D supervision, not RGB reconstruction, makes a better latent. From a single RGB frame, PhyState matches PointWorld-L, which takes 3D points as input, on 3D point prediction. It also beats a video generation baseline on real-world rope manipulation with model-predictive control. Project page: https://phystate.github.io/.",
+      "authors": "Yuqun Wu, Vikram Voleti, Mallikarjun Byrasandra Ramalinga Reddy, Henry Che, Wei Cao, Derek Hoiem, Shenlong Wang, Shimon Vainer, Mark Boss",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28870",
+      "arxiv": "https://arxiv.org/abs/2612.28870",
+      "pdf": "https://arxiv.org/pdf/2612.28870.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.CV"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "World Model",
+        "Imitation Learning"
+      ],
+      "tags": [
+        "World Model",
+        "Imitation Learning"
+      ]
+    },
+    "2612.28413": {
+      "id": "2612.28413",
+      "title": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+      "abstract": "Egocentric video provides human demonstrations for learning dexterous manipulation at scale. As hands enter or leave the frame, partial visibility can bias 3D hand position estimates. Across seven splits, an average of 27% of annotated hand-frames have at least one joint outside the image, and within HOT3D tracks, median wrist depth error for two leading methods roughly doubles as visibility drops from all joints to fewer than half. We introduce MetHoR to recover metric hand motion through these transitions. To counter the Box Illusion, where changing the crop shifts the estimated wrist depth, TwinBox pairs two crops of a truncated hand with one complete 3D target. To refine poses and fill gaps in world space, we train CaliFlow on trajectories with errors and dropouts that increase with truncation. With ground-truth boxes, MetHoR achieves the lowest wrist translation error on five benchmarks. On ground-truth right-hand tracks in unseen H2O, MetHoR cuts world-space joint error (W-MPJPE) by 58%, from HaWoR's 37.4 to 15.7 mm.",
+      "authors": "Yiqing Wang, Congsheng Xu, Dongping Chen, Yi Yang, Ziheng Xi, Xiangcheng Liu, Wei Xiao, Mingzhe Ye, Wenchao Yue, Qi Zhang, Zhisheng Zheng, Haonan Wang, Xiaokang Yang, Zhijie Deng, Yao Mu",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28413",
+      "arxiv": "https://arxiv.org/abs/2612.28413",
+      "pdf": "https://arxiv.org/pdf/2612.28413.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Dexterous",
+        "Dataset"
+      ],
+      "tags": [
+        "Dexterous",
+        "Dataset"
+      ]
+    },
+    "2612.28387": {
+      "id": "2612.28387",
+      "title": "GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models",
+      "abstract": "Robotic manipulation requires precise 3D spatial reasoning, yet world action models (WAMs) built on pretrained video generators operate on appearance-centric representations that are poorly matched to the 3D space in which actions are defined. Geometry naturally bridges this gap, but many existing geometry-aware WAMs primarily introduce geometric information through auxiliary supervision on the video backbone, leaving the action expert to access geometric cues indirectly through visual representations rather than direct geometric conditioning. We propose GAF-WAM, a world action model in which geometry serves as an explicit interface between future prediction and action generation. A frozen VGGT encodes current geometry, while a lightweight Geometry Adapter maps predictive video features to future geometric features; both directly condition the action expert through parallel cross-attention. GAF-WAM achieves average success rates of 99.15% on LIBERO and 92.37% on RoboTwin 2.0, and ablations show that both geometric anchoring and action-driven adaptation contribute. Real-world dual-arm experiments further show effective manipulation as spatial relationships evolve.",
+      "authors": "Ying Chai, Chenghong Li, Yu Li, Rong Zhang, Yushuo Chen, Kaida Shi, Wei Min, Yebin Liu",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28387",
+      "arxiv": "https://arxiv.org/abs/2612.28387",
+      "pdf": "https://arxiv.org/pdf/2612.28387.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "World Model",
+        "Bimanual",
+        "WAM"
+      ],
+      "tags": [
+        "Manipulation",
+        "World Model",
+        "Bimanual",
+        "WAM"
+      ]
+    },
+    "2612.28310": {
+      "id": "2612.28310",
+      "title": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+      "abstract": "Bimanual piano playing is a demanding test of dexterous manipulation. Reinforcement learning for this task typically trains a separate model-free policy for each piece over millions of environment steps, and the contact physics it acquires remains implicit in a value function tied to that piece's score. Different pieces, however, share the same hand and key dynamics and differ only in the score, which also specifies the reward directly. We introduce PianoDream, a differentiable world-model reinforcement learning method that learns a single score-independent model of these dynamics and turns a score into motion by differentiating its reward through a few predicted steps. Three designs adapt it to contact-rich control: idle fingers are prepared before their notes, short rollouts cover the near-term effects of each action, and state values are learned at real states for the current policy. Across the 12 ETUDE-12 pieces, PianoDream reaches a mean F1 of 0.785, compared with 0.561 for DroQ, scores higher on every piece, and reaches 0.522 after only 64k environment steps, compared with 0.122. One multi-piece PianoDream policy plays ten held-out pieces zero-shot with F1 0.516, compared with 0.270 for DroQ. Our analysis bounds the policy-gradient error by model and critic errors, explaining why a few model steps from real states suffice and why experience transfers across pieces only with reachable goals.",
+      "authors": "Shengyuan Wang, Chunjia Zhu, Fengli Xu, Wei Wu, Chen Gao, Yong Li",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28310",
+      "arxiv": "https://arxiv.org/abs/2612.28310",
+      "pdf": "https://arxiv.org/pdf/2612.28310.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "World Model",
+        "Dexterous",
+        "Imitation Learning",
+        "Reinforcement Learning",
+        "Bimanual"
+      ],
+      "tags": [
+        "Manipulation",
+        "World Model",
+        "Dexterous",
+        "Imitation Learning",
+        "Reinforcement Learning"
+      ]
+    },
+    "2612.28177": {
+      "id": "2612.28177",
+      "title": "Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects",
+      "abstract": "World action models (WAMs) use future visual prediction to support robot action learning. Complete future observations contain object motion, backgrounds, and textures, but not all of this information is directly relevant to action selection. How can action prediction emphasize task-relevant information in visual predictions? We propose Gae-WAM, a WAM architecture that connects visual and action predictions through a shared representation of camera-relative target projection changes and estimated world-frame target displacement. Modeling these changes as geometric action effects brings object-focused information from visual predictions into action-side supervision without substantial additional inference overhead. We find that geometric action effect modeling is effective for robot manipulation. We compare Gae-WAM with other methods on multiple simulation benchmarks and Astribot S1 real-world tasks. Gae-WAM achieves higher aggregate success, with gains under camera-viewpoint and spatial-configuration changes. Shared-representation and training-objective ablations support the contributions of geometric references and cross-branch consistency to manipulation performance.",
+      "authors": "Zhirui Sun, Qin Wan, Xulong Bai, Chubin Zhang, Jianan Wang, Yansong Tang",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28177",
+      "arxiv": "https://arxiv.org/abs/2612.28177",
+      "pdf": "https://arxiv.org/pdf/2612.28177.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "World Model",
+        "Dataset",
+        "WAM"
+      ],
+      "tags": [
+        "World Model",
+        "Dataset",
+        "WAM"
+      ]
+    },
+    "2612.28160": {
+      "id": "2612.28160",
+      "title": "GoWAM: World Action Models with Subgoal Imagination",
+      "abstract": "World Action Models (WAMs) jointly predict future visual dynamics and robot actions, offering a promising paradigm for robotic manipulation. However, predicting how the environment evolves does not necessarily indicate what state the robot should reach to complete its current subtask, limiting progress awareness in long-horizon tasks. We propose GoWAM, a goal-aware World Action Model that introduces subgoal imagination to guide long-horizon action learning. By jointly predicting short-horizon future frames and subtask completion states, GoWAM complements local dynamics prediction with goal-directed visual supervision. We further incorporate subtask-structured historical memory to capture task progress and joint video--action self-distillation to transfer memory-conditioned knowledge to a memory-free student, enabling efficient action prediction without historical memory or video rollout at inference. Experiments on LIBERO-Plus and RoboDojo demonstrate competitive performance without prior robot-data pretraining, including an average score of 10.64 on RoboDojo. Across three real-world manipulation tasks, GoWAM achieves 90% overall success. Notably, on a challenging 20-subtask handbag-packing task involving deformable objects, GoWAM outperforms the robot-data-pretrained $π_{0.5}$ by 50 percentage points in success rate.",
+      "authors": "Jindi Lv, Junyi Bao, Chenxi Cheng, Peng Li, Guangqiang Wang, Yang Wang, Yun Ye, Xiaofeng Wang, Yuhao Zhou, Hongjie Wu, Chunlin Zhou, Jiancheng Lv, Guan Huang, Zheng Zhu",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28160",
+      "arxiv": "https://arxiv.org/abs/2612.28160",
+      "pdf": "https://arxiv.org/pdf/2612.28160.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Manipulation",
+        "World Model",
+        "WAM"
+      ],
+      "tags": [
+        "Manipulation",
+        "World Model",
+        "WAM"
+      ]
+    },
+    "2612.27965": {
+      "id": "2612.27965",
+      "title": "Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation",
+      "abstract": "We present PeaceVLA, our entry to the final phase of RoboSynChallenge 2026. It is a single multitask $π_{0.5}$ policy for the ten bimanual tasks, trained jointly on synthetic and real demonstrations, with three changes to the released baseline. First, we add 13,082 scripted expert episodes to the 10,000 released ones, with wider randomization that stays fixed within an episode. A randomization profile is accepted only if the experts keep their success rate on the official evaluation seeds. Second, the 600 real demonstrations are mapped onto the time base of the synthetic data, compressed twofold and sampled as often as synthetic data. Four training seeds are then averaged in weight space. Third, a guard layer resamples, blends and limits every action chunk and recovers from stalls. In the official preliminary evaluation, our preliminary model, trained on synthetic data alone, ranked 6th of 47 teams with 56.3% success and a score of 48.8. With the organisers' code and seeds on an RTX 5090, this model reaches 66.4% and the final model 68.4% (684 of 1,000 episodes). Joint training also lowers the action error on withheld real demonstrations from 0.091 to 0.013 rad. In the final evaluation on the physical robot, PeaceVLA succeeds in 54 of 200 trials (27.0%) and ranks 8th of 19 finalists. It reaches the highest success of all teams on drawer open and place (85%), while water pouring and item assembly remain unsolved. Code is available at https://github.com/peacelwh/robosyn_team_submission.",
+      "authors": "Wenhao Li, Yurong Liu, Kai Kang, Yilong Yin, Liqiang Nie",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27965",
+      "arxiv": "https://arxiv.org/abs/2612.27965",
+      "pdf": "https://arxiv.org/pdf/2612.27965.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Imitation Learning",
+        "Bimanual",
+        "Multi-task"
+      ],
+      "tags": [
+        "Imitation Learning",
+        "Bimanual",
+        "Multi-task"
+      ]
+    },
+    "2612.27445": {
+      "id": "2612.27445",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "abstract": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the policy itself, and amplifies the contrast between the velocity predictions with and without those tokens during flow integration. We show that ContrastFlow substantially improves the vision-language-action model $π_{0.5}$ and the world action model Cosmos3 on the out-of-distribution tests of LIBERO-PRO and the 120 tasks of RoboLab in simulation. In real-world evaluations across four fine-grained manipulation tasks, our method improves the performance of five models ($π_{0.5}$, MolmoAct2, Anchor-Align, Cosmos3-Edge, and Qwen-GR00T) spanning three architectures while incurring minimal inference overhead. We further show, through a detailed analysis, that ContrastFlow shifts action plans toward the target and reduces their variance by about half. Project Page: contrastflow.github.io",
+      "authors": "Dwip Dalal, Chahit Jain, Aditya Potnis, Paul Pamichev, Yanlin Chen, Svetlana Lazebnik, Unnat Jain",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27445",
+      "arxiv": "https://arxiv.org/abs/2612.27445",
+      "pdf": "https://arxiv.org/pdf/2612.27445.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Manipulation",
+        "World Model",
+        "WAM"
+      ],
+      "tags": [
+        "VLA",
+        "Manipulation",
+        "World Model",
+        "WAM"
+      ]
+    },
+    "2612.29375": {
+      "id": "2612.29375",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.",
+      "authors": "Elie Aljalbout, Moritz Reuss, Alperen Degirmenci, Jenai Xuning Yang, Yashraj Narang, Fabio Ramos",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29375",
+      "arxiv": "https://arxiv.org/abs/2612.29375",
+      "pdf": "https://arxiv.org/pdf/2612.29375.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "World Model",
+        "Dataset",
+        "WAM"
+      ],
+      "tags": [
+        "VLA",
+        "World Model",
+        "Dataset",
+        "WAM"
+      ]
+    },
+    "2612.29141": {
+      "id": "2612.29141",
+      "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+      "abstract": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation. Computing ahead during action execution can reduce this delay, yet the predicted video and actions may become inconsistent with the observations that actually arrive. We introduce Spec-WAM, a training-free speculative inference framework in which the pretrained WAM verifies video and action states drafted before they are needed. Across control decisions, the same pretrained WAM drafts the next video-action trajectory while the robot executes its current action chunk; when the real observation arrives, drafts that pass verification are reused, and rejected ones fall back to a recovery pass that runs in parallel. Within each decision, Spec-WAM extrapolates the model's clean-action estimates to draft upcoming denoising states and verifies them in a single batched query, so several denoising steps advance per sequential call. On RoboTwin 2.0 with unseen instructions, Spec-WAM preserves the task success of native inference across three WAMs; with Next Forcing, it reaches 93.2% success at a mean feedback-to-action latency of 147 ms, about half that of Faster-WAM, which retrains its model to generate less future video. On a real-world Franka-FR3 arm, Spec-WAM reduces OpenWAM's mean latency by $1.78\\times$.",
+      "authors": "Siyuan Yang, Ping He, Soheil Kolouri, Zhengzhong Tu",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29141",
+      "arxiv": "https://arxiv.org/abs/2612.29141",
+      "pdf": "https://arxiv.org/pdf/2612.29141.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "Imitation Learning",
+        "Hardware",
+        "WAM",
+        "World Model"
+      ],
+      "tags": [
+        "Imitation Learning",
+        "Hardware",
+        "WAM",
+        "World Model"
+      ]
+    },
+    "2612.29037": {
+      "id": "2612.29037",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "abstract": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) models, Fast-WAM and a $π$-style VLA based on $π_{0.5}$. We match training data and budgets within each setting and retain the video prediction objective in Fast-WAM. On Fast-WAM/RoboTwin, both one-step integration of conventional flow matching and MeanFlow trail the ten-step baseline by over 12 percentage points in mean success rate, whereas DirectAct falls short by less than 0.25 points. On $π$-style VLA/LIBERO, DirectAct trails the best method by just 0.5 percentage points. With Fast-WAM, DirectAct and ten-step flow matching achieve similar mean success rates across four real-world Franka tasks. On RoboTwin, DirectAct also reaches high closed-loop success rates earlier in training than the ten-step baseline. In controlled multi-route tests, DirectAct achieves comparable or higher closed-loop success than ten-step flow matching when each scene has one demonstrated route. Relative to ten-step flow matching, DirectAct speeds up the action expert by $7.74$ to $9.47\\times$ and the full policy by $1.19$ to $1.98\\times$ at a similar cost per training update. In both architectures, direct prediction combines strong control performance with efficient learning and inference without iterative denoising.",
+      "authors": "Yuanhao Guo, Junhao Tan, Hejun Zhang, Boxuan Dong, Bin Xiao, Junyi Hu, Zhenxiong Tan, Weihao Yu",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29037",
+      "arxiv": "https://arxiv.org/abs/2612.29037",
+      "pdf": "https://arxiv.org/pdf/2612.29037.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "World Model",
+        "Imitation Learning",
+        "Hardware",
+        "WAM"
+      ],
+      "tags": [
+        "VLA",
+        "World Model",
+        "Imitation Learning",
+        "Hardware",
+        "WAM"
+      ]
+    },
+    "2612.26213": {
+      "id": "2612.26213",
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "abstract": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only after they happen. World models let physical AI predict consequences of actions, in the real world (e.g., robotics and self-driving cars). In the cloud, we model system load, API calls and telemetry as a dynamical system. We present two DWMs: (1) cloud-1, a latent predictive model, designed to learn how an environment responds to users and agents, predicts events ahead of time to prevent incidents and maintain systems in a healthy state. (2) cloud-g, a diffusion model that generates realistic cloud scenarios and serves as a simulator. We evaluate them, in a first study, on scenario workloads run on real infrastructure, always on environments or sessions unseen in training. Both DWMs, with 1.3M and 8.0M parameters respectively, outperform 29 forecasting models run in more than 50 configurations, including state-of-the-art time-series foundation models (up to 2.5B parameters) given covariates and fine-tuned when possible. The specificity of infrastructure data makes this problem uncharted. DWMs are paving the way with next-gen intelligence to provide foresight to clouds.",
+      "authors": "Annah Augier, Arthur Chevalier, Benjamin Rey, Tony Tung",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://huggingface.co/papers/2612.26213",
+      "hfUrl": "https://huggingface.co/papers/2612.26213",
+      "arxiv": "https://arxiv.org/abs/2612.26213",
+      "pdf": "https://arxiv.org/pdf/2612.26213.pdf",
+      "upvotes": 6,
+      "tags": [
+        "World Model",
+        "Simulator",
+        "Foundation Models",
+        "Autonomous Driving"
+      ],
+      "topics": [
+        "World Model",
+        "Simulator",
+        "Foundation Models",
+        "Autonomous Driving"
+      ],
+      "source": "hf"
+    },
+    "2612.10013": {
+      "id": "2612.10013",
+      "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
+      "abstract": "Robotic reward models provide fine-grained feedback for policy learning by estimating task progress from visual observations. However, existing training datasets contain limited failure examples, often labeled only by their final outcomes rather than when execution goes wrong. Moreover, reward models can overlook subtle but task-critical object-state differences in complex scenes, confusing successful subtask completion with incomplete or failed execution. To address these limitations, we introduce RoboProgress, a vision-language robot reward model with coarse-to-fine visual grounding. It first localizes the relevant objects and zooms in to capture their fine-grained states while retaining scene context, then identifies the current subtask; together, these grounded cues drive frame-level progress estimation. To support training and evaluation, we introduce RoboProgBench, a benchmark with dense progress, subtask, and object annotations across simulated and real-world trajectories. Its training split contains 80k trajectories, combining real-world demonstrations with simulation data generated by a new automatic framework capturing diverse failures. Its evaluation split comprises 1k manually annotated out-of-distribution trajectories and introduces progress transition accuracy to assess whether predicted progress correctly captures changes in task advancement. RoboProgress achieves state-of-the-art performance on out-of-distribution progress estimation and failure detection benchmarks, while improving online reinforcement learning and data filtering for policy learning in simulation and on real robots. Project webpage available at https://www.di.ens.fr/willow/research/roboprogress/.",
+      "authors": "Paul Pacaud, Moritz Bohle, Juliette Marrie, Javier Alejandro Lopetegui Gonzalez, Cordelia Schmid, Shizhe Chen",
+      "date": "2026-12-08",
+      "published": "2026-12-08",
+      "url": "https://huggingface.co/papers/2612.10013",
+      "hfUrl": "https://huggingface.co/papers/2612.10013",
+      "arxiv": "https://arxiv.org/abs/2612.10013",
+      "pdf": "https://arxiv.org/pdf/2612.10013.pdf",
+      "upvotes": 3,
+      "tags": [
+        "Reinforcement Learning",
+        "Dataset"
+      ],
+      "topics": [
+        "Reinforcement Learning",
+        "Dataset"
+      ],
+      "source": "hf"
     }
   },
-  "generatedAt": "2026-12-17T06:02:59.343925+00:00"
+  "generatedAt": "2026-12-18T05:33:07.225401+00:00"
 }
