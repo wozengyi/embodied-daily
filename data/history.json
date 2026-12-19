@@ -242046,7 +242046,7 @@
       "url": "https://arxiv.org/abs/2612.00978",
       "arxiv": "https://arxiv.org/abs/2612.00978",
       "pdf": "https://arxiv.org/pdf/2612.00978.pdf",
-      "upvotes": 29,
+      "upvotes": 30,
       "categories": [
         "cs.AI",
         "cs.RO"
@@ -256358,7 +256358,7 @@
       "url": "https://arxiv.org/abs/2612.14377",
       "arxiv": "https://arxiv.org/abs/2612.14377",
       "pdf": "https://arxiv.org/pdf/2612.14377.pdf",
-      "upvotes": 39,
+      "upvotes": 40,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -258558,7 +258558,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.17541",
       "arxiv": "https://arxiv.org/abs/2612.17541",
       "pdf": "https://arxiv.org/pdf/2612.17541.pdf",
-      "upvotes": 45,
+      "upvotes": 46,
       "tags": [
         "Imitation Learning",
         "Bimanual",
@@ -260804,12 +260804,12 @@
       "url": "https://arxiv.org/abs/2612.17766",
       "arxiv": "https://arxiv.org/abs/2612.17766",
       "pdf": "https://arxiv.org/pdf/2612.17766.pdf",
-      "upvotes": 0,
+      "upvotes": 5,
       "categories": [
         "cs.RO",
         "cs.CV"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "VLA",
         "Navigation",
@@ -260826,7 +260826,8 @@
         "World Model",
         "Dexterous",
         "Imitation Learning"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.17766"
     },
     "2612.17761": {
       "id": "2612.17761",
@@ -263676,7 +263677,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.19038",
       "arxiv": "https://arxiv.org/abs/2612.19038",
       "pdf": "https://arxiv.org/pdf/2612.19038.pdf",
-      "upvotes": 72,
+      "upvotes": 73,
       "tags": [
         "VLA",
         "Imitation Learning",
@@ -263784,7 +263785,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.24999",
       "arxiv": "https://arxiv.org/abs/2612.24999",
       "pdf": "https://arxiv.org/pdf/2612.24999.pdf",
-      "upvotes": 16,
+      "upvotes": 17,
       "tags": [
         "VLA",
         "Humanoid",
@@ -263815,7 +263816,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.24835",
       "arxiv": "https://arxiv.org/abs/2612.24835",
       "pdf": "https://arxiv.org/pdf/2612.24835.pdf",
-      "upvotes": 13,
+      "upvotes": 14,
       "tags": [
         "Navigation",
         "World Model",
@@ -264254,12 +264255,12 @@
       "url": "https://arxiv.org/abs/2612.26425",
       "arxiv": "https://arxiv.org/abs/2612.26425",
       "pdf": "https://arxiv.org/pdf/2612.26425.pdf",
-      "upvotes": 0,
+      "upvotes": 5,
       "categories": [
         "cs.RO",
         "cs.CV"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "World Model",
         "Imitation Learning",
@@ -264271,7 +264272,8 @@
         "Imitation Learning",
         "Dataset",
         "Hardware"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.26425"
     },
     "2612.26362": {
       "id": "2612.26362",
@@ -264512,7 +264514,7 @@
       "url": "https://arxiv.org/abs/2612.25719",
       "arxiv": "https://arxiv.org/abs/2612.25719",
       "pdf": "https://arxiv.org/pdf/2612.25719.pdf",
-      "upvotes": 11,
+      "upvotes": 13,
       "categories": [
         "cs.RO"
       ],
@@ -264985,7 +264987,7 @@
       "url": "https://arxiv.org/abs/2612.24235",
       "arxiv": "https://arxiv.org/abs/2612.24235",
       "pdf": "https://arxiv.org/pdf/2612.24235.pdf",
-      "upvotes": 11,
+      "upvotes": 13,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -266228,7 +266230,7 @@
       "url": "https://huggingface.co/papers/2612.26079",
       "arxiv": "https://arxiv.org/abs/2612.26079",
       "pdf": "https://arxiv.org/pdf/2612.26079.pdf",
-      "upvotes": 17,
+      "upvotes": 18,
       "categories": [
         "cs.AI",
         "cs.CL"
@@ -266487,7 +266489,7 @@
       "url": "https://huggingface.co/papers/2612.24998",
       "arxiv": "https://arxiv.org/abs/2612.24998",
       "pdf": "https://arxiv.org/pdf/2612.24998.pdf",
-      "upvotes": 9,
+      "upvotes": 11,
       "categories": [
         "cs.RO"
       ],
@@ -267206,7 +267208,7 @@
       "url": "https://huggingface.co/papers/2612.23913",
       "arxiv": "https://arxiv.org/abs/2612.23913",
       "pdf": "https://arxiv.org/pdf/2612.23913.pdf",
-      "upvotes": 36,
+      "upvotes": 37,
       "categories": [
         "cs.RO"
       ],
@@ -267280,7 +267282,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.23105",
       "arxiv": "https://arxiv.org/abs/2612.23105",
       "pdf": "https://arxiv.org/pdf/2612.23105.pdf",
-      "upvotes": 19,
+      "upvotes": 20,
       "tags": [
         "VLA",
         "Dataset"
@@ -267551,7 +267553,7 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "arxiv": "https://arxiv.org/abs/2612.29072",
       "pdf": "https://arxiv.org/pdf/2612.29072.pdf",
-      "upvotes": 20,
+      "upvotes": 40,
       "categories": [
         "cs.RO"
       ],
@@ -267737,8 +267739,7 @@
         "Imitation Learning",
         "LLM Agent",
         "Teleoperation",
-        "Dataset",
-        "Open-Source"
+        "Dataset"
       ],
       "tags": [
         "VLA",
@@ -267866,9 +267867,7 @@
         "Dexterous",
         "Imitation Learning",
         "Bimanual",
-        "3D / Perception",
-        "Tactile",
-        "WAM"
+        "3D / Perception"
       ],
       "tags": [
         "VLA",
@@ -268186,7 +268185,7 @@
       "url": "https://huggingface.co/papers/2612.27404",
       "arxiv": "https://arxiv.org/abs/2612.27404",
       "pdf": "https://arxiv.org/pdf/2612.27404.pdf",
-      "upvotes": 28,
+      "upvotes": 48,
       "categories": [
         "cs.RO"
       ],
@@ -268403,18 +268402,19 @@
       "url": "https://arxiv.org/abs/2612.29393",
       "arxiv": "https://arxiv.org/abs/2612.29393",
       "pdf": "https://arxiv.org/pdf/2612.29393.pdf",
-      "upvotes": 0,
+      "upvotes": 7,
       "categories": [
         "cs.AI",
         "cs.CV"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Dataset"
       ],
       "tags": [
         "Dataset"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.29393"
     },
     "2612.29342": {
       "id": "2612.29342",
@@ -268509,12 +268509,12 @@
       "url": "https://arxiv.org/abs/2612.28983",
       "arxiv": "https://arxiv.org/abs/2612.28983",
       "pdf": "https://arxiv.org/pdf/2612.28983.pdf",
-      "upvotes": 0,
+      "upvotes": 13,
       "categories": [
         "cs.RO",
         "cs.CV"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Manipulation",
         "Navigation",
@@ -268530,7 +268530,8 @@
         "World Model",
         "Mobile Manipulation",
         "Simulator"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.28983"
     },
     "2612.28978": {
       "id": "2612.28978",
@@ -268845,12 +268846,12 @@
       "url": "https://arxiv.org/abs/2612.29037",
       "arxiv": "https://arxiv.org/abs/2612.29037",
       "pdf": "https://arxiv.org/pdf/2612.29037.pdf",
-      "upvotes": 0,
+      "upvotes": 18,
       "categories": [
         "cs.RO",
         "cs.LG"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "VLA",
         "World Model",
@@ -268864,7 +268865,8 @@
         "Imitation Learning",
         "Hardware",
         "WAM"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.29037"
     },
     "2612.26213": {
       "id": "2612.26213",
@@ -268877,7 +268879,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.26213",
       "arxiv": "https://arxiv.org/abs/2612.26213",
       "pdf": "https://arxiv.org/pdf/2612.26213.pdf",
-      "upvotes": 6,
+      "upvotes": 7,
       "tags": [
         "World Model",
         "Simulator",
@@ -268913,7 +268915,77 @@
         "Dataset"
       ],
       "source": "hf"
+    },
+    "2612.28817": {
+      "id": "2612.28817",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "abstract": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+      "authors": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma, Zhongjie Lao, Hongzhan Lin, Enqiao Lu, Guangyang Wu, Zeyu Liang, Meng Luo, Jinchang Zhang, Yanlin Li, Jixian Liu, Run Liu, Bolong Feng, Yi Zhang, Chongbin Yu, Wangbo Zhao, Lei Wang, Jun Cheng, Pengfei Zhou",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "hfUrl": "https://huggingface.co/papers/2612.28817",
+      "arxiv": "https://arxiv.org/abs/2612.28817",
+      "pdf": "https://arxiv.org/pdf/2612.28817.pdf",
+      "upvotes": 73,
+      "tags": [
+        "Manipulation",
+        "Navigation",
+        "Dataset"
+      ],
+      "topics": [
+        "Manipulation",
+        "Navigation",
+        "Dataset"
+      ],
+      "source": "hf"
+    },
+    "2612.28590": {
+      "id": "2612.28590",
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "abstract": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses. We train a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token on 7,227 hours of videos. To enable efficient streaming generation, we combine block-causal training with consistency distillation, and further optimize the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. We evaluate video prediction across human and robot interactions and measure action controllability on an egocentric human video benchmark. Across 99 held-out cases spanning human and robot interactions, our distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR. On our benchmark for egocentric human video generation, RoboForcing outperforms Cosmos3 Nano and Super, reducing the median hand keypoint error by 67.4% and 69.4%, respectively.",
+      "authors": "Runjia Qian, Yunhan Zhou, Fan Wu, Jiaxing Li, Fan Xie, Zile Wang, Guanjie Chen, Kai Zou, Yaokun Li, Zidong Wang, Jihai Zhang, Yunyi Li, Xingyu Lai, Bolun Wang, Zexiang Liu, Yuzhong Wu, Fei Kang, Mengyin An, Hua Xue, Boyi Jiang, Yaohui Wang, Yang Liu, Yangguang Li",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.28590",
+      "hfUrl": "https://huggingface.co/papers/2612.28590",
+      "arxiv": "https://arxiv.org/abs/2612.28590",
+      "pdf": "https://arxiv.org/pdf/2612.28590.pdf",
+      "upvotes": 21,
+      "tags": [
+        "World Model",
+        "Dataset",
+        "Embodied Vision"
+      ],
+      "topics": [
+        "World Model",
+        "Dataset",
+        "Embodied Vision"
+      ],
+      "source": "hf"
+    },
+    "2612.21677": {
+      "id": "2612.21677",
+      "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+      "abstract": "Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data. However, generalization remains a key challenge for VLAs, particularly under out-of-domain distribution shifts. Existing methods mainly exploit the inherited visual-language understanding ability of VLMs for object- or semantic-level generalization, but often struggle with action-related generalization, such as variations in robot initial states and camera views. We attribute this limitation to the representation gap between VLM pretraining and VLA requirements: VLMs learn object- and semantic-centric representations, while VLA tasks require action-aware representations that capture discriminative action-related information. To bridge this gap, we propose ActAlign, a method for learning action-aware representations without additional annotations. First, ActAlign leverages action embeddings as dense supervision to explicitly align VLM representations with action-aware structures through a decoder-based reconstruction objective. Second, it shares the action decoder between the alignment module and the diffusion action head, combining representation alignment and action generation within a unified action-aware latent space for better generation. Extensive experiments on simulation and real-robot benchmarks show that ActAlign improves VLA performance and generalization.",
+      "authors": "Yiyuan Yang, Guodong Long, Xiangpeng Yang, Dikai Liu, Qinghua Lu, Jing Jiang",
+      "date": "2026-12-18",
+      "published": "2026-12-18",
+      "url": "https://huggingface.co/papers/2612.21677",
+      "hfUrl": "https://huggingface.co/papers/2612.21677",
+      "arxiv": "https://arxiv.org/abs/2612.21677",
+      "pdf": "https://arxiv.org/pdf/2612.21677.pdf",
+      "upvotes": 17,
+      "tags": [
+        "VLA",
+        "Dataset"
+      ],
+      "topics": [
+        "VLA",
+        "Dataset"
+      ],
+      "source": "hf"
     }
   },
-  "generatedAt": "2026-12-18T05:33:07.225401+00:00"
+  "generatedAt": "2026-12-19T05:24:27.156126+00:00"
 }
