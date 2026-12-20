@@ -1,22 +1,24 @@
 {
-  "generatedAt": "2026-12-19T05:24:27.156126+00:00",
+  "generatedAt": "2026-12-20T05:14:23.923257+00:00",
   "recentDays": 7,
   "archiveDays": 1825,
-  "recentCutoff": "2026-12-12",
-  "archiveCutoff": "2021-12-20",
-  "addedToday": 3,
+  "recentCutoff": "2026-12-13",
+  "archiveCutoff": "2021-12-21",
+  "addedToday": 0,
   "historyTotal": 10757,
-  "count": 335,
-  "archiveCount": 10010,
+  "count": 310,
+  "archiveCount": 10030,
   "sources": {
-    "hf": 43,
-    "arxiv": 292
+    "hf": 41,
+    "arxiv": 269
   },
   "archiveSources": {
-    "hf": 554,
-    "arxiv": 9456
+    "hf": 556,
+    "arxiv": 9474
   },
-  "warnings": [],
+  "warnings": [
+    "zero_new_today"
+  ],
   "papers": [
     {
       "id": "2612.28817",
@@ -29,7 +31,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.28817",
       "arxiv": "https://arxiv.org/abs/2612.28817",
       "pdf": "https://arxiv.org/pdf/2612.28817.pdf",
-      "upvotes": 73,
+      "upvotes": 83,
       "tags": [
         "Manipulation",
         "Navigation",
@@ -52,7 +54,7 @@
       "url": "https://huggingface.co/papers/2612.27404",
       "arxiv": "https://arxiv.org/abs/2612.27404",
       "pdf": "https://arxiv.org/pdf/2612.27404.pdf",
-      "upvotes": 48,
+      "upvotes": 50,
       "categories": [
         "cs.RO"
       ],
@@ -79,7 +81,7 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "arxiv": "https://arxiv.org/abs/2612.29072",
       "pdf": "https://arxiv.org/pdf/2612.29072.pdf",
-      "upvotes": 40,
+      "upvotes": 47,
       "categories": [
         "cs.RO"
       ],
@@ -105,7 +107,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.28590",
       "arxiv": "https://arxiv.org/abs/2612.28590",
       "pdf": "https://arxiv.org/pdf/2612.28590.pdf",
-      "upvotes": 21,
+      "upvotes": 22,
       "tags": [
         "World Model",
         "Dataset",
@@ -192,6 +194,28 @@
       "hfUrl": "https://huggingface.co/papers/2612.23913"
     },
     {
+      "id": "2612.26190",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "abstract": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies for quality control rather than feedback from the target VideoLLM. To address these limitations, we propose VideoFoundry, a self-evolving agentic data engine that jointly automates video collection and annotation to construct domain-relevant training data for a target benchmark with minimal human intervention. VideoFoundry comprises a video collector that retrieves videos from YouTube using benchmark descriptions and a video annotator that generates annotations for the collected videos. The collector iteratively refines search queries based on verifier feedback, while the annotator refines annotation policies based on verifier assessments of the target VideoLLM's performance. Experiments with two backbone VideoLLMs on six benchmarks covering diverse domains, including robotics, medical applications, and video anomaly detection, demonstrate that VideoFoundry substantially improves target VideoLLM performance over agentic pipelines that rely on fixed annotation policies or pre-collected videos. Moreover, VideoFoundry outperforms human annotation by 10.9% while being 10.3x cheaper and 6.9x faster. Our code is available at https://mlv.kaist.ac.kr/VideoFoundry/.",
+      "authors": "Seohyun Lee, Dohwan Ko, Jihwan Park, Jinyoung Park, Sihyeon Kim, Joonmyung Choi, Jaewon Chu, Heera Kim, Noo-ri Kim, Minho Kim, Hyunwoo J. Kim",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://huggingface.co/papers/2612.26190",
+      "hfUrl": "https://huggingface.co/papers/2612.26190",
+      "arxiv": "https://arxiv.org/abs/2612.26190",
+      "pdf": "https://arxiv.org/pdf/2612.26190.pdf",
+      "upvotes": 21,
+      "tags": [
+        "LLM Agent",
+        "Dataset"
+      ],
+      "topics": [
+        "LLM Agent",
+        "Dataset"
+      ],
+      "source": "hf"
+    },
+    {
       "id": "2612.23105",
       "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
       "abstract": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters. To uncover the properties of context conditioning in VLAs, we decompose context into four levels (perception, knowledge, memory, and prediction) and vary one factor at a time across six VLA families and three benchmarks through controlled experiments. Across the tested settings, we find that (1) visible details fail and only unobserved information helps when trained in, (2) VLAs encode useless text anyway, with layer-wise probing showing even zero-gain text carried into action prediction, (3) redundant context is not free, as longer rewrites and alternative formats add no consistent gain, yet success can still drop by up to 91 points when it is removed, and (4) in our main comparison on seven RoboMME tasks, training VLAs on full outputs from 9B and 27B planners improves success by 15 to 35 points over instruction only. When only the current subgoal is passed, VLAs trained on ground-truth subgoals also benefit from both planners. These findings suggest passing concise, action-relevant information the policy cannot see or infer and matching training to the context provided at deployment.",
@@ -214,28 +238,6 @@
       "source": "hf"
     },
     {
-      "id": "2612.26190",
-      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-      "abstract": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies for quality control rather than feedback from the target VideoLLM. To address these limitations, we propose VideoFoundry, a self-evolving agentic data engine that jointly automates video collection and annotation to construct domain-relevant training data for a target benchmark with minimal human intervention. VideoFoundry comprises a video collector that retrieves videos from YouTube using benchmark descriptions and a video annotator that generates annotations for the collected videos. The collector iteratively refines search queries based on verifier feedback, while the annotator refines annotation policies based on verifier assessments of the target VideoLLM's performance. Experiments with two backbone VideoLLMs on six benchmarks covering diverse domains, including robotics, medical applications, and video anomaly detection, demonstrate that VideoFoundry substantially improves target VideoLLM performance over agentic pipelines that rely on fixed annotation policies or pre-collected videos. Moreover, VideoFoundry outperforms human annotation by 10.9% while being 10.3x cheaper and 6.9x faster. Our code is available at https://mlv.kaist.ac.kr/VideoFoundry/.",
-      "authors": "Seohyun Lee, Dohwan Ko, Jihwan Park, Jinyoung Park, Sihyeon Kim, Joonmyung Choi, Jaewon Chu, Heera Kim, Noo-ri Kim, Minho Kim, Hyunwoo J. Kim",
-      "date": "2026-12-17",
-      "published": "2026-12-17",
-      "url": "https://huggingface.co/papers/2612.26190",
-      "hfUrl": "https://huggingface.co/papers/2612.26190",
-      "arxiv": "https://arxiv.org/abs/2612.26190",
-      "pdf": "https://arxiv.org/pdf/2612.26190.pdf",
-      "upvotes": 19,
-      "tags": [
-        "LLM Agent",
-        "Dataset"
-      ],
-      "topics": [
-        "LLM Agent",
-        "Dataset"
-      ],
-      "source": "hf"
-    },
-    {
       "id": "2612.29037",
       "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
       "abstract": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) models, Fast-WAM and a $π$-style VLA based on $π_{0.5}$. We match training data and budgets within each setting and retain the video prediction objective in Fast-WAM. On Fast-WAM/RoboTwin, both one-step integration of conventional flow matching and MeanFlow trail the ten-step baseline by over 12 percentage points in mean success rate, whereas DirectAct falls short by less than 0.25 points. On $π$-style VLA/LIBERO, DirectAct trails the best method by just 0.5 percentage points. With Fast-WAM, DirectAct and ten-step flow matching achieve similar mean success rates across four real-world Franka tasks. On RoboTwin, DirectAct also reaches high closed-loop success rates earlier in training than the ten-step baseline. In controlled multi-route tests, DirectAct achieves comparable or higher closed-loop success than ten-step flow matching when each scene has one demonstrated route. Relative to ten-step flow matching, DirectAct speeds up the action expert by $7.74$ to $9.47\\times$ and the full policy by $1.19$ to $1.98\\times$ at a similar cost per training update. In both architectures, direct prediction combines strong control performance with efficient learning and inference without iterative denoising.",
@@ -245,7 +247,7 @@
       "url": "https://arxiv.org/abs/2612.29037",
       "arxiv": "https://arxiv.org/abs/2612.29037",
       "pdf": "https://arxiv.org/pdf/2612.29037.pdf",
-      "upvotes": 18,
+      "upvotes": 19,
       "categories": [
         "cs.RO",
         "cs.LG"
@@ -303,7 +305,7 @@
       "url": "https://arxiv.org/abs/2612.28983",
       "arxiv": "https://arxiv.org/abs/2612.28983",
       "pdf": "https://arxiv.org/pdf/2612.28983.pdf",
-      "upvotes": 13,
+      "upvotes": 14,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -357,6 +359,30 @@
       "hfUrl": "https://huggingface.co/papers/2612.24998"
     },
     {
+      "id": "2612.29393",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+      "authors": "Boyang Deng, Carl Vondrick, Raja Giryes, Santhosh Kumar Ramakrishnan, Kevin Chen, Gordon Wetzstein, Philipp Krähenbühl, Vladlen Koltun",
+      "date": "2026-12-17",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29393",
+      "arxiv": "https://arxiv.org/abs/2612.29393",
+      "pdf": "https://arxiv.org/pdf/2612.29393.pdf",
+      "upvotes": 8,
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "source": "hf",
+      "topics": [
+        "Dataset"
+      ],
+      "tags": [
+        "Dataset"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.29393"
+    },
+    {
       "id": "2612.26213",
       "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
       "abstract": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only after they happen. World models let physical AI predict consequences of actions, in the real world (e.g., robotics and self-driving cars). In the cloud, we model system load, API calls and telemetry as a dynamical system. We present two DWMs: (1) cloud-1, a latent predictive model, designed to learn how an environment responds to users and agents, predicts events ahead of time to prevent incidents and maintain systems in a healthy state. (2) cloud-g, a diffusion model that generates realistic cloud scenarios and serves as a simulator. We evaluate them, in a first study, on scenario workloads run on real infrastructure, always on environments or sessions unseen in training. Both DWMs, with 1.3M and 8.0M parameters respectively, outperform 29 forecasting models run in more than 50 configurations, including state-of-the-art time-series foundation models (up to 2.5B parameters) given covariates and fine-tuned when possible. The specificity of infrastructure data makes this problem uncharted. DWMs are paving the way with next-gen intelligence to provide foresight to clouds.",
@@ -381,30 +407,6 @@
         "Autonomous Driving"
       ],
       "source": "hf"
-    },
-    {
-      "id": "2612.29393",
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
-      "authors": "Boyang Deng, Carl Vondrick, Raja Giryes, Santhosh Kumar Ramakrishnan, Kevin Chen, Gordon Wetzstein, Philipp Krähenbühl, Vladlen Koltun",
-      "date": "2026-12-17",
-      "published": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.29393",
-      "arxiv": "https://arxiv.org/abs/2612.29393",
-      "pdf": "https://arxiv.org/pdf/2612.29393.pdf",
-      "upvotes": 7,
-      "categories": [
-        "cs.AI",
-        "cs.CV"
-      ],
-      "source": "hf",
-      "topics": [
-        "Dataset"
-      ],
-      "tags": [
-        "Dataset"
-      ],
-      "hfUrl": "https://huggingface.co/papers/2612.29393"
     },
     {
       "id": "2612.28726",
@@ -1763,6 +1765,29 @@
       "source": "hf"
     },
     {
+      "id": "2612.25719",
+      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+      "abstract": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequential Cross-modal Observation for Ultrasound Targeting (SCOUT), which uses a fixed localizer to estimate an L4 reference point from tracked ultrasound images. Offline, we replay alternative next views from dense scans and label each by the signed reduction in error from the same starting estimate. A geometric scorer learns to rank motions before acquisition from pose history, candidate pose and slice overlap. In internal cross-fitting over 12 simulated lumbar anatomies, replacing contrast supervision with gain supervision reduced mean error at a six-observation budget from 43.39 to 40.20 mm, while atlas guidance achieved 37.38 mm. In online simulation at 12 shared starting poses across three of these anatomies, mean errors were 37.07 mm for SCOUT, 46.30 mm for random scanning and 41.77 mm for atlas guidance. These results support gain supervision for coarse localization and show that its advantage over a spatial prior depends on the evaluation protocol.",
+      "authors": "Guohao Huo, Zeyu Zhang, Jia Li, Hao Tang",
+      "date": "2026-12-16",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.25719",
+      "arxiv": "https://arxiv.org/abs/2612.25719",
+      "pdf": "https://arxiv.org/pdf/2612.25719.pdf",
+      "upvotes": 16,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "hf",
+      "topics": [
+        "Humanoid"
+      ],
+      "tags": [
+        "Humanoid"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.25719"
+    },
+    {
       "id": "2612.24835",
       "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
       "abstract": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.",
@@ -1787,29 +1812,6 @@
         "Bimanual"
       ],
       "source": "hf"
-    },
-    {
-      "id": "2612.25719",
-      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-      "abstract": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequential Cross-modal Observation for Ultrasound Targeting (SCOUT), which uses a fixed localizer to estimate an L4 reference point from tracked ultrasound images. Offline, we replay alternative next views from dense scans and label each by the signed reduction in error from the same starting estimate. A geometric scorer learns to rank motions before acquisition from pose history, candidate pose and slice overlap. In internal cross-fitting over 12 simulated lumbar anatomies, replacing contrast supervision with gain supervision reduced mean error at a six-observation budget from 43.39 to 40.20 mm, while atlas guidance achieved 37.38 mm. In online simulation at 12 shared starting poses across three of these anatomies, mean errors were 37.07 mm for SCOUT, 46.30 mm for random scanning and 41.77 mm for atlas guidance. These results support gain supervision for coarse localization and show that its advantage over a spatial prior depends on the evaluation protocol.",
-      "authors": "Guohao Huo, Zeyu Zhang, Jia Li, Hao Tang",
-      "date": "2026-12-16",
-      "published": "2026-12-16",
-      "url": "https://arxiv.org/abs/2612.25719",
-      "arxiv": "https://arxiv.org/abs/2612.25719",
-      "pdf": "https://arxiv.org/pdf/2612.25719.pdf",
-      "upvotes": 13,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "hf",
-      "topics": [
-        "Humanoid"
-      ],
-      "tags": [
-        "Humanoid"
-      ],
-      "hfUrl": "https://huggingface.co/papers/2612.25719"
     },
     {
       "id": "2612.24271",
@@ -8136,7 +8138,9 @@
       "tags": [
         "Robotics"
       ]
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "2612.19947",
       "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
@@ -8147,7 +8151,7 @@
       "url": "https://arxiv.org/abs/2612.19947",
       "arxiv": "https://arxiv.org/abs/2612.19947",
       "pdf": "https://arxiv.org/pdf/2612.19947.pdf",
-      "upvotes": 3,
+      "upvotes": 4,
       "categories": [
         "cs.AI"
       ],
@@ -8777,9 +8781,7 @@
       "tags": [
         "Navigation"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "2612.17181",
       "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
@@ -10413,7 +10415,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.14234",
       "arxiv": "https://arxiv.org/abs/2612.14234",
       "pdf": "https://arxiv.org/pdf/2612.14234.pdf",
-      "upvotes": 11,
+      "upvotes": 12,
       "tags": [
         "VLA"
       ],
@@ -10497,7 +10499,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.14271",
       "arxiv": "https://arxiv.org/abs/2612.14271",
       "pdf": "https://arxiv.org/pdf/2612.14271.pdf",
-      "upvotes": 3,
+      "upvotes": 4,
       "tags": [
         "LLM Agent",
         "Dataset"
@@ -259607,114 +259609,6 @@
       ],
       "tags": [
         "Manipulation"
-      ]
-    },
-    {
-      "id": "2112.10513",
-      "title": "Learning Robust Policy against Disturbance in Transition Dynamics via State-Conservative Policy Optimization",
-      "abstract": "Deep reinforcement learning algorithms can perform poorly in real-world tasks due to the discrepancy between source and target environments. This discrepancy is commonly viewed as the disturbance in transition dynamics. Many existing algorithms learn robust policies by modeling the disturbance and applying it to source environments during training, which usually requires prior knowledge about the disturbance and control of simulators. However, these algorithms can fail in scenarios where the disturbance from target environments is unknown or is intractable to model in simulators. To tackle this problem, we propose a novel model-free actor-critic algorithm -- namely, state-conservative policy optimization (SCPO) -- to learn robust policies without modeling the disturbance in advance. Specifically, SCPO reduces the disturbance in transition dynamics to that in state space and then approximates it by a simple gradient-based regularizer. The appealing features of SCPO include that it is simple to implement and does not require additional knowledge about the disturbance or specially designed simulators. Experiments in several robot control tasks demonstrate that SCPO learns robust policies against the disturbance in transition dynamics.",
-      "authors": "Yufei Kuang, Miao Lu, Jie Wang, Qi Zhou, Bin Li, Houqiang Li",
-      "date": "2021-12-20",
-      "published": "2021-12-20",
-      "arxiv": "https://arxiv.org/abs/2112.10513",
-      "pdf": "https://arxiv.org/pdf/2112.10513.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.LG",
-        "stat.ML"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Reinforcement Learning",
-        "Simulator"
-      ],
-      "tags": [
-        "Reinforcement Learning",
-        "Simulator"
-      ]
-    },
-    {
-      "id": "2112.10578",
-      "title": "From Robot Self-Localization to Global-Localization: An RSSI Based Approach",
-      "abstract": "Localization is a crucial task for autonomous mobile robots in order to successfully move to goal locations in their environment. Usually, this is done in a robot-centric manner, where the robot maintains a map with its body in the center. In swarm robotics applications, where a group of robots needs to coordinate in order to achieve their common goals, robot-centric localization will not suffice as each member of the swarm has its own frame of reference. One way to deal with this problem is to create, maintain and share a common map (global coordinate system), among the members of the swarm. This paper presents an approach to global localization for a group of robots in unknown, GPS and landmark free environments that extends the localization scheme of the LadyBug algorithm. The main idea relies on members of the swarm staying still and acting as beacons, emitting electromagnetic signals. These stationary robots form a global frame of reference and the rest of the group localize themselves in it using the Received Signal Strength Indicator (RSSI). The proposed method is evaluated, and the results obtained from the experiments are promising.",
-      "authors": "Athanasios Lentzas, Dimitris Vrakas",
-      "date": "2021-12-20",
-      "published": "2021-12-20",
-      "arxiv": "https://arxiv.org/abs/2112.10578",
-      "pdf": "https://arxiv.org/pdf/2112.10578.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Robotics"
-      ],
-      "tags": [
-        "Robotics"
-      ]
-    },
-    {
-      "id": "2112.10444",
-      "title": "Prioritized Hierarchical Compliance Control for Dual-Arm Robot Stable Clamping",
-      "abstract": "When a dual-arm robot clamps a rigid object in an environment for human beings, the environment or the collaborating human will impose incidental disturbance on the operated object or the robot arm, leading to clamping failure, damaging the robot even hurting the human. This research proposes a prioritized hierarchical compliance control to simultaneously deal with the two types of disturbances in the dual-arm robot clamping. First, we use hierarchical quadratic programming (HQP) to solve the robot inverse kinematics under the joint constraints and prioritize the compliance for the disturbance on the object over that on the robot arm. Second, we estimate the disturbance forces throughout the momentum observer with the F/T sensors and adopt admittance control to realize the compliances. Finally, we perform the verify experiments on a 14-DOF position-controlled dual-arm robot WalkerX, clamping a rigid object stably while realizing the compliance against the disturbances.",
-      "authors": "Xiaoyu Ren, Liqun Huang, Mingguo Zhao",
-      "date": "2021-12-20",
-      "published": "2021-12-20",
-      "arxiv": "https://arxiv.org/abs/2112.10444",
-      "pdf": "https://arxiv.org/pdf/2112.10444.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Bimanual"
-      ],
-      "tags": [
-        "Bimanual"
-      ]
-    },
-    {
-      "id": "2112.10440",
-      "title": "Robust interaction control of a dielectric elastomer actuator with variable stiffness",
-      "abstract": "This paper presents an interaction control algorithm for a dielectric elastomer membrane actuator. The proposed method permits efficient exploitation of the controllable stiffness of the material, allowing to use the membrane as a \"programmable spring\" in applications such as robotic manipulation or haptic devices. To achieve this goal, we propose a design algorithm based on robust control theory and linear matrix inequalities. The resulting controller permits to arbitrarily shape the stiffness of the elastomer, while providing robust stability and performance with respect to model nonlinearities. A self-sensing displacement estimation algorithm allows implementation of the method without the need of a deformation sensor, thus reducing cost and size of the system. The approach is validated on an experimental prototype consisting of an elastomer membrane preloaded with a bistable biasing spring.",
-      "authors": "Gianluca Rizzello, Francesco Ferrante, David Naso, Stefan Seelecke",
-      "date": "2021-12-20",
-      "published": "2021-12-20",
-      "arxiv": "https://arxiv.org/abs/2112.10440",
-      "pdf": "https://arxiv.org/pdf/2112.10440.pdf",
-      "upvotes": 0,
-      "categories": [
-        "eess.SY"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Manipulation"
-      ],
-      "tags": [
-        "Manipulation"
-      ]
-    },
-    {
-      "id": "2112.10303",
-      "title": "Towards Computational Awareness in Autonomous Robots: An Empirical Study of Computational Kernels",
-      "abstract": "The potential impact of autonomous robots on everyday life is evident in emerging applications such as precision agriculture, search and rescue, and infrastructure inspection. However, such applications necessitate operation in unknown and unstructured environments with a broad and sophisticated set of objectives, all under strict computation and power limitations. We therefore argue that the computational kernels enabling robotic autonomy must be scheduled and optimized to guarantee timely and correct behavior, while allowing for reconfiguration of scheduling parameters at run time. In this paper, we consider a necessary first step towards this goal of computational awareness in autonomous robots: an empirical study of a base set of computational kernels from the resource management perspective. Specifically, we conduct a data-driven study of the timing, power, and memory performance of kernels for localization and mapping, path planning, task allocation, depth estimation, and optical flow, across three embedded computing platforms. We profile and analyze these kernels to provide insight into scheduling and dynamic resource management for computation-aware autonomous robots. Notably, our results show that there is a correlation of kernel performance with a robot's operational environment, justifying the notion of computation-aware robots and why our work is a crucial step towards this goal.",
-      "authors": "Ashrarul H. Sifat, Burhanuddin Bharmal, Haibo Zeng, Jia-Bin Huang, Changhee Jung, Ryan K. Williams",
-      "date": "2021-12-20",
-      "published": "2021-12-20",
-      "arxiv": "https://arxiv.org/abs/2112.10303",
-      "pdf": "https://arxiv.org/pdf/2112.10303.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Navigation"
-      ],
-      "tags": [
-        "Navigation"
       ]
     }
   ]
