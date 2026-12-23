@@ -256932,7 +256932,7 @@
       "url": "https://arxiv.org/abs/2612.17072",
       "arxiv": "https://arxiv.org/abs/2612.17072",
       "pdf": "https://arxiv.org/pdf/2612.17072.pdf",
-      "upvotes": 79,
+      "upvotes": 80,
       "categories": [
         "cs.RO"
       ],
@@ -261019,7 +261019,7 @@
       "url": "https://huggingface.co/papers/2612.22772",
       "arxiv": "https://arxiv.org/abs/2612.22772",
       "pdf": "https://arxiv.org/pdf/2612.22772.pdf",
-      "upvotes": 2,
+      "upvotes": 4,
       "categories": [
         "cs.CV",
         "cs.GR",
@@ -262868,7 +262868,7 @@
       "url": "https://arxiv.org/abs/2612.19876",
       "arxiv": "https://arxiv.org/abs/2612.19876",
       "pdf": "https://arxiv.org/pdf/2612.19876.pdf",
-      "upvotes": 1,
+      "upvotes": 2,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -268429,12 +268429,12 @@
       "url": "https://arxiv.org/abs/2612.29342",
       "arxiv": "https://arxiv.org/abs/2612.29342",
       "pdf": "https://arxiv.org/pdf/2612.29342.pdf",
-      "upvotes": 0,
+      "upvotes": 34,
       "categories": [
         "cs.RO",
         "cs.AI"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "VLA",
         "Manipulation",
@@ -268448,7 +268448,8 @@
         "Imitation Learning",
         "WAM",
         "World Model"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.29342"
     },
     "2612.29333": {
       "id": "2612.29333",
@@ -269322,11 +269323,11 @@
       "url": "https://arxiv.org/abs/2612.30173",
       "arxiv": "https://arxiv.org/abs/2612.30173",
       "pdf": "https://arxiv.org/pdf/2612.30173.pdf",
-      "upvotes": 0,
+      "upvotes": 1,
       "categories": [
         "cs.RO"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Dataset",
         "Foundation Models",
@@ -269336,7 +269337,8 @@
         "Dataset",
         "Foundation Models",
         "3D / Perception"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.30173"
     },
     "2612.30154": {
       "id": "2612.30154",
@@ -270629,7 +270631,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.30215",
       "arxiv": "https://arxiv.org/abs/2612.30215",
       "pdf": "https://arxiv.org/pdf/2612.30215.pdf",
-      "upvotes": 2,
+      "upvotes": 6,
       "tags": [
         "VLA",
         "Navigation",
@@ -270756,12 +270758,12 @@
       "url": "https://arxiv.org/abs/2612.34071",
       "arxiv": "https://arxiv.org/abs/2612.34071",
       "pdf": "https://arxiv.org/pdf/2612.34071.pdf",
-      "upvotes": 0,
+      "upvotes": 39,
       "categories": [
         "cs.RO",
         "cs.CV"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Sim2Real",
         "Imitation Learning"
@@ -270769,7 +270771,8 @@
       "tags": [
         "Sim2Real",
         "Imitation Learning"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.34071"
     },
     "2612.33989": {
       "id": "2612.33989",
@@ -271063,7 +271066,7 @@
       "url": "https://huggingface.co/papers/2612.33569",
       "arxiv": "https://arxiv.org/abs/2612.33569",
       "pdf": "https://arxiv.org/pdf/2612.33569.pdf",
-      "upvotes": 3,
+      "upvotes": 8,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -272895,12 +272898,12 @@
       "url": "https://arxiv.org/abs/2612.33998",
       "arxiv": "https://arxiv.org/abs/2612.33998",
       "pdf": "https://arxiv.org/pdf/2612.33998.pdf",
-      "upvotes": 0,
+      "upvotes": 1,
       "categories": [
         "cs.RO",
         "cs.AI"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Dataset",
         "Foundation Models",
@@ -272914,7 +272917,8 @@
         "Embodied Vision",
         "WAM",
         "World Model"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.33998"
     },
     "2612.30218": {
       "id": "2612.30218",
@@ -272927,7 +272931,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.30218",
       "arxiv": "https://arxiv.org/abs/2612.30218",
       "pdf": "https://arxiv.org/pdf/2612.30218.pdf",
-      "upvotes": 0,
+      "upvotes": 1,
       "tags": [
         "VLA",
         "Navigation",
@@ -272943,7 +272947,155 @@
         "Embodied Vision"
       ],
       "source": "hf"
+    },
+    "2612.35514": {
+      "id": "2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
+      "authors": "Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu",
+      "date": "2026-12-23",
+      "published": "2026-12-23",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "hfUrl": "https://huggingface.co/papers/2612.35514",
+      "arxiv": "https://arxiv.org/abs/2612.35514",
+      "pdf": "https://arxiv.org/pdf/2612.35514.pdf",
+      "upvotes": 34,
+      "tags": [
+        "Humanoid",
+        "Sim2Real",
+        "Dataset"
+      ],
+      "topics": [
+        "Humanoid",
+        "Sim2Real",
+        "Dataset"
+      ],
+      "source": "hf"
+    },
+    "2612.35234": {
+      "id": "2612.35234",
+      "title": "Keep Moving, Robot",
+      "abstract": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions. Since the forecast may be misaligned with the required command, Command Correction uses the new observation to revise the forecast as needed. Reusing the forecast as a draft for speculative decoding accelerates this correction. Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions. Together, these three components of AsyncRUA turn a native RUA's synchronous loop into an asynchronous one. Experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates. The project page is available at https://suhzhang.github.io/AsyncRUA/.",
+      "authors": "Shihua Zhang, Zhenxiong Tan, Shizun Wang, Qiuhong Shen, Xinchao Wang",
+      "date": "2026-12-22",
+      "published": "2026-12-22",
+      "url": "https://huggingface.co/papers/2612.35234",
+      "hfUrl": "https://huggingface.co/papers/2612.35234",
+      "arxiv": "https://arxiv.org/abs/2612.35234",
+      "pdf": "https://arxiv.org/pdf/2612.35234.pdf",
+      "upvotes": 41,
+      "tags": [
+        "VLA"
+      ],
+      "topics": [
+        "VLA"
+      ],
+      "source": "hf"
+    },
+    "2612.31362": {
+      "id": "2612.31362",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "abstract": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
+      "authors": "Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li, Jingkang Yang, Shulin Tian, Daoan Zhang, Yanguang Zhao, Xuan Ju, Haoyu Zhao, Yuchen Zhou, Xiangtai Li, Zhedong Zheng, Joy Hsu, Xin Kong, Ruining Li, Cheng Zhang, Chengzu Li, Jiafei Duan, Yu Bryan Zhou, Kenneth Li, Chuanxia Zheng, Lei Cui, Furu Wei, Elisa Ricci, Nanyun Peng, Paul Pu Liang, Ziwei Liu, Heng Ji, Steven K. Feiner, Kai-Wei Chang, Jianfei Cai, Jiebo Luo, Yong Jae Lee, Nicu Sebe, Andrew J. Davison, Ming-Hsuan Yang, Hao Fei",
+      "date": "2026-12-22",
+      "published": "2026-12-22",
+      "url": "https://huggingface.co/papers/2612.31362",
+      "hfUrl": "https://huggingface.co/papers/2612.31362",
+      "arxiv": "https://arxiv.org/abs/2612.31362",
+      "pdf": "https://arxiv.org/pdf/2612.31362.pdf",
+      "upvotes": 34,
+      "tags": [
+        "World Model",
+        "Imitation Learning",
+        "LLM Agent",
+        "Dataset",
+        "Embodied Vision"
+      ],
+      "topics": [
+        "World Model",
+        "Imitation Learning",
+        "LLM Agent",
+        "Dataset",
+        "Embodied Vision"
+      ],
+      "source": "hf"
+    },
+    "2612.35146": {
+      "id": "2612.35146",
+      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+      "abstract": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these demonstrations to help the agent generalize across action representations and recover from execution errors. Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark. Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities. Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills. Our findings suggest that online RL can improve the reliability of skills learned from demonstrations, while acquiring new skills from task rewards alone remains challenging.",
+      "authors": "Chubin Zhang, Zhibin Wang, He Zhu, Xingrui Yu, Yikai Zhao, Yuhan Chen, Bo An, Lingkai Kong",
+      "date": "2026-12-22",
+      "published": "2026-12-22",
+      "url": "https://huggingface.co/papers/2612.35146",
+      "hfUrl": "https://huggingface.co/papers/2612.35146",
+      "arxiv": "https://arxiv.org/abs/2612.35146",
+      "pdf": "https://arxiv.org/pdf/2612.35146.pdf",
+      "upvotes": 15,
+      "tags": [
+        "VLA",
+        "Reinforcement Learning",
+        "Dataset",
+        "Simulator"
+      ],
+      "topics": [
+        "VLA",
+        "Reinforcement Learning",
+        "Dataset",
+        "Simulator"
+      ],
+      "source": "hf"
+    },
+    "2612.35038": {
+      "id": "2612.35038",
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "abstract": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of 45). On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus-control criteria lack at least one required observation. The gap persists in 20.0% of trials that also meet all applicable sample-processing criteria. Even trials with identical partial scores can differ in whether they yield the measurements needed to answer the scientific question. Pooling successes across all eight agents increases coverage from 26 to 29 protocols. Evaluating autonomous experimentation therefore requires tracking both the steps agents complete and the evidence their actions produce.",
+      "authors": "Yuming Fu, Yiming Luo, Lirong Zeng, Feifei Chen, Jiahao Tang, Yixuan Ye, Linjie Li, Yang Bai, Haochen Han, Wenci Xin, Xuehao Tian, Weijia Wu, Alex Jinpeng Wang",
+      "date": "2026-12-22",
+      "published": "2026-12-22",
+      "url": "https://huggingface.co/papers/2612.35038",
+      "hfUrl": "https://huggingface.co/papers/2612.35038",
+      "arxiv": "https://arxiv.org/abs/2612.35038",
+      "pdf": "https://arxiv.org/pdf/2612.35038.pdf",
+      "upvotes": 9,
+      "tags": [
+        "Dataset",
+        "Embodied Vision",
+        "Autonomous Driving"
+      ],
+      "topics": [
+        "Dataset",
+        "Embodied Vision",
+        "Autonomous Driving"
+      ],
+      "source": "hf"
+    },
+    "2612.34022": {
+      "id": "2612.34022",
+      "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+      "abstract": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual experience with the objects at hand and the physical properties it reveals. We introduce in-context adaptation to object physics, a new task in which a video model must base its predictions on observed physical behavior. Given one or more reference videos showing how objects respond to physical interactions, the model generates videos of the same objects in new scenarios consistent with the demonstrated physical properties. This prior experience may come from the same scene (e.g., collected by a robot), or may need to be generalized across environments, actions, and embodiments. To tackle this task, we propose Experience Prompting, which prompts a pre-trained video generative model with these reference videos through ControlNet branches that extract behavioral evidence from them. We construct a diverse simulation dataset spanning varying degrees of restitution, plastic deformation, and fracture, with reference-query pairs involving different interactions. Trained only on this synthetic data, our model generalizes to real-world scenarios and human-object interactions, transfers physical properties across interactions, and composes evidence from multiple references. After task-specific fine-tuning, it predicts the consequences of actions in physics-aware tasks on simulated and real robots.",
+      "authors": "Zitian Tang, Jerry Xia, Yinghua Zhou, Evan Luo, Maria Yan Ma, Adwith Mukherjee, Zilai Zeng, Nate Gillman, Chen Sun",
+      "date": "2026-12-22",
+      "published": "2026-12-22",
+      "url": "https://huggingface.co/papers/2612.34022",
+      "hfUrl": "https://huggingface.co/papers/2612.34022",
+      "arxiv": "https://arxiv.org/abs/2612.34022",
+      "pdf": "https://arxiv.org/pdf/2612.34022.pdf",
+      "upvotes": 1,
+      "tags": [
+        "World Model",
+        "Imitation Learning",
+        "Dataset",
+        "Embodied Vision"
+      ],
+      "topics": [
+        "World Model",
+        "Imitation Learning",
+        "Dataset",
+        "Embodied Vision"
+      ],
+      "source": "hf"
     }
   },
-  "generatedAt": "2026-12-22T06:49:47.690767+00:00"
+  "generatedAt": "2026-12-23T06:12:00.789584+00:00"
 }
