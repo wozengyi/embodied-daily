@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-25T06:20:22.806762+00:00",
+  "generatedAt": "2026-12-26T06:07:27.043486+00:00",
   "recentDays": 7,
   "archiveDays": 1825,
-  "recentCutoff": "2026-12-18",
-  "archiveCutoff": "2021-12-26",
-  "addedToday": 62,
-  "historyTotal": 11130,
-  "count": 365,
-  "archiveCount": 10330,
+  "recentCutoff": "2026-12-19",
+  "archiveCutoff": "2021-12-27",
+  "addedToday": 1,
+  "historyTotal": 11131,
+  "count": 305,
+  "archiveCount": 10390,
   "sources": {
-    "hf": 40,
-    "arxiv": 325
+    "hf": 35,
+    "arxiv": 270
   },
   "archiveSources": {
-    "hf": 598,
-    "arxiv": 9732
+    "hf": 606,
+    "arxiv": 9784
   },
   "warnings": [],
   "papers": [
@@ -29,7 +29,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.38897",
       "arxiv": "https://arxiv.org/abs/2612.38897",
       "pdf": "https://arxiv.org/pdf/2612.38897.pdf",
-      "upvotes": 15,
+      "upvotes": 32,
       "tags": [
         "Dataset",
         "Embodied Vision"
@@ -50,7 +50,7 @@
       "url": "https://huggingface.co/papers/2612.40964",
       "arxiv": "https://arxiv.org/abs/2612.40964",
       "pdf": "https://arxiv.org/pdf/2612.40964.pdf",
-      "upvotes": 10,
+      "upvotes": 17,
       "categories": [
         "cs.CV",
         "cs.RO"
@@ -76,7 +76,7 @@
       "url": "https://huggingface.co/papers/2612.41454",
       "arxiv": "https://arxiv.org/abs/2612.41454",
       "pdf": "https://arxiv.org/pdf/2612.41454.pdf",
-      "upvotes": 7,
+      "upvotes": 12,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -107,7 +107,7 @@
       "url": "https://huggingface.co/papers/2612.39846",
       "arxiv": "https://arxiv.org/abs/2612.39846",
       "pdf": "https://arxiv.org/pdf/2612.39846.pdf",
-      "upvotes": 7,
+      "upvotes": 10,
       "categories": [
         "cs.CV",
         "cs.RO"
@@ -137,7 +137,7 @@
       "url": "https://huggingface.co/papers/2612.39800",
       "arxiv": "https://arxiv.org/abs/2612.39800",
       "pdf": "https://arxiv.org/pdf/2612.39800.pdf",
-      "upvotes": 7,
+      "upvotes": 9,
       "categories": [
         "cs.CV",
         "cs.GR",
@@ -165,7 +165,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.39173",
       "arxiv": "https://arxiv.org/abs/2612.39173",
       "pdf": "https://arxiv.org/pdf/2612.39173.pdf",
-      "upvotes": 3,
+      "upvotes": 4,
       "tags": [
         "World Model",
         "Reinforcement Learning"
@@ -173,6 +173,32 @@
       "topics": [
         "World Model",
         "Reinforcement Learning"
+      ],
+      "source": "hf"
+    },
+    {
+      "id": "2612.40532",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "abstract": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness.",
+      "authors": "WorldEngine AI Inc., Boqian Li, Changhao Song, Jieyu Zhao, Haonan Chang, Jiawei Yang, Di Huang, Yue Wang",
+      "date": "2026-12-25",
+      "published": "2026-12-25",
+      "url": "https://huggingface.co/papers/2612.40532",
+      "hfUrl": "https://huggingface.co/papers/2612.40532",
+      "arxiv": "https://arxiv.org/abs/2612.40532",
+      "pdf": "https://arxiv.org/pdf/2612.40532.pdf",
+      "upvotes": 3,
+      "tags": [
+        "Dexterous",
+        "Imitation Learning",
+        "Bimanual",
+        "Dataset"
+      ],
+      "topics": [
+        "Dexterous",
+        "Imitation Learning",
+        "Bimanual",
+        "Dataset"
       ],
       "source": "hf"
     },
@@ -186,7 +212,7 @@
       "url": "https://huggingface.co/papers/2612.37079",
       "arxiv": "https://arxiv.org/abs/2612.37079",
       "pdf": "https://arxiv.org/pdf/2612.37079.pdf",
-      "upvotes": 93,
+      "upvotes": 94,
       "categories": [
         "cs.RO"
       ],
@@ -214,7 +240,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.34004",
       "arxiv": "https://arxiv.org/abs/2612.34004",
       "pdf": "https://arxiv.org/pdf/2612.34004.pdf",
-      "upvotes": 38,
+      "upvotes": 39,
       "tags": [
         "Dataset",
         "Foundation Models"
@@ -235,7 +261,7 @@
       "url": "https://huggingface.co/papers/2612.37032",
       "arxiv": "https://arxiv.org/abs/2612.37032",
       "pdf": "https://arxiv.org/pdf/2612.37032.pdf",
-      "upvotes": 32,
+      "upvotes": 33,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -333,40 +359,64 @@
       "hfUrl": "https://huggingface.co/papers/2612.37438"
     },
     {
-      "id": "2612.40796",
-      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-      "abstract": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning. Through self-supervised next-latent prediction over physical interaction sequences while decoding actions alone without pixel generation, a self-contained objective unifies representation learning, world modeling, and policy pretraining in latent space---a paradigm we term Representation-Action-World (RAW) learning. Realizing this principle demands a physics-native architecture beyond the abstractions of Digital AI. We introduce World Transformer (WoT), a space-time-action backbone featuring native 4D modeling across arbitrary sensors, ViT-free multimodal latent fusion towards scalable encoding, and arbitrary-dimensional, variable-length action chunk generation for heterogeneous embodiments. Together, they give rise to ORIGIN-0, the first physics-native foundation model pretrained in a truly end-to-end regime---entirely from scratch, without knowledge distillation, and in a single stage---powered by a universal data engine unifying 28,000 hours of driving, manipulation, navigation, and egocentric data. At a compact 1B-parameter scale, ORIGIN-0 transfers seamlessly across autonomous driving and embodied applications. To our knowledge, it is the first end-to-end Joint-Embedding Predictive Architecture (JEPA) to achieve frontier performance on non-toy, multi-domain Physical AI benchmarks, establishing a shared foundation across diverse tasks and embodiments.",
-      "authors": "Zikang Zhou, Chantong Wang, Hongxin Chen, Liang Zhong, Yangxin Wu, Yiming Wan, Bin Zhang, Ruixiang Sun, Yi Sun, Kai Liang, Ruoyu Chen, Hua Hu, Xingtai Gui, Chuangrong Chen, Jianming Li, Hao Sun, Haokun Wang, Linjunhao Xiao, Lu Zhang, Wei Zhang, Zhaoyuan Zou, Zichao Guo, Peiliang Li, Xiaozhi Chen",
+      "id": "2612.40954",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "abstract": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/.",
+      "authors": "Yichong Zhang, Jiayi Qian, Yanxiang Zhu, Zizhuo Wang, Jason Jabbour, Zishen Wan",
       "date": "2026-12-24",
       "published": "2026-12-24",
-      "url": "https://arxiv.org/abs/2612.40796",
-      "arxiv": "https://arxiv.org/abs/2612.40796",
-      "pdf": "https://arxiv.org/pdf/2612.40796.pdf",
-      "upvotes": 0,
+      "url": "https://arxiv.org/abs/2612.40954",
+      "arxiv": "https://arxiv.org/abs/2612.40954",
+      "pdf": "https://arxiv.org/pdf/2612.40954.pdf",
+      "upvotes": 3,
       "categories": [
-        "cs.AI",
-        "cs.CV",
         "cs.RO"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
-        "VLA",
-        "Navigation",
-        "World Model",
+        "Humanoid",
         "Imitation Learning",
-        "LLM Agent",
         "Dataset",
-        "Foundation Models",
-        "Autonomous Driving",
-        "WAM"
+        "Embodied Vision"
       ],
       "tags": [
-        "VLA",
-        "Navigation",
+        "Humanoid",
+        "Imitation Learning",
+        "Dataset",
+        "Embodied Vision"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.40954"
+    },
+    {
+      "id": "2612.41052",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "abstract": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0). On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
+      "authors": "Lngel Kyo",
+      "date": "2026-12-24",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41052",
+      "arxiv": "https://arxiv.org/abs/2612.41052",
+      "pdf": "https://arxiv.org/pdf/2612.41052.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.LG",
+        "cs.RO",
+        "eess.SY"
+      ],
+      "source": "hf",
+      "topics": [
+        "Manipulation",
         "World Model",
         "Imitation Learning",
-        "LLM Agent"
-      ]
+        "Simulator"
+      ],
+      "tags": [
+        "Manipulation",
+        "World Model",
+        "Imitation Learning",
+        "Simulator"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.41052"
     },
     {
       "id": "2612.41132",
@@ -399,6 +449,41 @@
         "Sim2Real",
         "Dexterous",
         "Imitation Learning"
+      ]
+    },
+    {
+      "id": "2612.40796",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "abstract": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning. Through self-supervised next-latent prediction over physical interaction sequences while decoding actions alone without pixel generation, a self-contained objective unifies representation learning, world modeling, and policy pretraining in latent space---a paradigm we term Representation-Action-World (RAW) learning. Realizing this principle demands a physics-native architecture beyond the abstractions of Digital AI. We introduce World Transformer (WoT), a space-time-action backbone featuring native 4D modeling across arbitrary sensors, ViT-free multimodal latent fusion towards scalable encoding, and arbitrary-dimensional, variable-length action chunk generation for heterogeneous embodiments. Together, they give rise to ORIGIN-0, the first physics-native foundation model pretrained in a truly end-to-end regime---entirely from scratch, without knowledge distillation, and in a single stage---powered by a universal data engine unifying 28,000 hours of driving, manipulation, navigation, and egocentric data. At a compact 1B-parameter scale, ORIGIN-0 transfers seamlessly across autonomous driving and embodied applications. To our knowledge, it is the first end-to-end Joint-Embedding Predictive Architecture (JEPA) to achieve frontier performance on non-toy, multi-domain Physical AI benchmarks, establishing a shared foundation across diverse tasks and embodiments.",
+      "authors": "Zikang Zhou, Chantong Wang, Hongxin Chen, Liang Zhong, Yangxin Wu, Yiming Wan, Bin Zhang, Ruixiang Sun, Yi Sun, Kai Liang, Ruoyu Chen, Hua Hu, Xingtai Gui, Chuangrong Chen, Jianming Li, Hao Sun, Haokun Wang, Linjunhao Xiao, Lu Zhang, Wei Zhang, Zhaoyuan Zou, Zichao Guo, Peiliang Li, Xiaozhi Chen",
+      "date": "2026-12-24",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40796",
+      "arxiv": "https://arxiv.org/abs/2612.40796",
+      "pdf": "https://arxiv.org/pdf/2612.40796.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "source": "arxiv",
+      "topics": [
+        "VLA",
+        "Navigation",
+        "World Model",
+        "Imitation Learning",
+        "LLM Agent",
+        "Dataset",
+        "Foundation Models",
+        "Autonomous Driving"
+      ],
+      "tags": [
+        "VLA",
+        "Navigation",
+        "World Model",
+        "Imitation Learning",
+        "LLM Agent"
       ]
     },
     {
@@ -824,64 +909,6 @@
         "Humanoid",
         "Dexterous",
         "Hardware"
-      ]
-    },
-    {
-      "id": "2612.41052",
-      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
-      "abstract": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0). On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
-      "authors": "Lngel Kyo",
-      "date": "2026-12-24",
-      "published": "2026-12-24",
-      "url": "https://arxiv.org/abs/2612.41052",
-      "arxiv": "https://arxiv.org/abs/2612.41052",
-      "pdf": "https://arxiv.org/pdf/2612.41052.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.LG",
-        "cs.RO",
-        "eess.SY"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Manipulation",
-        "World Model",
-        "Imitation Learning",
-        "Simulator"
-      ],
-      "tags": [
-        "Manipulation",
-        "World Model",
-        "Imitation Learning",
-        "Simulator"
-      ]
-    },
-    {
-      "id": "2612.40954",
-      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-      "abstract": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/.",
-      "authors": "Yichong Zhang, Jiayi Qian, Yanxiang Zhu, Zizhuo Wang, Jason Jabbour, Zishen Wan",
-      "date": "2026-12-24",
-      "published": "2026-12-24",
-      "url": "https://arxiv.org/abs/2612.40954",
-      "arxiv": "https://arxiv.org/abs/2612.40954",
-      "pdf": "https://arxiv.org/pdf/2612.40954.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Humanoid",
-        "Imitation Learning",
-        "Dataset",
-        "Embodied Vision"
-      ],
-      "tags": [
-        "Humanoid",
-        "Imitation Learning",
-        "Dataset",
-        "Embodied Vision"
       ]
     },
     {
@@ -1669,7 +1696,7 @@
       "url": "https://arxiv.org/abs/2612.39353",
       "arxiv": "https://arxiv.org/abs/2612.39353",
       "pdf": "https://arxiv.org/pdf/2612.39353.pdf",
-      "upvotes": 41,
+      "upvotes": 47,
       "categories": [
         "cs.AI"
       ],
@@ -1692,7 +1719,7 @@
       "url": "https://huggingface.co/papers/2612.37522",
       "arxiv": "https://arxiv.org/abs/2612.37522",
       "pdf": "https://arxiv.org/pdf/2612.37522.pdf",
-      "upvotes": 25,
+      "upvotes": 29,
       "categories": [
         "cs.RO"
       ],
@@ -1758,6 +1785,26 @@
       "hfUrl": "https://huggingface.co/papers/2612.36781"
     },
     {
+      "id": "2612.15424",
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances cross-modal fusion: for GPT-6-Astra, it outperforms the original context by 3.0, 4.0 and 16.7 points on image-table, image-3D and image-robot-state fusion, respectively. Together, these results establish executable code as a unified, universal, inspectable medium for multimodal perception and fusion.",
+      "authors": "Yuanhao Ban, Hengguang Zhou, Jiaqi Feng, Xiaohuan Pei, Justin Cui, Cho-Jui Hsieh",
+      "date": "2026-12-23",
+      "published": "2026-12-23",
+      "url": "https://huggingface.co/papers/2612.15424",
+      "hfUrl": "https://huggingface.co/papers/2612.15424",
+      "arxiv": "https://arxiv.org/abs/2612.15424",
+      "pdf": "https://arxiv.org/pdf/2612.15424.pdf",
+      "upvotes": 7,
+      "tags": [
+        "Robotics"
+      ],
+      "topics": [
+        "Robotics"
+      ],
+      "source": "hf"
+    },
+    {
       "id": "2612.37516",
       "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
       "abstract": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episodes drawn from 539 verified instances. Under a Practice $\\rightarrow$ Freeze $\\rightarrow$ Transfer protocol, six adaptive harnesses and a zero-shot baseline are evaluated across five targeted shifts in scene, object, task rule, instruction, and embodiment, plus a compositional split, under RGB-only observation and isolated verification. Our evaluations show that self-improvement transfers strongly on capable base models, where the best adaptive harness reaches 68.9% held-out success, but stalls on weaker ones. The leading harness also shifts across base models and under wall-clock time constraints. The project page and leaderboard are available at https://xwzhang221.github.io/RUA-Arena/.",
@@ -1782,26 +1829,6 @@
         "Foundation Models"
       ],
       "hfUrl": "https://huggingface.co/papers/2612.37516"
-    },
-    {
-      "id": "2612.15424",
-      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-      "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances cross-modal fusion: for GPT-6-Astra, it outperforms the original context by 3.0, 4.0 and 16.7 points on image-table, image-3D and image-robot-state fusion, respectively. Together, these results establish executable code as a unified, universal, inspectable medium for multimodal perception and fusion.",
-      "authors": "Yuanhao Ban, Hengguang Zhou, Jiaqi Feng, Xiaohuan Pei, Justin Cui, Cho-Jui Hsieh",
-      "date": "2026-12-23",
-      "published": "2026-12-23",
-      "url": "https://huggingface.co/papers/2612.15424",
-      "hfUrl": "https://huggingface.co/papers/2612.15424",
-      "arxiv": "https://arxiv.org/abs/2612.15424",
-      "pdf": "https://arxiv.org/pdf/2612.15424.pdf",
-      "upvotes": 6,
-      "tags": [
-        "Robotics"
-      ],
-      "topics": [
-        "Robotics"
-      ],
-      "source": "hf"
     },
     {
       "id": "2612.37754",
@@ -2988,7 +3015,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.31362",
       "arxiv": "https://arxiv.org/abs/2612.31362",
       "pdf": "https://arxiv.org/pdf/2612.31362.pdf",
-      "upvotes": 61,
+      "upvotes": 157,
       "tags": [
         "World Model",
         "Imitation Learning",
@@ -4628,7 +4655,7 @@
       "url": "https://arxiv.org/abs/2612.33998",
       "arxiv": "https://arxiv.org/abs/2612.33998",
       "pdf": "https://arxiv.org/pdf/2612.33998.pdf",
-      "upvotes": 26,
+      "upvotes": 27,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -8054,7 +8081,9 @@
       "tags": [
         "Dataset"
       ]
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "2612.28817",
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
@@ -8246,7 +8275,7 @@
       "url": "https://arxiv.org/abs/2612.31059",
       "arxiv": "https://arxiv.org/abs/2612.31059",
       "pdf": "https://arxiv.org/pdf/2612.31059.pdf",
-      "upvotes": 2,
+      "upvotes": 3,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -9677,9 +9706,7 @@
       "tags": [
         "LLM Agent"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "2612.21936",
       "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
@@ -18046,7 +18073,7 @@
       "url": "https://arxiv.org/abs/2612.20083",
       "arxiv": "https://arxiv.org/abs/2612.20083",
       "pdf": "https://arxiv.org/pdf/2612.20083.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -269071,31 +269098,6 @@
       ],
       "tags": [
         "Locomotion"
-      ]
-    },
-    {
-      "id": "2112.13414",
-      "title": "Reinforcement Learning with Dynamic Convex Risk Measures",
-      "abstract": "We develop an approach for solving time-consistent risk-sensitive stochastic optimization problems using model-free reinforcement learning (RL). Specifically, we assume agents assess the risk of a sequence of random variables using dynamic convex risk measures. We employ a time-consistent dynamic programming principle to determine the value of a particular policy, and develop policy gradient update rules that aid in obtaining optimal policies. We further develop an actor-critic style algorithm using neural networks to optimize over policies. Finally, we demonstrate the performance and flexibility of our approach by applying it to three optimization problems: statistical arbitrage trading strategies, financial hedging, and obstacle avoidance robot control.",
-      "authors": "Anthony Coache, Sebastian Jaimungal",
-      "date": "2021-12-26",
-      "published": "2021-12-26",
-      "arxiv": "https://arxiv.org/abs/2112.13414",
-      "pdf": "https://arxiv.org/pdf/2112.13414.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.LG",
-        "q-fin.CP",
-        "q-fin.MF",
-        "q-fin.RM",
-        "q-fin.TR"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Reinforcement Learning"
-      ],
-      "tags": [
-        "Reinforcement Learning"
       ]
     }
   ]

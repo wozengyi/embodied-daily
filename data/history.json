@@ -259812,7 +259812,7 @@
       "url": "https://arxiv.org/abs/2612.20083",
       "arxiv": "https://arxiv.org/abs/2612.20083",
       "pdf": "https://arxiv.org/pdf/2612.20083.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -270046,7 +270046,7 @@
       "url": "https://arxiv.org/abs/2612.31059",
       "arxiv": "https://arxiv.org/abs/2612.31059",
       "pdf": "https://arxiv.org/pdf/2612.31059.pdf",
-      "upvotes": 2,
+      "upvotes": 3,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -272901,7 +272901,7 @@
       "url": "https://arxiv.org/abs/2612.33998",
       "arxiv": "https://arxiv.org/abs/2612.33998",
       "pdf": "https://arxiv.org/pdf/2612.33998.pdf",
-      "upvotes": 26,
+      "upvotes": 27,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -273006,7 +273006,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.31362",
       "arxiv": "https://arxiv.org/abs/2612.31362",
       "pdf": "https://arxiv.org/pdf/2612.31362.pdf",
-      "upvotes": 61,
+      "upvotes": 157,
       "tags": [
         "World Model",
         "Imitation Learning",
@@ -275394,7 +275394,7 @@
       "url": "https://arxiv.org/abs/2612.39353",
       "arxiv": "https://arxiv.org/abs/2612.39353",
       "pdf": "https://arxiv.org/pdf/2612.39353.pdf",
-      "upvotes": 41,
+      "upvotes": 47,
       "categories": [
         "cs.AI"
       ],
@@ -275812,7 +275812,7 @@
       "url": "https://huggingface.co/papers/2612.37522",
       "arxiv": "https://arxiv.org/abs/2612.37522",
       "pdf": "https://arxiv.org/pdf/2612.37522.pdf",
-      "upvotes": 25,
+      "upvotes": 29,
       "categories": [
         "cs.RO"
       ],
@@ -275991,7 +275991,7 @@
       "url": "https://huggingface.co/papers/2612.37032",
       "arxiv": "https://arxiv.org/abs/2612.37032",
       "pdf": "https://arxiv.org/pdf/2612.37032.pdf",
-      "upvotes": 32,
+      "upvotes": 33,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -277042,7 +277042,7 @@
       "url": "https://huggingface.co/papers/2612.37079",
       "arxiv": "https://arxiv.org/abs/2612.37079",
       "pdf": "https://arxiv.org/pdf/2612.37079.pdf",
-      "upvotes": 93,
+      "upvotes": 94,
       "categories": [
         "cs.RO"
       ],
@@ -277161,7 +277161,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.15424",
       "arxiv": "https://arxiv.org/abs/2612.15424",
       "pdf": "https://arxiv.org/pdf/2612.15424.pdf",
-      "upvotes": 6,
+      "upvotes": 7,
       "tags": [
         "Robotics"
       ],
@@ -277362,7 +277362,7 @@
       "url": "https://huggingface.co/papers/2612.40964",
       "arxiv": "https://arxiv.org/abs/2612.40964",
       "pdf": "https://arxiv.org/pdf/2612.40964.pdf",
-      "upvotes": 10,
+      "upvotes": 17,
       "categories": [
         "cs.CV",
         "cs.RO"
@@ -278008,7 +278008,7 @@
       "url": "https://huggingface.co/papers/2612.41454",
       "arxiv": "https://arxiv.org/abs/2612.41454",
       "pdf": "https://arxiv.org/pdf/2612.41454.pdf",
-      "upvotes": 7,
+      "upvotes": 12,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -278305,7 +278305,7 @@
         "cs.RO",
         "eess.SY"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Manipulation",
         "World Model",
@@ -278317,7 +278317,8 @@
         "World Model",
         "Imitation Learning",
         "Simulator"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.41052"
     },
     "2612.40954": {
       "id": "2612.40954",
@@ -278329,11 +278330,11 @@
       "url": "https://arxiv.org/abs/2612.40954",
       "arxiv": "https://arxiv.org/abs/2612.40954",
       "pdf": "https://arxiv.org/pdf/2612.40954.pdf",
-      "upvotes": 0,
+      "upvotes": 3,
       "categories": [
         "cs.RO"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Humanoid",
         "Imitation Learning",
@@ -278345,7 +278346,8 @@
         "Imitation Learning",
         "Dataset",
         "Embodied Vision"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.40954"
     },
     "2612.40834": {
       "id": "2612.40834",
@@ -278397,8 +278399,7 @@
         "LLM Agent",
         "Dataset",
         "Foundation Models",
-        "Autonomous Driving",
-        "WAM"
+        "Autonomous Driving"
       ],
       "tags": [
         "VLA",
@@ -278721,7 +278722,7 @@
       "url": "https://huggingface.co/papers/2612.39846",
       "arxiv": "https://arxiv.org/abs/2612.39846",
       "pdf": "https://arxiv.org/pdf/2612.39846.pdf",
-      "upvotes": 7,
+      "upvotes": 10,
       "categories": [
         "cs.CV",
         "cs.RO"
@@ -278751,7 +278752,7 @@
       "url": "https://huggingface.co/papers/2612.39800",
       "arxiv": "https://arxiv.org/abs/2612.39800",
       "pdf": "https://arxiv.org/pdf/2612.39800.pdf",
-      "upvotes": 7,
+      "upvotes": 9,
       "categories": [
         "cs.CV",
         "cs.GR",
@@ -278808,7 +278809,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.38897",
       "arxiv": "https://arxiv.org/abs/2612.38897",
       "pdf": "https://arxiv.org/pdf/2612.38897.pdf",
-      "upvotes": 15,
+      "upvotes": 32,
       "tags": [
         "Dataset",
         "Embodied Vision"
@@ -278830,7 +278831,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.39173",
       "arxiv": "https://arxiv.org/abs/2612.39173",
       "pdf": "https://arxiv.org/pdf/2612.39173.pdf",
-      "upvotes": 3,
+      "upvotes": 4,
       "tags": [
         "World Model",
         "Reinforcement Learning"
@@ -278852,7 +278853,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.34004",
       "arxiv": "https://arxiv.org/abs/2612.34004",
       "pdf": "https://arxiv.org/pdf/2612.34004.pdf",
-      "upvotes": 38,
+      "upvotes": 39,
       "tags": [
         "Dataset",
         "Foundation Models"
@@ -278884,7 +278885,33 @@
         "Dataset"
       ],
       "source": "hf"
+    },
+    "2612.40532": {
+      "id": "2612.40532",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "abstract": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness.",
+      "authors": "WorldEngine AI Inc., Boqian Li, Changhao Song, Jieyu Zhao, Haonan Chang, Jiawei Yang, Di Huang, Yue Wang",
+      "date": "2026-12-25",
+      "published": "2026-12-25",
+      "url": "https://huggingface.co/papers/2612.40532",
+      "hfUrl": "https://huggingface.co/papers/2612.40532",
+      "arxiv": "https://arxiv.org/abs/2612.40532",
+      "pdf": "https://arxiv.org/pdf/2612.40532.pdf",
+      "upvotes": 3,
+      "tags": [
+        "Dexterous",
+        "Imitation Learning",
+        "Bimanual",
+        "Dataset"
+      ],
+      "topics": [
+        "Dexterous",
+        "Imitation Learning",
+        "Bimanual",
+        "Dataset"
+      ],
+      "source": "hf"
     }
   },
-  "generatedAt": "2026-12-25T06:20:22.806762+00:00"
+  "generatedAt": "2026-12-26T06:07:27.043486+00:00"
 }
