@@ -1,22 +1,24 @@
 {
-  "generatedAt": "2026-12-26T06:07:27.043486+00:00",
+  "generatedAt": "2026-12-27T05:56:25.142924+00:00",
   "recentDays": 7,
   "archiveDays": 1825,
-  "recentCutoff": "2026-12-19",
-  "archiveCutoff": "2021-12-27",
-  "addedToday": 1,
+  "recentCutoff": "2026-12-20",
+  "archiveCutoff": "2021-12-28",
+  "addedToday": 0,
   "historyTotal": 11131,
-  "count": 305,
-  "archiveCount": 10390,
+  "count": 276,
+  "archiveCount": 10415,
   "sources": {
     "hf": 35,
-    "arxiv": 270
+    "arxiv": 241
   },
   "archiveSources": {
     "hf": 606,
-    "arxiv": 9784
+    "arxiv": 9809
   },
-  "warnings": [],
+  "warnings": [
+    "zero_new_today"
+  ],
   "papers": [
     {
       "id": "2612.38897",
@@ -50,7 +52,7 @@
       "url": "https://huggingface.co/papers/2612.40964",
       "arxiv": "https://arxiv.org/abs/2612.40964",
       "pdf": "https://arxiv.org/pdf/2612.40964.pdf",
-      "upvotes": 17,
+      "upvotes": 20,
       "categories": [
         "cs.CV",
         "cs.RO"
@@ -76,7 +78,7 @@
       "url": "https://huggingface.co/papers/2612.41454",
       "arxiv": "https://arxiv.org/abs/2612.41454",
       "pdf": "https://arxiv.org/pdf/2612.41454.pdf",
-      "upvotes": 12,
+      "upvotes": 14,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -137,7 +139,7 @@
       "url": "https://huggingface.co/papers/2612.39800",
       "arxiv": "https://arxiv.org/abs/2612.39800",
       "pdf": "https://arxiv.org/pdf/2612.39800.pdf",
-      "upvotes": 9,
+      "upvotes": 10,
       "categories": [
         "cs.CV",
         "cs.GR",
@@ -165,7 +167,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.39173",
       "arxiv": "https://arxiv.org/abs/2612.39173",
       "pdf": "https://arxiv.org/pdf/2612.39173.pdf",
-      "upvotes": 4,
+      "upvotes": 5,
       "tags": [
         "World Model",
         "Reinforcement Learning"
@@ -187,7 +189,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.40532",
       "arxiv": "https://arxiv.org/abs/2612.40532",
       "pdf": "https://arxiv.org/pdf/2612.40532.pdf",
-      "upvotes": 3,
+      "upvotes": 4,
       "tags": [
         "Dexterous",
         "Imitation Learning",
@@ -261,7 +263,7 @@
       "url": "https://huggingface.co/papers/2612.37032",
       "arxiv": "https://arxiv.org/abs/2612.37032",
       "pdf": "https://arxiv.org/pdf/2612.37032.pdf",
-      "upvotes": 33,
+      "upvotes": 34,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -343,7 +345,7 @@
       "url": "https://huggingface.co/papers/2612.37438",
       "arxiv": "https://arxiv.org/abs/2612.37438",
       "pdf": "https://arxiv.org/pdf/2612.37438.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "categories": [
         "cs.RO"
       ],
@@ -1696,7 +1698,7 @@
       "url": "https://arxiv.org/abs/2612.39353",
       "arxiv": "https://arxiv.org/abs/2612.39353",
       "pdf": "https://arxiv.org/pdf/2612.39353.pdf",
-      "upvotes": 47,
+      "upvotes": 48,
       "categories": [
         "cs.AI"
       ],
@@ -1746,7 +1748,7 @@
       "url": "https://arxiv.org/abs/2612.38446",
       "arxiv": "https://arxiv.org/abs/2612.38446",
       "pdf": "https://arxiv.org/pdf/2612.38446.pdf",
-      "upvotes": 14,
+      "upvotes": 15,
       "categories": [
         "cs.RO"
       ],
@@ -7319,7 +7321,9 @@
       "tags": [
         "Dataset"
       ]
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "2612.32233",
       "title": "Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation",
@@ -8081,9 +8085,7 @@
       "tags": [
         "Dataset"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "2612.28817",
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
@@ -269009,95 +269011,6 @@
       ],
       "tags": [
         "Dataset"
-      ]
-    },
-    {
-      "id": "2112.13937",
-      "title": "Multiagent Model-based Credit Assignment for Continuous Control",
-      "abstract": "Deep reinforcement learning (RL) has recently shown great promise in robotic continuous control tasks. Nevertheless, prior research in this vein center around the centralized learning setting that largely relies on the communication availability among all the components of a robot. However, agents in the real world often operate in a decentralised fashion without communication due to latency requirements, limited power budgets and safety concerns. By formulating robotic components as a system of decentralised agents, this work presents a decentralised multiagent reinforcement learning framework for continuous control. To this end, we first develop a cooperative multiagent PPO framework that allows for centralized optimisation during training and decentralised operation during execution. However, the system only receives a global reward signal which is not attributed towards each agent. To address this challenge, we further propose a generic game-theoretic credit assignment framework which computes agent-specific reward signals. Last but not least, we also incorporate a model-based RL module into our credit assignment framework, which leads to significant improvement in sample efficiency. We demonstrate the effectiveness of our framework on experimental results on Mujoco locomotion control tasks. For a demo video please visit: https://youtu.be/gFyVPm4svEY.",
-      "authors": "Dongge Han, Chris Xiaoxuan Lu, Tomasz Michalak, Michael Wooldridge",
-      "date": "2021-12-27",
-      "published": "2021-12-27",
-      "arxiv": "https://arxiv.org/abs/2112.13937",
-      "pdf": "https://arxiv.org/pdf/2112.13937.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.AI",
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Locomotion",
-        "Reinforcement Learning",
-        "Simulator"
-      ],
-      "tags": [
-        "Locomotion",
-        "Reinforcement Learning",
-        "Simulator"
-      ]
-    },
-    {
-      "id": "2112.13927",
-      "title": "Mechanics-based Analysis on Flagellated Robots",
-      "abstract": "We explore the locomotion of soft robots in granular medium (GM) resulting from the elastic deformation of slender rods. A low-cost, rapidly fabricable robot inspired by the physiological structure of bacteria is presented. It consists of a rigid head, with a motor and batteries embedded, and multiple elastic rods (our model for flagella) to investigate locomotion in GM. The elastic flagella are rotated at one end by the motor, and they deform due to the drag from GM, propelling the robot. The external drag is determined by the flagellar shape, while the latter changes due to the competition between external loading and elastic forces. In this coupled fluid-structure interaction problem, we observe that increasing the number of flagella can decrease or increase the propulsive speed of the robot, depending on the physical parameters of the system. This nonlinearity in the functional relation between propulsion and the parameters of this simple robot motivates us to fundamentally analyze its mechanics using theory, numerical simulation, and experiments. We present a simple Euler-Bernoulli beam theory-based analytical framework that is capable of qualitatively capturing both cases. Theoretical prediction quantitatively matches experiments when the flagellar deformation is small. To account for the geometrically nonlinear deformation often encountered in soft robots and microbes, we implement a simulation framework that incorporates discrete differential geometry-based simulations of elastic rods, a resistive force theory-based model for drag, and a modified Stokes law for the hydrodynamics of the robot head. Comparison with experimental data indicates that the simulations can quantitatively predict robotic motion. Overall, the theoretical and numerical tools presented in this paper can shed light on the design and control of this class of articulated robots in granular or fluid media.",
-      "authors": "Yayun Du, Andrew Miller, M. Khalid Jawed",
-      "date": "2021-12-27",
-      "published": "2021-12-27",
-      "arxiv": "https://arxiv.org/abs/2112.13927",
-      "pdf": "https://arxiv.org/pdf/2112.13927.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Locomotion"
-      ],
-      "tags": [
-        "Locomotion"
-      ]
-    },
-    {
-      "id": "2112.13819",
-      "title": "Trajectory Planning for Hybrid Unmanned Aerial Underwater Vehicles with Smooth Media Transition",
-      "abstract": "In the last decade, a great effort has been employed in the study of Hybrid Unmanned Aerial Underwater Vehicles, robots that can easily fly and dive into the water with different levels of mechanical adaptation. However, most of this literature is concentrated on physical design, practical issues of construction, and, more recently, low-level control strategies. Little has been done in the context of high-level intelligence, such as motion planning and interactions with the real world. Therefore, we proposed in this paper a trajectory planning approach that allows collision avoidance against unknown obstacles and smooth transitions between aerial and aquatic media. Our method is based on a variant of the classic Rapidly-exploring Random Tree, whose main advantages are the capability to deal with obstacles, complex nonlinear dynamics, model uncertainties, and external disturbances. The approach uses the dynamic model of the \\hydrone, a hybrid vehicle proposed with high underwater performance, but we believe it can be easily generalized to other types of aerial/aquatic platforms. In the experimental section, we present simulated results in environments filled with obstacles, where the robot is commanded to perform different media movements, demonstrating the applicability of our strategy.",
-      "authors": "Pedro Miranda Pinheiro, Armando Alves Neto, Ricardo Bedin Grando, Cesar Bastos da Silva, Vivian Misaki Aoki, Dayana Cardoso, Alexandre Campos Horn, Paulo Lilles Jorge Drews-Jr",
-      "date": "2021-12-27",
-      "published": "2021-12-27",
-      "arxiv": "https://arxiv.org/abs/2112.13819",
-      "pdf": "https://arxiv.org/pdf/2112.13819.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Robotics"
-      ],
-      "tags": [
-        "Robotics"
-      ]
-    },
-    {
-      "id": "2112.13511",
-      "title": "Design, Manufacturing, and Controls of a Prismatic Quadruped Robot: PRISMA",
-      "abstract": "Most of the quadrupeds developed are highly actuated, and their control is hence quite cumbersome. They need advanced electronics equipment to solve convoluted inverse kinematic equations continuously. In addition, they demand special and costly sensors to autonomously navigate through the environment as traditional distance sensors usually fail because of the continuous perturbation due to the motion of the robot. Another challenge is maintaining the continuous dynamic stability of the robot while walking, which requires complicated and state-of-the-art control algorithms. This paper presents a thorough description of the hardware design and control architecture of our in-house prismatic joint quadruped robot called the PRISMA. We aim to forge a robust and kinematically stable quadruped robot that can use elementary control algorithms and utilize conventional sensors to navigate an unknown environment. We discuss the benefits and limitations of the robot in terms of its motion, different foot trajectories, manufacturability, and controls.",
-      "authors": "Team Robocon, IIT Roorkee, :, Bhavya Giri Goswami, Aman Verma, Gautam Jha, Vandan Gajjar, Vedant Neekhra, Utkarsh Deepak, Aayush Singh Chauhan",
-      "date": "2021-12-27",
-      "published": "2021-12-27",
-      "arxiv": "https://arxiv.org/abs/2112.13511",
-      "pdf": "https://arxiv.org/pdf/2112.13511.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Locomotion"
-      ],
-      "tags": [
-        "Locomotion"
       ]
     }
   ]
