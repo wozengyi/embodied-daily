@@ -270635,7 +270635,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.30215",
       "arxiv": "https://arxiv.org/abs/2612.30215",
       "pdf": "https://arxiv.org/pdf/2612.30215.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "tags": [
         "VLA",
         "Navigation",
@@ -274014,7 +274014,7 @@
       "categories": [
         "cs.RO"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "Imitation Learning",
         "Dataset"
@@ -274022,7 +274022,8 @@
       "tags": [
         "Imitation Learning",
         "Dataset"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.36489"
     },
     "2612.36461": {
       "id": "2612.36461",
@@ -275397,7 +275398,7 @@
       "url": "https://arxiv.org/abs/2612.39353",
       "arxiv": "https://arxiv.org/abs/2612.39353",
       "pdf": "https://arxiv.org/pdf/2612.39353.pdf",
-      "upvotes": 50,
+      "upvotes": 51,
       "categories": [
         "cs.AI"
       ],
@@ -275842,7 +275843,7 @@
       "url": "https://huggingface.co/papers/2612.37438",
       "arxiv": "https://arxiv.org/abs/2612.37438",
       "pdf": "https://arxiv.org/pdf/2612.37438.pdf",
-      "upvotes": 9,
+      "upvotes": 10,
       "categories": [
         "cs.RO"
       ],
@@ -277045,7 +277046,7 @@
       "url": "https://huggingface.co/papers/2612.37079",
       "arxiv": "https://arxiv.org/abs/2612.37079",
       "pdf": "https://arxiv.org/pdf/2612.37079.pdf",
-      "upvotes": 94,
+      "upvotes": 106,
       "categories": [
         "cs.RO"
       ],
@@ -277164,7 +277165,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.15424",
       "arxiv": "https://arxiv.org/abs/2612.15424",
       "pdf": "https://arxiv.org/pdf/2612.15424.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "tags": [
         "Robotics"
       ],
@@ -278954,7 +278955,7 @@
       "url": "https://arxiv.org/abs/2612.44628",
       "arxiv": "https://arxiv.org/abs/2612.44628",
       "pdf": "https://arxiv.org/pdf/2612.44628.pdf",
-      "upvotes": 10,
+      "upvotes": 12,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -281543,7 +281544,7 @@
       "url": "https://arxiv.org/abs/2612.47164",
       "arxiv": "https://arxiv.org/abs/2612.47164",
       "pdf": "https://arxiv.org/pdf/2612.47164.pdf",
-      "upvotes": 108,
+      "upvotes": 119,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -281799,7 +281800,7 @@
       "url": "https://huggingface.co/papers/2612.46308",
       "arxiv": "https://arxiv.org/abs/2612.46308",
       "pdf": "https://arxiv.org/pdf/2612.46308.pdf",
-      "upvotes": 6,
+      "upvotes": 7,
       "categories": [
         "cs.RO"
       ],
@@ -283549,7 +283550,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.45408",
       "arxiv": "https://arxiv.org/abs/2612.45408",
       "pdf": "https://arxiv.org/pdf/2612.45408.pdf",
-      "upvotes": 341,
+      "upvotes": 342,
       "tags": [
         "Navigation",
         "World Model",
@@ -283937,7 +283938,7 @@
       "url": "https://huggingface.co/papers/2612.48085",
       "arxiv": "https://arxiv.org/abs/2612.48085",
       "pdf": "https://arxiv.org/pdf/2612.48085.pdf",
-      "upvotes": 11,
+      "upvotes": 12,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -284000,7 +284001,7 @@
       "url": "https://arxiv.org/abs/2612.47935",
       "arxiv": "https://arxiv.org/abs/2612.47935",
       "pdf": "https://arxiv.org/pdf/2612.47935.pdf",
-      "upvotes": 8,
+      "upvotes": 13,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -284531,7 +284532,7 @@
       "url": "https://huggingface.co/papers/2612.48731",
       "arxiv": "https://arxiv.org/abs/2612.48731",
       "pdf": "https://arxiv.org/pdf/2612.48731.pdf",
-      "upvotes": 14,
+      "upvotes": 15,
       "categories": [
         "cs.RO"
       ],
@@ -284664,7 +284665,7 @@
       "url": "https://huggingface.co/papers/2612.47800",
       "arxiv": "https://arxiv.org/abs/2612.47800",
       "pdf": "https://arxiv.org/pdf/2612.47800.pdf",
-      "upvotes": 4,
+      "upvotes": 5,
       "categories": [
         "cs.RO",
         "cs.LG"
@@ -284874,17 +284875,18 @@
       "url": "https://arxiv.org/abs/2612.51119",
       "arxiv": "https://arxiv.org/abs/2612.51119",
       "pdf": "https://arxiv.org/pdf/2612.51119.pdf",
-      "upvotes": 0,
+      "upvotes": 6,
       "categories": [
         "cs.RO"
       ],
-      "source": "arxiv",
+      "source": "hf",
       "topics": [
         "VLA"
       ],
       "tags": [
         "VLA"
-      ]
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.51119"
     },
     "2612.51095": {
       "id": "2612.51095",
@@ -286040,7 +286042,7 @@
       "url": "https://huggingface.co/papers/2612.51192",
       "arxiv": "https://arxiv.org/abs/2612.51192",
       "pdf": "https://arxiv.org/pdf/2612.51192.pdf",
-      "upvotes": 21,
+      "upvotes": 37,
       "categories": [
         "cs.RO"
       ],
@@ -286599,7 +286601,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.47699",
       "arxiv": "https://arxiv.org/abs/2612.47699",
       "pdf": "https://arxiv.org/pdf/2612.47699.pdf",
-      "upvotes": 3,
+      "upvotes": 4,
       "tags": [
         "Dataset",
         "Simulator"
@@ -286611,5 +286613,5 @@
       "source": "hf"
     }
   },
-  "generatedAt": "2027-01-01T07:08:16.680157+00:00"
+  "generatedAt": "2027-01-02T06:39:36.336740+00:00"
 }

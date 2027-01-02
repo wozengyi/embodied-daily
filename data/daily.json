@@ -1,22 +1,24 @@
 {
-  "generatedAt": "2027-01-01T07:08:16.680157+00:00",
+  "generatedAt": "2027-01-02T06:39:36.336740+00:00",
   "recentDays": 7,
   "archiveDays": 1825,
-  "recentCutoff": "2026-12-25",
-  "archiveCutoff": "2022-01-02",
-  "addedToday": 68,
+  "recentCutoff": "2026-12-26",
+  "archiveCutoff": "2022-01-03",
+  "addedToday": 0,
   "historyTotal": 11425,
-  "count": 299,
-  "archiveCount": 10658,
+  "count": 269,
+  "archiveCount": 10688,
   "sources": {
-    "hf": 31,
-    "arxiv": 268
+    "hf": 25,
+    "arxiv": 244
   },
   "archiveSources": {
-    "hf": 641,
-    "arxiv": 10017
+    "hf": 649,
+    "arxiv": 10039
   },
-  "warnings": [],
+  "warnings": [
+    "zero_new_today"
+  ],
   "papers": [
     {
       "id": "2612.51192",
@@ -28,7 +30,7 @@
       "url": "https://huggingface.co/papers/2612.51192",
       "arxiv": "https://arxiv.org/abs/2612.51192",
       "pdf": "https://arxiv.org/pdf/2612.51192.pdf",
-      "upvotes": 21,
+      "upvotes": 37,
       "categories": [
         "cs.RO"
       ],
@@ -55,7 +57,7 @@
       "url": "https://huggingface.co/papers/2612.48731",
       "arxiv": "https://arxiv.org/abs/2612.48731",
       "pdf": "https://arxiv.org/pdf/2612.48731.pdf",
-      "upvotes": 14,
+      "upvotes": 15,
       "categories": [
         "cs.RO"
       ],
@@ -82,7 +84,7 @@
       "url": "https://huggingface.co/papers/2612.48085",
       "arxiv": "https://arxiv.org/abs/2612.48085",
       "pdf": "https://arxiv.org/pdf/2612.48085.pdf",
-      "upvotes": 11,
+      "upvotes": 12,
       "categories": [
         "cs.RO",
         "cs.AI",
@@ -106,6 +108,29 @@
       "hfUrl": "https://huggingface.co/papers/2612.48085"
     },
     {
+      "id": "2612.51119",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "abstract": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise $π_{0.5}$ success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+      "authors": "Zengyi Wo, Yukang Cao, Shiyu Zhang, Zeyu Lou, Chengjing Yuan, Wende Tan, ZY Cui, Jingkang Yang, Shiqi Yang, Liang Wang, Chenyang Si",
+      "date": "2026-12-31",
+      "published": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.51119",
+      "arxiv": "https://arxiv.org/abs/2612.51119",
+      "pdf": "https://arxiv.org/pdf/2612.51119.pdf",
+      "upvotes": 6,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "hf",
+      "topics": [
+        "VLA"
+      ],
+      "tags": [
+        "VLA"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.51119"
+    },
+    {
       "id": "2612.47800",
       "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
       "abstract": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation. Evaluating four policy architectures across 48 paired real-sim settings (960 human-scored rollouts), our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success, lower progress in five of six tasks at greater height, and strong real-sim correspondence (Pearson r = 0.880, normalized MMRV 0.1217). TOWER provides a unified, reproducible testbed for studying how policies respond to interaction-induced structural change and supports systematic policy evaluation across reality and simulation. Project materials are available at https://tower-benchmark.com.",
@@ -115,7 +140,7 @@
       "url": "https://huggingface.co/papers/2612.47800",
       "arxiv": "https://arxiv.org/abs/2612.47800",
       "pdf": "https://arxiv.org/pdf/2612.47800.pdf",
-      "upvotes": 4,
+      "upvotes": 5,
       "categories": [
         "cs.RO",
         "cs.LG"
@@ -146,7 +171,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.47699",
       "arxiv": "https://arxiv.org/abs/2612.47699",
       "pdf": "https://arxiv.org/pdf/2612.47699.pdf",
-      "upvotes": 3,
+      "upvotes": 4,
       "tags": [
         "Dataset",
         "Simulator"
@@ -1287,28 +1312,6 @@
       ]
     },
     {
-      "id": "2612.51119",
-      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
-      "abstract": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise $π_{0.5}$ success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
-      "authors": "Zengyi Wo, Yukang Cao, Shiyu Zhang, Zeyu Lou, Chengjing Yuan, Wende Tan, ZY Cui, Jingkang Yang, Shiqi Yang, Liang Wang, Chenyang Si",
-      "date": "2026-12-31",
-      "published": "2026-12-31",
-      "url": "https://arxiv.org/abs/2612.51119",
-      "arxiv": "https://arxiv.org/abs/2612.51119",
-      "pdf": "https://arxiv.org/pdf/2612.51119.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "VLA"
-      ],
-      "tags": [
-        "VLA"
-      ]
-    },
-    {
       "id": "2612.50983",
       "title": "Continuum Robot Dynamics: Unifying Structures, Coriolis Factorizations, and Efficient Algorithms",
       "abstract": "A prominent dynamic modeling paradigm for soft and continuum robots is based on parameterizing the Cosserat strain variables in terms of basis functions (known as the geometric variable-strain (GVS) approach). With the basis-function coefficients as generalized coordinates, this approach derives the dynamics by projecting the continuous Newton-Euler equations for a Cosserat rod into the generalized coordinate space. In this paper, we show that the same variable-strain dynamic model arises using only the Euler-Lagrange equation, and that the continuous Newton-Euler form is recovered by applying the adjoint method to calculate the Euler-Lagrange terms. In the process, we correct a published formula for the Jacobian time derivative and discuss methods for efficient integration of model terms, including continuum analogs of leading methods in rigid-body dynamics, facilitated again by the adjoint method. We further explore Coriolis factorizations for GVS models. We show that the main published form of the Coriolis matrix does not satisfy the passivity property, and we characterize the set of admissible factorizations which do. We then provide the unique Christoffel-consistent Coriolis matrix which has additional desirable properties in control and simulation. We illustrate the benefit of using the Christoffel-consistent Coriolis matrix in a passivity-based control example. This set of developments unifies and enhances the current understanding of continuum robot dynamics, makes simulating them more accessible and efficient, and paves the way for advanced control schemes.",
@@ -1725,7 +1728,7 @@
       "url": "https://arxiv.org/abs/2612.47935",
       "arxiv": "https://arxiv.org/abs/2612.47935",
       "pdf": "https://arxiv.org/pdf/2612.47935.pdf",
-      "upvotes": 8,
+      "upvotes": 13,
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -1753,7 +1756,7 @@
       "url": "https://huggingface.co/papers/2612.46308",
       "arxiv": "https://arxiv.org/abs/2612.46308",
       "pdf": "https://arxiv.org/pdf/2612.46308.pdf",
-      "upvotes": 6,
+      "upvotes": 7,
       "categories": [
         "cs.RO"
       ],
@@ -3052,7 +3055,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.45408",
       "arxiv": "https://arxiv.org/abs/2612.45408",
       "pdf": "https://arxiv.org/pdf/2612.45408.pdf",
-      "upvotes": 341,
+      "upvotes": 342,
       "tags": [
         "Navigation",
         "World Model",
@@ -3075,7 +3078,7 @@
       "url": "https://arxiv.org/abs/2612.47164",
       "arxiv": "https://arxiv.org/abs/2612.47164",
       "pdf": "https://arxiv.org/pdf/2612.47164.pdf",
-      "upvotes": 108,
+      "upvotes": 119,
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -4412,6 +4415,37 @@
       "source": "hf"
     },
     {
+      "id": "2612.44628",
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "abstract": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration. We further incorporate group-consistent visual augmentation to improve generalization. Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37$\\times$ speedup in rollout collection and a 2.42$\\times$ speedup in overall online training. Meanwhile, GoodRUA achieves success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LIBERO-Plus, outperforming Fast-RUA by 6.50, 3.75, and 2.86 percentage points, respectively, while reaching 92% on LIBERO 5.0$\\times$ faster. We hope that GoodRUA and our empirical findings will provide a strong foundation for future research on robot-use agents.",
+      "authors": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44628",
+      "arxiv": "https://arxiv.org/abs/2612.44628",
+      "pdf": "https://arxiv.org/pdf/2612.44628.pdf",
+      "upvotes": 12,
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "source": "hf",
+      "topics": [
+        "VLA",
+        "Manipulation",
+        "Navigation",
+        "Reinforcement Learning"
+      ],
+      "tags": [
+        "VLA",
+        "Manipulation",
+        "Navigation",
+        "Reinforcement Learning"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.44628"
+    },
+    {
       "id": "2612.44265",
       "title": "Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
       "abstract": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present $γ_0$, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. $γ_0$ operates at three levels of abstraction. System 2 jointly predicts future egocentric video and interaction trajectories to indicate the high-level intent. Then System 1 generates the coordinated whole-body motion for humanoid robots that realize the anticipated interactions. The resulting motions are translated to low-level motor commands by System 0 via a high-frequency whole-body humanoid controller. Within a single denoising process, interaction-mediated asymmetric attention gives System 1 access to visual context only through the evolving interaction states of System 2. We train $γ_0$ on over 11,000 hours of egocentric manipulation demonstrations with varying levels of motion annotation. Extensive evaluations on LocoManiLab and HumanoidArena demonstrate the competitive performance of $γ_0$ across diverse humanoid loco-manipulation tasks, particularly those requiring sustained coordination between locomotion and object manipulation. In real-world experiments on the physical robot, $γ_0$ outperforms all evaluated baselines, demonstrating its ability to coordinate whole-body movements across successive interactions in everyday environments.",
@@ -4442,37 +4476,6 @@
         "World Model"
       ],
       "hfUrl": "https://huggingface.co/papers/2612.44265"
-    },
-    {
-      "id": "2612.44628",
-      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-      "abstract": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration. We further incorporate group-consistent visual augmentation to improve generalization. Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37$\\times$ speedup in rollout collection and a 2.42$\\times$ speedup in overall online training. Meanwhile, GoodRUA achieves success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LIBERO-Plus, outperforming Fast-RUA by 6.50, 3.75, and 2.86 percentage points, respectively, while reaching 92% on LIBERO 5.0$\\times$ faster. We hope that GoodRUA and our empirical findings will provide a strong foundation for future research on robot-use agents.",
-      "authors": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
-      "date": "2026-12-28",
-      "published": "2026-12-28",
-      "url": "https://arxiv.org/abs/2612.44628",
-      "arxiv": "https://arxiv.org/abs/2612.44628",
-      "pdf": "https://arxiv.org/pdf/2612.44628.pdf",
-      "upvotes": 10,
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "source": "hf",
-      "topics": [
-        "VLA",
-        "Manipulation",
-        "Navigation",
-        "Reinforcement Learning"
-      ],
-      "tags": [
-        "VLA",
-        "Manipulation",
-        "Navigation",
-        "Reinforcement Learning"
-      ],
-      "hfUrl": "https://huggingface.co/papers/2612.44628"
     },
     {
       "id": "2612.44304",
@@ -7049,7 +7052,9 @@
       "tags": [
         "Robotics"
       ]
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "2612.38897",
       "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
@@ -7831,9 +7836,7 @@
       "tags": [
         "VLA"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "2612.37079",
       "title": "Parallelizing Flows for One-Pass Action Generation",
@@ -7844,7 +7847,7 @@
       "url": "https://huggingface.co/papers/2612.37079",
       "arxiv": "https://arxiv.org/abs/2612.37079",
       "pdf": "https://arxiv.org/pdf/2612.37079.pdf",
-      "upvotes": 94,
+      "upvotes": 106,
       "categories": [
         "cs.RO"
       ],
@@ -7993,6 +7996,31 @@
       "hfUrl": "https://huggingface.co/papers/2612.40783"
     },
     {
+      "id": "2612.37438",
+      "title": "Roll-JEPA: Compressing the World Without Losing Control",
+      "abstract": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a constant encoder is suboptimal and bound the fraction of feature variance attributable to appearance changes. We evaluate Roll-JEPA on five simulation benchmarks and two real-world tasks. With 20M parameters at inference, Roll-JEPA achieves 96.7\\% success across 40 LIBERO tasks after two hours of training on one RTX~5090. It also achieves 64.3\\% on DexJoCo and 86.3\\%/83.7\\% on RoboTwin~2.0. On LIBERO, future prediction reduces the effective rank of the feature covariance by 79\\% while improving success by 4.17 percentage points. Using only the top 32 of 384 principal components, the policy succeeds in 113 of 120 trials. These findings suggest that small robot policies can achieve competitive performance with compact representations of the world. Homepage: \\href{https://teee000.github.io/Roll-JEPA/}{https://teee000.github.io/Roll-JEPA/} \\quad Code: \\href{https://github.com/teee000/Roll-JEPA/}{https://github.com/teee000/Roll-JEPA}",
+      "authors": "Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan, Ningyuan Zhao, Xiaobo Wang, Peiguang Jing",
+      "date": "2026-12-24",
+      "published": "2026-12-22",
+      "url": "https://huggingface.co/papers/2612.37438",
+      "arxiv": "https://arxiv.org/abs/2612.37438",
+      "pdf": "https://arxiv.org/pdf/2612.37438.pdf",
+      "upvotes": 10,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "hf",
+      "topics": [
+        "Imitation Learning",
+        "Dataset"
+      ],
+      "tags": [
+        "Imitation Learning",
+        "Dataset"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.37438"
+    },
+    {
       "id": "2612.40603",
       "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
       "abstract": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these shortcuts continue to dominate even when additional geometric information is provided. To address this limitation, we propose a Geometric Relational Action Model (GRAM), a unified model that integrates geometric perception, relational modeling, and action proposal generation. Building on geometric features, GRAM explicitly decouples the modeling of task-relevant geometry for interacting entities and constructs relations between them. These relational representations are then decoded into action proposals to guide action generation. This design effectively mitigates shortcut learning, enabling the policy to adaptively exploit both visual world modeling and geometric reasoning. We further introduce RoboCasa-Geom to systematically evaluate spatial generalization, including interpolation and extrapolation as well as combinatorial and relational generalization, with controlled variations in lateral position, depth, and height. GRAM achieves leading performance on the RoboCasa GR1 Tabletop benchmark, its out-of-distribution variants, and RoboCasa-Geom. Experiments on a real-world IRON humanoid robot further demonstrate its effectiveness in spatial reasoning.",
@@ -8023,31 +8051,6 @@
         "Dataset"
       ],
       "hfUrl": "https://huggingface.co/papers/2612.40603"
-    },
-    {
-      "id": "2612.37438",
-      "title": "Roll-JEPA: Compressing the World Without Losing Control",
-      "abstract": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a constant encoder is suboptimal and bound the fraction of feature variance attributable to appearance changes. We evaluate Roll-JEPA on five simulation benchmarks and two real-world tasks. With 20M parameters at inference, Roll-JEPA achieves 96.7\\% success across 40 LIBERO tasks after two hours of training on one RTX~5090. It also achieves 64.3\\% on DexJoCo and 86.3\\%/83.7\\% on RoboTwin~2.0. On LIBERO, future prediction reduces the effective rank of the feature covariance by 79\\% while improving success by 4.17 percentage points. Using only the top 32 of 384 principal components, the policy succeeds in 113 of 120 trials. These findings suggest that small robot policies can achieve competitive performance with compact representations of the world. Homepage: \\href{https://teee000.github.io/Roll-JEPA/}{https://teee000.github.io/Roll-JEPA/} \\quad Code: \\href{https://github.com/teee000/Roll-JEPA/}{https://github.com/teee000/Roll-JEPA}",
-      "authors": "Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan, Ningyuan Zhao, Xiaobo Wang, Peiguang Jing",
-      "date": "2026-12-24",
-      "published": "2026-12-22",
-      "url": "https://huggingface.co/papers/2612.37438",
-      "arxiv": "https://arxiv.org/abs/2612.37438",
-      "pdf": "https://arxiv.org/pdf/2612.37438.pdf",
-      "upvotes": 9,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "hf",
-      "topics": [
-        "Imitation Learning",
-        "Dataset"
-      ],
-      "tags": [
-        "Imitation Learning",
-        "Dataset"
-      ],
-      "hfUrl": "https://huggingface.co/papers/2612.37438"
     },
     {
       "id": "2612.41457",
@@ -9393,7 +9396,7 @@
       "url": "https://arxiv.org/abs/2612.39353",
       "arxiv": "https://arxiv.org/abs/2612.39353",
       "pdf": "https://arxiv.org/pdf/2612.39353.pdf",
-      "upvotes": 50,
+      "upvotes": 51,
       "categories": [
         "cs.AI"
       ],
@@ -9492,7 +9495,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.15424",
       "arxiv": "https://arxiv.org/abs/2612.15424",
       "pdf": "https://arxiv.org/pdf/2612.15424.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "tags": [
         "Robotics"
       ],
@@ -10852,6 +10855,31 @@
       "source": "hf"
     },
     {
+      "id": "2612.36489",
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+      "abstract": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts. We show that fragile successes are widespread and harmful, and present an end-to-end, policy-free physical health-check and repair framework for robot demonstrations. First, our health check stress-tests recorded end-effector targets in closed loop under randomized mass and friction, measuring nominal repeatability $p_0$ and physical robustness $S$ to separate robust demonstrations from flagged ones. Second, checking 500 human and 800 generated demonstrations across two insertion tasks and four arms exposes fragile successes in every source; source-paired comparisons show same-robot synthesis preserves margin, whereas cross-robot transfer lowers mean $S$ by 0.17-0.33 in four of six settings. Third, health checks build at zero extra cost a transfer record of which human sources suit each robot. Using this lineage to reuse or switch sources recovers independently confirmed robust replacements for 677 of 905 flagged demonstrations (74.8%). On Square-IIWA, in-place repair of 380 of 1,000 demonstrations preserves all placements and raises behavior-cloning (BC) success under physics perturbations from 58.0% to 80.3% ($+22.3$ percentage points, pp); at 531 demonstrations, repair beats filtering by $+9.6$ pp and generalizes to un-audited impulse and center-of-mass shifts, providing a drop-in health-check and repair module for imitation-learning datasets and generators.",
+      "authors": "Jie Zhang",
+      "date": "2026-12-22",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36489",
+      "arxiv": "https://arxiv.org/abs/2612.36489",
+      "pdf": "https://arxiv.org/pdf/2612.36489.pdf",
+      "upvotes": 0,
+      "categories": [
+        "cs.RO"
+      ],
+      "source": "hf",
+      "topics": [
+        "Imitation Learning",
+        "Dataset"
+      ],
+      "tags": [
+        "Imitation Learning",
+        "Dataset"
+      ],
+      "hfUrl": "https://huggingface.co/papers/2612.36489"
+    },
+    {
       "id": "2612.37691",
       "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
       "abstract": "Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction. Errors in 3D reconstruction and retargeting can shift the hands away from the demonstrated contacts, leaving the policy to rediscover how to grasp each object. We present Keep-In-Touch (KIT), which represents when and where the body contacts objects and the floor in a generated demonstration. The same contacts guide 3D human reconstruction, retargeting to a humanoid with dexterous hands, and policy learning through a differentiable world model of the robot and multiple objects. We evaluate KIT on three multi-object tasks, each learned from one generated video. The humanoid loads a box onto a wheeled carrier and moves the carrier by its handle. The retargeted hands meet the reference proximity and penetration criteria in over 99% of evaluated hand-frames. Successful delivery alone can conceal substantial differences in grasp fidelity. On the suitcase task, policies trained on KIT and OmniRetarget references both deliver the load in 98.1% of trials, yet only 92.5% and 17.2%, respectively, also reproduce the demonstrated grasps. Across all three tasks, KIT achieves 83.8-92.5% success. Removing contact supervision during training lowers success on all three tasks. KIT averages 2.7 GPU hours per policy. With the same number of simulator steps, PPO completes no deliveries in testing. In extended runs with modified settings, PPO first delivers both objects in validation after 10-18 times as many steps. We demonstrate all three tasks on a real Unitree G1 humanoid. Project website: https://hojjunekim.github.io/kit",
@@ -11869,30 +11897,6 @@
       ]
     },
     {
-      "id": "2612.36489",
-      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
-      "abstract": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts. We show that fragile successes are widespread and harmful, and present an end-to-end, policy-free physical health-check and repair framework for robot demonstrations. First, our health check stress-tests recorded end-effector targets in closed loop under randomized mass and friction, measuring nominal repeatability $p_0$ and physical robustness $S$ to separate robust demonstrations from flagged ones. Second, checking 500 human and 800 generated demonstrations across two insertion tasks and four arms exposes fragile successes in every source; source-paired comparisons show same-robot synthesis preserves margin, whereas cross-robot transfer lowers mean $S$ by 0.17-0.33 in four of six settings. Third, health checks build at zero extra cost a transfer record of which human sources suit each robot. Using this lineage to reuse or switch sources recovers independently confirmed robust replacements for 677 of 905 flagged demonstrations (74.8%). On Square-IIWA, in-place repair of 380 of 1,000 demonstrations preserves all placements and raises behavior-cloning (BC) success under physics perturbations from 58.0% to 80.3% ($+22.3$ percentage points, pp); at 531 demonstrations, repair beats filtering by $+9.6$ pp and generalizes to un-audited impulse and center-of-mass shifts, providing a drop-in health-check and repair module for imitation-learning datasets and generators.",
-      "authors": "Jie Zhang",
-      "date": "2026-12-22",
-      "published": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.36489",
-      "arxiv": "https://arxiv.org/abs/2612.36489",
-      "pdf": "https://arxiv.org/pdf/2612.36489.pdf",
-      "upvotes": 0,
-      "categories": [
-        "cs.RO"
-      ],
-      "source": "arxiv",
-      "topics": [
-        "Imitation Learning",
-        "Dataset"
-      ],
-      "tags": [
-        "Imitation Learning",
-        "Dataset"
-      ]
-    },
-    {
       "id": "2612.36158",
       "title": "LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents",
       "abstract": "We present LongRua-Mech, a training-free, contract-governed robot-use agent runtime built on an explicit architectural separation: policy agency above, deterministic physical accountability below. Unconstrained code-as-policy agents can transport after an empty grasp, act on stale viewpoints, or place slow model turns inside contact loops, whereas mandatory templates restrict multi-axis manipulation. Backed by frozen SAM 3 perception, LongRua-Mech's layered runtime (L0--L5) pairs episode-local Python composition with (i) a dual-ingress recursive observation allowlist satisfying conditional metadata noninterference and byte-identical static prompts; (ii) a motion-versioned HostCustodyLedger and strong-Kleene three-valued evidence algebra (F < U < T) decoupled from configurable release admission rules A(s) (strict, selective, advisory) across four generic support geometries (planar, container, hanging, seated insertion); and (iii) geometry-preconditioned transfer routing alongside read-only multi-view wrist triangulation and a native-rate (25 Hz) residual-monitored contact servo. On the four-dimension RoboDojo-Sim Agent Track (1,700 episodes, 46 ledgers, single seed; Open not evaluated on this track), GPT-6.3 Astra high achieves 90.43 Score / 88.27% equal-dimension SR (87.18% pooled) locally (default guards off; fail-safe refinement, 0/815 accepted; pending official verification in XPolicyLab#292). Across 10,610 scored episodes, matched ablations show +30.54 pp (GPT-6.2 Sol) and +19.25 pp (Astra) over minimal stepwise control, +25.83 pp from optional over mandatory routing and +12.50 pp over bundled no_servo on Sol, and +12.55 pp (Sol) / +11.30 pp (Astra) recovery from selective over strict admission. Clean-room fixtures verify 200/200 blind-release refusal and <=0.165 mm refinement accuracy, and a supplementary audit notes evaluator port-closure effects on finish declarations.",
@@ -12385,7 +12389,7 @@
       "hfUrl": "https://huggingface.co/papers/2612.30215",
       "arxiv": "https://arxiv.org/abs/2612.30215",
       "pdf": "https://arxiv.org/pdf/2612.30215.pdf",
-      "upvotes": 7,
+      "upvotes": 8,
       "tags": [
         "VLA",
         "Navigation",
